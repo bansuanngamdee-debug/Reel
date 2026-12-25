@@ -1,5 +1,5 @@
 // Core Canvas 2D runtime for comic-toon (1080x1920, 30 fps)
-import { clamp, back, eo, seededRand } from '/lib.js';
+import { clamp, lerp, back, eo, ei, eio, seededRand } from '/lib.js';
 import { drawCartoonFace } from '/facerig.js';
 export { clamp, lerp, seg, ss, eo, ei, eio, back, elastic, hash, seededRand } from '/lib.js';
 
@@ -140,6 +140,72 @@ export function withCamera(ctx, { zoom = 1, x = W * 0.5, y = H * 0.5, shakeAmp =
 }
 
 /**
+ * Evaluate a motivated dynamic camera track from ordered keyframes:
+ *   [{ t, zoom = 1, x = W * 0.5, y = H * 0.5, shakeAmp = 0, ease = 'eio' }, ...]
+ * Returns { zoom, x, y, shakeAmp, t } ready for withCamera(ctx, cam, fn).
+ */
+export function evalCameraTrack(keyframes, t, opts = {}) {
+  const def = { zoom: 1, x: W * 0.5, y: H * 0.5, shakeAmp: 0 };
+  if (!keyframes || !keyframes.length) {
+    return { ...def, t };
+  }
+
+  let zoom, x, y, shakeAmp;
+  const first = keyframes[0];
+  const last = keyframes[keyframes.length - 1];
+
+  if (t <= first.t) {
+    zoom = first.zoom ?? def.zoom;
+    x = first.x ?? def.x;
+    y = first.y ?? def.y;
+    shakeAmp = first.shakeAmp ?? def.shakeAmp;
+  } else if (t >= last.t) {
+    zoom = last.zoom ?? def.zoom;
+    x = last.x ?? def.x;
+    y = last.y ?? def.y;
+    shakeAmp = last.shakeAmp ?? def.shakeAmp;
+  } else {
+    let a = first;
+    let b = last;
+    for (let i = 0; i < keyframes.length - 1; i++) {
+      if (t >= keyframes[i].t && t <= keyframes[i + 1].t) {
+        a = keyframes[i];
+        b = keyframes[i + 1];
+        break;
+      }
+    }
+    const raw = clamp((t - a.t) / Math.max(1e-6, b.t - a.t), 0, 1);
+    const mode = b.ease ?? 'eio';
+    if (mode === 'cut' && raw < 1) {
+      zoom = a.zoom ?? def.zoom;
+      x = a.x ?? def.x;
+      y = a.y ?? def.y;
+      shakeAmp = a.shakeAmp ?? def.shakeAmp;
+    } else {
+      let e;
+      if (mode === 'cut') e = 1;
+      else if (mode === 'linear') e = raw;
+      else if (mode === 'eo') e = eo(raw);
+      else if (mode === 'ei') e = ei(raw);
+      else if (mode === 'back') e = back(raw, 1.35);
+      else e = eio(raw);
+
+      zoom = lerp(a.zoom ?? def.zoom, b.zoom ?? def.zoom, e);
+      x = lerp(a.x ?? def.x, b.x ?? def.x, e);
+      y = lerp(a.y ?? def.y, b.y ?? def.y, e);
+      shakeAmp = lerp(a.shakeAmp ?? def.shakeAmp, b.shakeAmp ?? def.shakeAmp, e);
+    }
+  }
+
+  const { driftAmp = 0, driftZoom = 0, driftSpeed = 0.7 } = opts;
+  const dx = driftAmp ? Math.sin(t * driftSpeed * 1.1) * driftAmp : 0;
+  const dy = driftAmp ? Math.cos(t * driftSpeed * 0.83) * driftAmp * 0.75 : 0;
+  const dz = driftZoom ? Math.sin(t * driftSpeed * 0.65) * driftZoom : 0;
+
+  return { zoom: zoom + dz, x: x + dx, y: y + dy, shakeAmp, t };
+}
+
+/**
  * Bold Thai single-word / short-phrase pop caption inside universal 9:16 Safe Zone
  * (YouTube Shorts / Facebook & IG Reels / TikTok): leaves ~480px bottom UI clearance
  * and ~220px right-side action-button clearance, with smart 2-line Thai auto-wrap.
@@ -229,6 +295,152 @@ export function drawPopCaption(ctx, timing, t, opts = {}) {
     ctx.fillStyle = fill;
     ctx.fillText(lines[i], 0, ly);
   }
+  ctx.restore();
+}
+
+function traceRoundedRect(ctx, x, y, w, h, r) {
+  const rad = Math.min(r, w * 0.5, h * 0.5);
+  ctx.beginPath();
+  if (typeof ctx.roundRect === 'function') {
+    ctx.roundRect(x, y, w, h, rad);
+    return;
+  }
+  ctx.moveTo(x + rad, y);
+  ctx.arcTo(x + w, y, x + w, y + h, rad);
+  ctx.arcTo(x + w, y + h, x, y + h, rad);
+  ctx.arcTo(x, y + h, x, y, rad);
+  ctx.arcTo(x, y, x + w, y, rad);
+  ctx.closePath();
+}
+
+/**
+ * Draw a screen-space TED-Ed Ink curiosity hook banner in the top safe zone.
+ * Call OUTSIDE withCamera() so the banner stays locked while the scene zooms.
+ */
+export function drawHookBanner(ctx, text, t, opts = {}) {
+  const {
+    tStart = 0,
+    tEnd = 2.8,
+    y = 225,
+    maxW = 860,
+    size = 56,
+    ink = '#1F1C1A',
+    bg = '#FFE066',
+    textColor = '#1F1C1A',
+    tag = '',
+    tagBg = '#E85D4A',
+    tagColor = '#FFFDF8',
+  } = opts;
+  if (!text || t < tStart || t > tEnd) return;
+
+  const rawText = String(text).trim();
+  if (!rawText) return;
+
+  const age = t - tStart;
+  const rem = tEnd - t;
+  const popP = clamp(age / 0.18, 0, 1);
+  const scale = 0.72 + 0.28 * back(popP, 2.0);
+  const floatY = Math.sin(t * 4.2) * 3;
+  const exitP = rem < 0.22 ? clamp(1 - rem / 0.22, 0, 1) : 0;
+  const alpha = eo(clamp(age / 0.08, 0, 1)) * (1 - eo(exitP));
+  const slideY = -18 * eo(exitP);
+
+  ctx.save();
+  ctx.globalAlpha *= alpha;
+  ctx.translate(W * 0.5, y + floatY + slideY);
+  ctx.scale(scale, scale);
+
+  let fontSize = size;
+  const padX = 44;
+  const padY = 24;
+  const innerMaxW = maxW - padX * 2;
+  ctx.font = `700 ${fontSize}px Kanit`;
+
+  let lines;
+  if (rawText.includes('\n')) {
+    lines = rawText.split('\n').map((s) => s.trim()).filter(Boolean);
+  } else if (ctx.measureText(rawText).width > innerMaxW) {
+    const spaces = [];
+    for (let i = 0; i < rawText.length; i++) {
+      if (rawText[i] === ' ') spaces.push(i);
+    }
+    if (spaces.length > 0) {
+      const mid = rawText.length * 0.5;
+      let best = spaces[0];
+      for (const s of spaces) {
+        if (Math.abs(s - mid) < Math.abs(best - mid)) best = s;
+      }
+      const l1 = rawText.slice(0, best).trim();
+      const l2 = rawText.slice(best + 1).trim();
+      lines = l1 && l2 ? [l1, l2] : [rawText];
+    } else {
+      lines = [rawText];
+    }
+  } else {
+    lines = [rawText];
+  }
+
+  let widest = Math.max(...lines.map((ln) => ctx.measureText(ln).width));
+  if (widest > innerMaxW) {
+    fontSize = Math.max(40, Math.floor(fontSize * (innerMaxW / widest)));
+    ctx.font = `700 ${fontSize}px Kanit`;
+    widest = Math.max(...lines.map((ln) => ctx.measureText(ln).width));
+  }
+
+  const lineH = fontSize * 1.18;
+  const pillW = Math.min(maxW, widest + padX * 2);
+  const pillH = lines.length * lineH + padY * 2;
+  const px = -pillW * 0.5;
+  const py = -pillH * 0.5;
+  const rad = 28;
+
+  // Offset ink drop shadow
+  ctx.save();
+  ctx.translate(5, 7);
+  ctx.globalAlpha *= 0.25;
+  traceRoundedRect(ctx, px, py, pillW, pillH, rad);
+  ctx.fillStyle = ink;
+  ctx.fill();
+  ctx.restore();
+
+  // Main rounded pill
+  traceRoundedRect(ctx, px, py, pillW, pillH, rad);
+  ctx.fillStyle = bg;
+  ctx.fill();
+  ctx.lineWidth = 5;
+  ctx.strokeStyle = ink;
+  ctx.lineJoin = 'round';
+  ctx.stroke();
+
+  // Centered Thai text
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = textColor;
+  const startY = -((lines.length - 1) * lineH) * 0.5 + 2;
+  for (let i = 0; i < lines.length; i++) {
+    ctx.fillText(lines[i], 0, startY + i * lineH);
+  }
+
+  // Optional top-center pill badge
+  const tagText = String(tag || '').trim();
+  if (tagText) {
+    const tagFont = 28;
+    ctx.font = `700 ${tagFont}px Kanit`;
+    const tw = ctx.measureText(tagText).width;
+    const bw = tw + 34;
+    const bh = 44;
+    const bx = -bw * 0.5;
+    const by = py - bh * 0.56;
+    traceRoundedRect(ctx, bx, by, bw, bh, bh * 0.5);
+    ctx.fillStyle = tagBg;
+    ctx.fill();
+    ctx.lineWidth = 4;
+    ctx.strokeStyle = ink;
+    ctx.stroke();
+    ctx.fillStyle = tagColor;
+    ctx.fillText(tagText, 0, by + bh * 0.5 + 1);
+  }
+
   ctx.restore();
 }
 

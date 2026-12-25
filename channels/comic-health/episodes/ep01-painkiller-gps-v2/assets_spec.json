@@ -1,0 +1,51 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "pharmacy_counter",
+      "filename": "pharmacy_counter.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Clean vertical 9:16 interior background of a cozy modern Thai neighborhood pharmacy. Warm cream plastered back wall (#F5EFE4), soft pastel wooden shelves neatly framing the left and right edges stocked with cute flat-shaded colorful medicine boxes, amber syrup bottles, and pill jars (pure flat color blocks with NO writing). A single clean soft sage-green rounded medical cross emblem on the upper-center wall (keep the upper-center zone y=0.06..0.38 spacious, calm, and uncluttered for overlaid banners and icons). Soft warm daylight glow coming from a side window, and a simple warm oak-wood counter base running edge-to-edge across the bottom 30% of the frame. STRICT: ZERO text, ZERO letters, ZERO numbers, ZERO labels, ZERO signs, ZERO people, ZERO faces."
+    },
+    {
+      "id": "pharmacy_counter_fg",
+      "filename": "pharmacy_counter_fg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "pharmacy_counter.png"],
+      "prompt": "Foreground-only cutout of a warm oak-wood pharmacy counter ledge occupying ONLY the bottom 28% of the vertical 9:16 frame, stretching cleanly edge-to-edge from left edge (x=0) to right edge (x=1) with solid wood grain matte gouache panel below. The entire TOP 72% of the image is completely EMPTY pure transparent background. Resting on the very far left corner of the counter top is one tiny plain blank cream paper pharmacy bag; resting on the very far right corner is one small glass of clear water next to a tiny plain foil blister pack. Leave the entire middle of the counter top completely clear and unobstructed. Crisp #1F1C1A hand-inked dip-pen outline along the top ledge edge. STRICT: ZERO wall, ZERO shelves, ZERO background behind the counter, ZERO text, ZERO letters, ZERO people, pure transparent background above."
+    },
+    {
+      "id": "guy_knee_pain",
+      "filename": "guy_knee_pain.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/main_guy.png"],
+      "prompt": "Single isolated 3/4-to-full-body 2D cartoon character matching the exact same young Asian man from main_guy.png (short tousled dark charcoal hair, warm terracotta-orange short-sleeve crew-neck t-shirt with a left chest pocket — exact same shirt as main_guy.png, dark charcoal casual trousers, warm brown shoes, warm peach skin). Comedic pose: leaning slightly forward in discomfort clutching his aching right knee (around lower-center of frame) with his left hand, while raising his right hand near chest level holding a single small coral-red and ivory-cream capsule pill between his fingers. Generous transparent margin around entire body. STRICT BLANK FACE: completely smooth blank warm-peach face with ONLY one tiny minimal curved nose line — ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO lightning bolts, ZERO sparks, ZERO pain lines, ZERO text, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "pharmacy_interior_standing",
+      "filename": "pharmacy_interior_standing.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": ["style:style_ref.png", "pharmacy_counter.png"],
+      "prompt": "Clean vertical 9:16 eye-level full-room interior view inside the same cozy modern Thai neighborhood pharmacy as pharmacy_counter.png, showing a natural spacious warm pale-oak wooden tile floor occupying the bottom 32% in accurate 1-point perspective, with NO foreground counter blocking the viewer. Full-height warm wooden medicine shelves stocked with colorful flat-shaded pastel medicine boxes and bottles neatly line the left and right walls all the way down to the floor baseboard, a sunlit window on the left wall, and a bright warm cream plastered wall (#F5EFE4) in the spacious open center (keep the upper center y=0.06..0.34 completely clean and uncluttered with NO cross emblem and NO wall clutter so overlaid banners read cleanly). Plenty of open floor space in the center-foreground for a full-body standing character. STRICT: flat matte gouache TED-Ed 2B hand-inked style, ZERO foreground counter, ZERO text, ZERO letters, ZERO numbers, ZERO people, ZERO faces."
+    },
+    {
+      "id": "knee_joint_cutout",
+      "filename": "knee_joint_cutout.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:organs/knee_joint_cutaway.png"],
+      "prompt": "Isolated 2D storybook medical comedy cutout matching the EXACT stylized knee joint bone and plump smooth rounded coral-peach joint cushion from knee_joint_cutaway.png (upper warm-ivory thigh bone from top, lower shin bone from bottom, plump smooth rounded coral-peach joint cushion centered around x=0.28..0.72, y=0.38..0.60 with completely smooth uncluttered center for a face overlay). Pure transparent background (alpha=0 everywhere outside the bone and joint silhouette): ABSOLUTELY ZERO sage-green watercolor wash, ZERO cream paper backdrop, ZERO circle behind it, ZERO shadows, ZERO eyes, ZERO mouth, ZERO text, ZERO gore, ZERO blood."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "pharmacy_counter": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "pharmacy_counter_fg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.6622,
+      1.0,
+      1.0
+    ]
+  },
+  "guy_knee_pain": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2176,
+      0.0807,
+      0.7326,
+      0.9288
+    ]
+  },
+  "pharmacy_interior_standing": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "knee_joint_cutout": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1772,
+      0.1153,
+      0.8294,
+      0.8958
+    ]
+  }
+}

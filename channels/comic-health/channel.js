@@ -13,3 +13,21 @@ export const HEALTH_PALETTE = {
   ALERT: '#E85D4A',
   EMERALD: '#4D8B68',
 };
+
+export const HEALTH_FORMATS = {
+  ORGAN_DRAMA: 'organ_drama',
+  SPLIT_TEST: 'split_test',
+  TIMELINE: 'timeline',
+  BODY_MYSTERY: 'body_mystery',
+};
+
+export const HEALTH_HOOK_STYLE = {
+  y: 225,
+  maxW: 860,
+  size: 56,
+  ink: HEALTH_PALETTE.INK,
+  bg: HEALTH_PALETTE.GOLD,
+  textColor: HEALTH_PALETTE.INK,
+  tagBg: HEALTH_PALETTE.ALERT,
+  tagColor: '#FFFDF8',
+};

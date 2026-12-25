@@ -1,0 +1,143 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "main_woman",
+      "voice": "Aoede",
+      "speed": 1.14,
+      "style": "pained, curious, brisk, energetic",
+      "text": "กินอิ่มแล้วนอนทันที ทำไมถึงแสบกลางอกขนาดนี้?!",
+      "captions": ["กินอิ่มแล้วนอนทันที", "ทำไมถึงแสบกลางอก", "ขนาดนี้?!"],
+      "post_gap": 0.36
+    },
+    {
+      "id": "L02",
+      "speaker": "stomach",
+      "voice": "Fenrir",
+      "speed": 1.14,
+      "style": "stressed, overwhelmed, brisk",
+      "text": "โอ๊ย แน่นท้อง! หมูกระทะทั้งเตา ฉันปั่นย่อยไม่ทันแล้ว!",
+      "captions": ["โอ๊ย แน่นท้อง!", "หมูกระทะทั้งเตา", "ปั่นย่อยไม่ทันแล้ว!"]
+    },
+    {
+      "id": "L03",
+      "speaker": "acid",
+      "voice": "Kore",
+      "speed": 1.28,
+      "style": "mischievous, excited, playful, brisk",
+      "text": "เย้! ของกินเต็มกระเพาะเลย ได้เวลาสาดกรดปาร์ตี้!",
+      "captions": ["เย้!", "ของกินเต็มกระเพาะเลย", "ได้เวลาสาดกรดปาร์ตี้!"]
+    },
+    {
+      "id": "L04",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "speed": 1.16,
+      "style": "confident, proud, energetic, brisk",
+      "text": "ปั่นอยู่ข้างล่างนะ! พี่หูรูดล็อกประตูไว้แน่น ไม่มีทางหลุด!",
+      "captions": ["ปั่นอยู่ข้างล่างนะ!", "พี่หูรูดล็อกประตูไว้แน่น", "ไม่มีทางหลุด!"],
+      "post_gap": 0.20
+    },
+    {
+      "id": "L05",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "speed": 1.10,
+      "style": "shocked, panicked, loud, urgent, brisk",
+      "text": "เฮ้ย! เจ้าของล้มตัวนอนทันทีเลย! กรดไหลมาดันประตูแล้ว!",
+      "captions": ["เฮ้ย!", "เจ้าของล้มตัวนอนทันที!", "กรดไหลมาดันประตูแล้ว!"]
+    },
+    {
+      "id": "L06",
+      "speaker": "acid",
+      "voice": "Kore",
+      "speed": 1.16,
+      "style": "giggling, cheeky, energetic, brisk",
+      "text": "ฮ่าๆ! นอนราบไม่มีแรงโน้มถ่วงดึงแล้ว บุกขึ้นชั้นบนเลยพวกเรา!",
+      "captions": ["ฮ่าๆ! นอนราบ", "ไม่มีแรงโน้มถ่วงดึงแล้ว", "บุกขึ้นชั้นบนเลย!"],
+      "post_gap": 0.18
+    },
+    {
+      "id": "L07",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "speed": 1.15,
+      "style": "straining, desperate, panicked, brisk",
+      "text": "ไม่ไหวแล้ว! อาหารดันแน่น ประตูหูรูดเริ่มคลายแล้วโว้ย!",
+      "captions": ["ไม่ไหวแล้ว!", "อาหารดันแน่น", "ประตูหูรูดเริ่มคลายแล้ว!"],
+      "post_gap": 0.56
+    },
+    {
+      "id": "L08",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "speed": 1.04,
+      "style": "resigned, light sigh, defeated, clear",
+      "text": "เฮ้อ... ต้านไม่ไหวแล้ว ปล่อยหลุดไปเลยละกัน",
+      "captions": ["เฮ้อ...", "ต้านไม่ไหวแล้ว", "ปล่อยหลุดไปเลยละกัน"],
+      "post_gap": 0.24
+    },
+    {
+      "id": "L09",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "model": "gemini-3.8-flash-lite-tts",
+      "speed": 1.16,
+      "style": "in pain, frantic, urgent, brisk",
+      "text": "โอ๊ย แสบกลางอก! หลอดอาหารไม่มีเมือกกันกรดเหมือนกระเพาะนะ!",
+      "captions": ["โอ๊ย แสบกลางอก!", "หลอดอาหารไม่มีเมือก", "กันกรดเหมือนกระเพาะนะ!"]
+    },
+    {
+      "id": "L10",
+      "speaker": "acid",
+      "voice": "Kore",
+      "speed": 1.14,
+      "style": "cheeky, teasing, playful, brisk",
+      "text": "ก็เจ้าของกินอิ่มแล้วนอนทันทีเองนี่นา ช่วยไม่ได้นะ!",
+      "captions": ["ก็เจ้าของกินอิ่ม", "แล้วนอนทันทีเองนี่นา", "ช่วยไม่ได้นะ!"],
+      "post_gap": 0.20
+    },
+    {
+      "id": "L11",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "speed": 1.18,
+      "style": "warm, friendly, confident, brisk",
+      "text": "ใช่เลยครับ พอนอนราบ กรดจะดันหูรูดไหลย้อนขึ้นมา แล้วกัดหลอดอาหารที่ไม่มีเมือกกันกรด",
+      "captions": ["พอนอนราบ กรดจะดันหูรูด", "ไหลย้อนขึ้นมา", "กัดหลอดอาหารที่ไร้เมือก"]
+    },
+    {
+      "id": "L12",
+      "speaker": "main_woman",
+      "voice": "Aoede",
+      "speed": 1.10,
+      "style": "realizing, curious, brisk",
+      "text": "อ๋อ อย่างนี้ต้องรอสักกี่ชั่วโมงถึงจะนอนได้คะ?",
+      "captions": ["อ๋อ อย่างนี้", "ต้องรอสักกี่ชั่วโมง", "ถึงจะนอนได้คะ?"]
+    },
+    {
+      "id": "L13",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "speed": 1.18,
+      "style": "caring, clear, reassuring, brisk",
+      "text": "จำสามข้อครับ รอสองถึงสามชั่วโมงค่อยนอน เลี่ยงมื้อดึกมันเผ็ด และนอนตะแคงซ้ายหรือหนุนหัวสูง",
+      "captions": ["รอ 2–3 ชม. ค่อยนอน", "เลี่ยงมื้อดึกมัน-เผ็ด", "นอนตะแคงซ้าย หนุนหัวสูง"]
+    },
+    {
+      "id": "L14",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "speed": 1.12,
+      "style": "friendly, warm, brisk, leading",
+      "text": "ปรับแค่สามข้อนี้ครับ จะได้ไม่ต้องตื่นมากลางดึกแล้วสงสัยว่า",
+      "captions": ["ปรับแค่ 3 ข้อนี้ครับ", "จะได้ไม่สงสัยอีกว่า..."]
+    }
+  ]
+}

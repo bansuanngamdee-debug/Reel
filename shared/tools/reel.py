@@ -273,7 +273,9 @@ def is_export_deliverable(p: Path) -> bool:
     if not p.is_file():
         return False
     name = p.name
-    if name.endswith(" (มีเพลง).mp4") or name.endswith(" (ไม่มีเพลง).mp4"):
+    if name == "metadata.txt":
+        return True
+    if name.endswith(" (มีเพลง).mp4"):
         return True
     if name.startswith("ปก ") and name.lower().endswith((".jpg", ".png")):
         return True
@@ -289,16 +291,23 @@ def export_episode_finals(ep: Path, channel_override: str | None = None) -> Path
 
     deliverables = sorted(p for p in final_dir.iterdir() if is_export_deliverable(p))
     if not deliverables:
-        sys.exit(f"No upload-ready deliverables found in {final_dir} (expected '* (มีเพลง).mp4', '* (ไม่มีเพลง).mp4', 'ปก *.jpg/.png').")
+        sys.exit(
+            f"No upload-ready deliverables found in {final_dir} "
+            "(expected '* (มีเพลง).mp4', 'ปก *.jpg/.png', optional 'metadata.txt')."
+        )
 
     dst = EXPORTS / ch_name / ep.name
     dst.mkdir(parents=True, exist_ok=True)
     keep_names = {p.name for p in deliverables}
 
-    # Remove stale older-version deliverables so Cloud sync folders stay clean
+    # Remove stale older-version or split (_Y/_M/ไม่มีเพลง) deliverables so Cloud sync folders stay clean
     for old in list(dst.iterdir()):
         if old.is_file() and old.name not in keep_names:
-            if old.suffix.lower() == ".mp4" or (old.name.startswith("ปก ") and old.suffix.lower() in (".jpg", ".png")):
+            if (
+                old.suffix.lower() == ".mp4"
+                or old.name == "metadata.txt"
+                or (old.name.startswith("ปก ") and old.suffix.lower() in (".jpg", ".png"))
+            ):
                 old.unlink()
 
     total_bytes = 0
@@ -644,7 +653,7 @@ def cmd_finish(args):
     offset_file = ep / "out" / "full.offset"
     ss = float(offset_file.read_text(encoding="utf-8").strip()) if offset_file.exists() else 0.0
 
-    # Locate mixed audio files per style
+    # Locate mixed audio files per style (single master 'มีเพลง' exported + 'ไม่มีเพลง' kept in final/ backup)
     candidates = [
         (ep / "build" / "mix_music.wav", ep / "build" / "mix_nomusic.wav"),
         (ep / "build" / "aud" / "mix_music.wav", ep / "build" / "aud" / "mix_nomusic.wav"),
@@ -659,10 +668,17 @@ def cmd_finish(args):
         out_mp4 = final_dir / f"{title} {ver} ({label}).mp4"
         loudnorm_two_pass(wav, out_mp4, v_enc, ss=ss, dur=dur if ss > 0 else None)
         outs.append(out_mp4)
+    preview_src = outs[0]
+    review_src = outs[1]
+
+    # Copy episode metadata.txt into final/ so export picks it up automatically
+    meta_src = ep / "metadata.txt"
+    if meta_src.exists():
+        shutil.copy2(meta_src, final_dir / "metadata.txt")
 
     # Preview
     preview = final_dir / f"preview-{ver}.mp4"
-    run(["ffmpeg", "-v", "error", "-y", "-i", outs[0], "-vf", "scale=360:640", "-c:v", "libx264", "-b:v", "600k",
+    run(["ffmpeg", "-v", "error", "-y", "-i", preview_src, "-vf", "scale=360:640", "-c:v", "libx264", "-b:v", "600k",
          "-preset", "slow", "-c:a", "aac", "-b:a", "80k", "-movflags", "+faststart", preview])
 
     # Covers
@@ -678,7 +694,7 @@ def cmd_finish(args):
 
     # QA sheets
     red_y = 0.62 if style == "iso-scale-zoom" else (0.71 if style == "geo-chibi-map" else (0.68 if style == "whatif-flat" else (0.78 if style == "comic-toon" else 0.77)))
-    make_review_sheet(outs[1], final_dir / f"review-sheet-{ver}.jpg", fps=1.0, red_line_y=red_y)
+    make_review_sheet(review_src, final_dir / f"review-sheet-{ver}.jpg", fps=1.0, red_line_y=red_y)
     if style == "iso-scale-zoom" and (ep / "build" / "zoom.json").exists():
         run([PY, STYLES / "iso-scale-zoom" / "tools" / "zoom_check.py", ep, final_dir / f"zoom-check-{ver}.jpg"], check=False)
 

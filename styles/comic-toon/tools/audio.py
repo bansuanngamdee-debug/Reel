@@ -1,10 +1,10 @@
-"""Comic SFX + playful pizzicato/marimba BGM mixer for comic-toon episodes.
+"""Comic SFX + BGM mixer for comic-toon episodes.
 Usage: python audio.py <episode_dir>
 
-Reads <ep>/build/events.json (via engine/render.js events), synthesizes comic SFX
-(`wind`, `snap`, `thud`, `pop`, `jab`, `slice`, `smoke_fight`, `gasp_sting`, `whoosh`),
-generates a lighthearted comedy marimba bed, mixes with <ep>/vo.wav (if present),
-and writes <ep>/build/mix_music.wav and <ep>/build/mix_nomusic.wav (48 kHz stereo).
+Reads <ep>/build/events.json (via engine/render.js events), synthesizes comic SFX,
+loads an optional single channel BGM track (`channels/<id>/music/bgm.*`) or falls back
+cleanly to the 100% copyright-free procedural comedy marimba bed, mixes with <ep>/vo.wav
+(if present), and writes <ep>/build/mix_music.wav and <ep>/build/mix_nomusic.wav (48 kHz stereo).
 """
 import importlib.util
 import json
@@ -385,6 +385,94 @@ def build_default_tracks(dur: float, events: list[dict]) -> tuple[np.ndarray, np
     return mus, fx
 
 
+AUDIO_EXTS = (".mp3", ".wav", ".m4a", ".ogg", ".flac")
+
+
+def detect_channel_dir(ep: Path, pj: dict) -> Path | None:
+    if ep.parent.name == "episodes" and (ep.parent.parent / "channel.json").exists():
+        return ep.parent.parent
+    ch = pj.get("channel")
+    if isinstance(ch, str) and ch.strip():
+        cand = STYLE_DIR.parents[1] / "channels" / ch.strip()
+        if cand.exists():
+            return cand
+    return None
+
+
+def _find_audio_file(base_dir: Path, raw_rel: str | None, default_stem: str) -> Path | None:
+    if raw_rel:
+        p = Path(raw_rel)
+        if not p.is_absolute():
+            p = base_dir / p
+        if p.is_file():
+            return p
+    for ext in AUDIO_EXTS:
+        cand = base_dir / "music" / f"{default_stem}{ext}"
+        if cand.is_file():
+            return cand
+    return None
+
+
+def resolve_channel_bgm(ep: Path, pj: dict, ch_dir: Path | None) -> tuple[Path | None, float, float]:
+    ch_meta = {}
+    if ch_dir and (ch_dir / "channel.json").exists():
+        try:
+            ch_meta = json.loads((ch_dir / "channel.json").read_text(encoding="utf-8"))
+        except Exception:
+            ch_meta = {}
+    acfg = pj.get("audio", {})
+    ch_mus = ch_meta.get("music", {}) if isinstance(ch_meta.get("music"), dict) else {}
+    ep_mus = pj.get("music", {}) if isinstance(pj.get("music"), dict) else {}
+
+    crossfade_s = float(ep_mus.get("loop_crossfade_s", ch_mus.get("loop_crossfade_s", 0.6)))
+    default_db = float(acfg.get("music_db", -23.0))
+    bgm_db = float(ep_mus.get("db", ch_mus.get("db", -22.0)))
+
+    # 1. Episode override
+    ep_rel = ep_mus.get("file")
+    if ep_rel:
+        ep_file = _find_audio_file(ep, ep_rel, "bgm")
+        if ep_file:
+            return ep_file, bgm_db, crossfade_s
+    # 2. Optional channel-level bgm file
+    if ch_dir:
+        ch_file = _find_audio_file(ch_dir, ch_mus.get("file"), "bgm")
+        if ch_file:
+            return ch_file, bgm_db, crossfade_s
+    return None, default_db, crossfade_s
+
+
+def load_looped_bgm(path: Path, n_samples: int, crossfade_s: float = 0.6) -> np.ndarray:
+    raw = subprocess.run(
+        ["ffmpeg", "-v", "error", "-i", str(path), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"],
+        capture_output=True,
+        check=True,
+    ).stdout
+    src = np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).copy()
+    if len(src) == 0:
+        return np.zeros((n_samples, 2), dtype=np.float32)
+
+    # Normalize track RMS so YT Audio Library / Meta Sound Collection tracks sit evenly under VO
+    rms = float(np.sqrt(np.mean(src ** 2) + 1e-12))
+    gain = float(np.clip(0.14 / max(rms, 1e-5), 0.15, 4.0))
+    src = np.clip(src * gain, -0.95, 0.95)
+
+    if len(src) >= n_samples:
+        return src[:n_samples]
+
+    xf = min(int(round(max(0.0, crossfade_s) * SR)), len(src) // 4)
+    out = src.copy()
+    while len(out) < n_samples:
+        if xf > 0:
+            fade_out = np.linspace(1.0, 0.0, xf, dtype=np.float32)[:, None]
+            fade_in = np.linspace(0.0, 1.0, xf, dtype=np.float32)[:, None]
+            overlap = out[-xf:] * fade_out + src[:xf] * fade_in
+            out = np.concatenate([out[:-xf], overlap, src[xf:]], axis=0)
+        else:
+            out = np.concatenate([out, src], axis=0)
+    return out[:n_samples]
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -394,6 +482,7 @@ def main():
     pj_path = ep / "project.json"
     pj = json.loads(pj_path.read_text(encoding="utf-8")) if pj_path.exists() else {}
     acfg = pj.get("audio", {})
+    ch_dir = detect_channel_dir(ep, pj)
 
     data = extract_events(ep)
     dur = float(data["dur"])
@@ -416,16 +505,24 @@ def main():
     if len(fx) < n:
         fx = np.pad(fx, ((0, n - len(fx)), (0, 0)))
 
+    # Resolve optional single BGM override; otherwise use copyright-free procedural marimba synth
+    bgm_path, bgm_db, bgm_xf = resolve_channel_bgm(ep, pj, ch_dir)
+    if bgm_path:
+        bgm = load_looped_bgm(bgm_path, n, crossfade_s=bgm_xf)
+        print(f"[BGM] custom: {bgm_path.name} ({bgm_db:+.1f} dB, xf={bgm_xf:.1f}s)")
+    else:
+        bgm = mus
+        print(f"[BGM] procedural marimba synth ({bgm_db:+.1f} dB — 100% copyright-free)")
+
     vo_path = next((ep / name for name in ("vo.wav", "vo.mp3") if (ep / name).exists()), None)
     if vo_path:
         vo = load_vo(vo_path, n)
         sfx_gain = db(float(acfg.get("sfx_db", -9)))
-        mus_gain = db(float(acfg.get("music_db", -23)))
-        mix_music = vo + fx * sfx_gain + mus * mus_gain
+        mix_music = vo + fx * sfx_gain + bgm * db(bgm_db)
         mix_nomusic = vo + fx * sfx_gain
-        print(f"audio: VO mode ({vo_path.name}, sfx={acfg.get('sfx_db', -9)}dB, music={acfg.get('music_db', -23)}dB)")
+        print(f"audio: VO mode ({vo_path.name}, sfx={acfg.get('sfx_db', -9)}dB, music={bgm_db}dB)")
     else:
-        mix_music = mus + fx
+        mix_music = bgm + fx
         mix_nomusic = fx.copy()
         print("audio: instrumental mode")
 
@@ -435,8 +532,11 @@ def main():
         mix_music[-fo:] *= fade
         mix_nomusic[-fo:] *= fade
 
-    mix_music = np.stack([lib.limit(mix_music[:, 0], 0.65), lib.limit(mix_music[:, 1], 0.65)], axis=1).astype(np.float32)
-    mix_nomusic = np.stack([lib.limit(mix_nomusic[:, 0], 0.65), lib.limit(mix_nomusic[:, 1], 0.65)], axis=1).astype(np.float32)
+    def finalize(arr: np.ndarray) -> np.ndarray:
+        return np.stack([lib.limit(arr[:, 0], 0.65), lib.limit(arr[:, 1], 0.65)], axis=1).astype(np.float32)
+
+    mix_music = finalize(mix_music)
+    mix_nomusic = finalize(mix_nomusic)
 
     out_dir = ep / "build"
     out_dir.mkdir(parents=True, exist_ok=True)

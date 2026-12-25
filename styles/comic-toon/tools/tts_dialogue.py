@@ -28,12 +28,13 @@ SR = 48000
 FPS = 30
 
 
-def load_wav_mono_48k(wav_path: Path) -> np.ndarray:
-    raw = subprocess.run(
-        ["ffmpeg", "-v", "error", "-i", str(wav_path), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
-        capture_output=True,
-        check=True,
-    ).stdout
+def load_wav_mono_48k(wav_path: Path, speed: float = 1.0) -> np.ndarray:
+    cmd = ["ffmpeg", "-v", "error", "-i", str(wav_path)]
+    if abs(speed - 1.0) > 0.01:
+        sp = max(0.75, min(1.5, float(speed)))
+        cmd.extend(["-af", f"atempo={sp:.4f}"])
+    cmd.extend(["-ac", "1", "-ar", str(SR), "-f", "f32le", "-"])
+    raw = subprocess.run(cmd, capture_output=True, check=True).stdout
     return np.frombuffer(raw, dtype=np.float32).copy()
 
 
@@ -110,7 +111,14 @@ def main():
     vo_dir.mkdir(parents=True, exist_ok=True)
     only_set = {x.upper() for x in args.only}
 
-    print(f"[{'DRY-RUN' if args.dry_run else 'TTS'}] model={model} | lines={len(lines)} | out={vo_dir}")
+    pacing = str(dlg.get("pacing", "standard")).lower()
+    ending = str(dlg.get("ending", "standard")).lower()
+    default_pre_gap = float(dlg.get("default_pre_gap", 0.05 if pacing == "tight" else 0.15))
+    default_post_gap = float(dlg.get("default_post_gap", 0.07 if pacing == "tight" else 0.25))
+    lead_pad = 0.025 if pacing == "tight" else 0.04
+    trail_pad = 0.035 if pacing == "tight" else 0.06
+
+    print(f"[{'DRY-RUN' if args.dry_run else 'TTS'}] model={model} | pacing={pacing} | ending={ending} | lines={len(lines)} | out={vo_dir}")
     for ln in lines:
         wav = vo_dir / f"{ln['id']}.wav"
         print(f"  {ln['id']} [{ln['speaker']}:{ln['voice']}] cached={wav.exists()} text={ln['text']!r}")
@@ -146,13 +154,18 @@ def main():
     cursor = 0.0
     placed = []
     segs = []
-    for ln in lines:
+    for idx, ln in enumerate(lines):
         wav_path = vo_dir / f"{ln['id']}.wav"
-        pcm = load_wav_mono_48k(wav_path)
+        speed = float(ln.get("speed", 1.0))
+        pcm = load_wav_mono_48k(wav_path, speed=speed)
         s0, s1, _ = asr_faster.voiced_span(wav_path, thr_db=-40.0)
+        if abs(speed - 1.0) > 0.01:
+            sp = max(0.75, min(1.5, speed))
+            s0 /= sp
+            s1 /= sp
         # Keep tiny safe pad so plosives/breaths stay crisp
-        i0 = max(0, int((s0 - 0.04) * SR))
-        i1 = min(len(pcm), int((s1 + 0.06) * SR))
+        i0 = max(0, int((s0 - lead_pad) * SR))
+        i1 = min(len(pcm), int((s1 + trail_pad) * SR))
         trimmed = pcm[i0:i1]
         if len(trimmed) < int(0.1 * SR):
             trimmed = pcm
@@ -162,9 +175,16 @@ def main():
             trimmed[:fade] *= np.linspace(0.0, 1.0, fade, dtype=np.float32)
             trimmed[-fade:] *= np.linspace(1.0, 0.0, fade, dtype=np.float32)
 
-        pre_gap = float(ln.get("pre_gap", 0.15))
-        post_gap = float(ln.get("post_gap", 0.25))
-        # Optional speed factor per line (kept at 1.0 unless specified)
+        if idx == 0 and "pre_gap" not in ln and (pacing == "tight" or ending == "loop"):
+            pre_gap = 0.03
+        else:
+            pre_gap = float(ln.get("pre_gap", default_pre_gap))
+
+        if idx == len(lines) - 1 and "post_gap" not in ln and ending in ("loop", "hard_stop"):
+            post_gap = 0.0
+        else:
+            post_gap = float(ln.get("post_gap", default_post_gap))
+
         t0 = cursor + pre_gap
         dur_line = len(trimmed) / SR
         t1 = t0 + dur_line
@@ -186,7 +206,14 @@ def main():
         })
         segs.append((t0, trimmed))
 
-    tail_pad = float(dlg.get("tail_pad", 0.6))
+    if "tail_pad" in dlg:
+        tail_pad = float(dlg["tail_pad"])
+    elif ending == "loop":
+        tail_pad = 0.06
+    elif ending == "hard_stop" or pacing == "tight":
+        tail_pad = 0.22
+    else:
+        tail_pad = 0.6
     total_dur = round(cursor + tail_pad, 3)
     n_samples = int(round(total_dur * SR))
     full_mono = np.zeros(n_samples, dtype=np.float32)

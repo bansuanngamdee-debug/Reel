@@ -4,7 +4,7 @@
 - `shared/`: Core CLI (`shared/tools/reel.py`), Gemini 3.8 TTS, faster-whisper, Playwright, fonts, caches (Single Source of Truth).
 - `styles/`: 80% reusable style engines + shared style assets (`comic-toon`, `whatif-flat`, `iso-scale-zoom`, `geo-chibi-map`, `xray-body`).
 - `channels/<id>/`: 20% channel workspace (`channel.json`, `CHANNEL.md`, `channel.js`, `assets/`, `episodes/<slug>/`).
-- `exports/<id>/<slug>/`: Cloud-sync-ready upload-only deliverables (latest `* (มีเพลง).mp4`, `* (ไม่มีเพลง).mp4`, `ปก *.jpg/.png` ONLY — zero `preview-*`, `review-sheet-*`, `old-v*`, or `out/` cache).
+- `exports/<id>/<slug>/`: Cloud-sync-ready upload-only deliverables — strictly 3 files per episode: latest `* (มีเพลง).mp4` (single copyright-free master for both YouTube Shorts & Facebook/Meta Reels), `ปก *.jpg/.png`, and `metadata.txt` (YouTube Shorts + Facebook/Meta Reels copy-paste blocks). Keep `* (ไม่มีเพลง).mp4` inside `<ep>/final/` as local backup — zero `preview-*`, `review-sheet-*`, `old-v*`, or `out/` cache in `exports/`.
 - `episodes/`: Legacy/sandbox examples kept untouched unless explicitly migrated.
 
 ## 2. 80/20 Override & Promotion Rule

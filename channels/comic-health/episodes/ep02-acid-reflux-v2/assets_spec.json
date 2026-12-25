@@ -1,0 +1,24 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO letters, ZERO numbers, ZERO labels.",
+  "assets": [
+    {
+      "id": "living_room_sofa",
+      "filename": "living_room_sofa.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 cozy modern Thai living room interior in clean straight-on 1-point perspective. Upper wall (y=0.0..0.44): clean, uncluttered warm cream plaster wall (#F5EFE4) with only subtle tiny decor tucked near the very far left and right edges (a small trailing pothos leaf corner far left, faint wooden window edge far right) so the entire top center area (x=0.10..0.90, y=0.08..0.38) stays wide open and empty for a headline banner. Lower-middle (y=0.50..0.80): a cozy wide warm oatmeal-sage fabric 3-seater sofa facing straight forward in 1-point perspective with plump backrest cushions, armrests, and a clear flat horizontal seat surface around y=0.64..0.67, supported by short wooden legs standing cleanly on warm light-oak hardwood flooring (y=0.78..1.00) with baseboard trim behind the sofa. Lower-right foreground edge (x=0.68..0.96, y=0.78..0.94): edge of a small low round wooden coffee table holding an empty ceramic Thai meal bowl and wooden chopsticks (post-meal cue), leaving the sofa seat center-left completely unobstructed. Warm sunlit matte gouache flat shading, crisp hand-inked #1F1C1A dip-pen outlines. ZERO humans, ZERO characters, ZERO pets, ZERO pillows with text, ZERO TV, ZERO text, ZERO letters, ZERO numbers."
+    },
+    {
+      "id": "woman_sofa_heartburn",
+      "filename": "woman_sofa_heartburn.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/main_woman.png"],
+      "prompt": "Full-body seated pose of the EXACT same young Thai woman from the character reference (dark brown chin-length bob hair with small white side hairpin on her right, warm dusty-coral unbuttoned knit cardigan over cream t-shirt, comfy dark charcoal pants, cozy cream indoor socks). She is seated upright facing 3/4 front-right as if sitting on a sofa seat edge (thighs horizontal forward, knees bent downward at 90 degrees, lower legs and both socked feet hanging naturally downward to rest on the floor below). She leans slightly forward in mild discomfort: one hand clutching the center of her upper chest (heartburn gesture) and her other hand resting on her comfortably full stomach. COMPLETELY BLANK smooth peach skin face: ONLY a tiny simple hand-inked nose dot/curve; ZERO eyes, ZERO eyebrows, ZERO eyelashes, ZERO mouth, ZERO glasses, ZERO tears, ZERO sweat drops, ZERO red flames or glow lines on chest, ZERO sofa, ZERO chair, ZERO bench, ZERO cushion, ZERO shadow on floor, pure transparent background with generous transparent margin on all four sides. Clean flat matte gouache shading and hand-inked #1F1C1A dip-pen outline."
+    }
+  ]
+}

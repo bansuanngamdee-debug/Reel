@@ -79,6 +79,28 @@ drawPaperOverlay(ctx, { alpha: 0.20, seed: 42 });
 drawPopCaption(ctx, timing, t, { y: H * 0.748, x: 490, maxW: 740, size: 78, stroke: '#1F1C1A' });
 ```
 
+### Shorts Retention v2 APIs (Backward-Compatible)
+- **Motivated Dynamic Camera (`evalCameraTrack`):** คืน `{ zoom, x, y, shakeAmp, t }` พร้อมส่งเข้า `withCamera(ctx, cam, fn)` เพื่อขยับมุมกล้องตามจังหวะบท (เช่น Push-in ช่วง `0–2.5s`, Punch-in/Pull-out ทุก `3–5s`) รองรับ `ease`: `'cut' | 'linear' | 'eo' | 'ei' | 'eio' | 'back'` และ `opts`: `{ driftAmp, driftZoom, driftSpeed }`
+  ```js
+  import { evalCameraTrack, withCamera, drawHookBanner } from '/engine.js';
+
+  const cam = evalCameraTrack([
+    { t: 0.0, zoom: 1.0, x: 540, y: 960 },
+    { t: 2.2, zoom: 1.18, x: 520, y: 840, ease: 'eo' },
+    { t: 5.0, zoom: 1.04, x: 540, y: 920, ease: 'eio' },
+  ], t, { driftAmp: 6, driftZoom: 0.01 });
+
+  withCamera(ctx, cam, () => { /* ฉาก + ตัวละคร + Face Rig */ });
+  // Screen-Space Locked (นอก withCamera): ห้ามขยับ/สั่นตามกล้อง
+  drawHookBanner(ctx, 'กินเสร็จแล้วนอนทันที\nเกิดอะไรในท้อง?', t, { tStart: 0, tEnd: 2.8, tag: 'จริงไหม?' });
+  drawPopCaption(ctx, timing, t);
+  ```
+- **Top Curiosity Hook Banner (`drawHookBanner`):** ป้ายพาดหัวขอบหมึก TED-Ed Ink เด้งช่วง `0.0–2.8s` โซนบน (`y = 225`, `maxW = 860`) ช่วยดึงสายตาคนไถฟีดแบบปิดเสียง รองรับ `\n` และตัด 2 บรรทัดอัตโนมัติ (เรียกนอก `withCamera` เสมอ)
+- **Tight Pacing / Loop / Hard-Stop TTS (`tools/tts_dialogue.py`):** รองรับฟิลด์เสริมใน `dialogue.json` (ถ้าไม่ระบุจะใช้ค่า `standard` เดิมทุกประการ):
+  - `"pacing": "tight"` — บีบช่องว่างระหว่างบรรทัด (`pre_gap: 0.05`, `post_gap: 0.07`, บรรทัดแรก `0.03`, `lead_pad/trail_pad` กระชับ)
+  - `"ending": "loop" | "hard_stop"` — ตัดจบไวไร้ Outro (`post_gap` ท้าย `0.0`, `tail_pad: 0.06` สำหรับ `loop` หรือ `0.22` สำหรับ `hard_stop`)
+  - `"speed": 1.08` (รายบรรทัด, ช่วง `0.75–1.5`) — เร่ง/ผ่อนจังหวะผ่าน `ffmpeg atempo` แบบรักษาเสียงเดิม
+
 ### Route `/style-assets/`, `/channel/`, `/channel-assets/` & `gen_assets.py`
 - `engine/render.js` ให้บริการไฟล์ส่วนกลางจาก `G:\Reel\styles\comic-toon\assets\` ที่ URL `/style-assets/...` (ดึง `cast/` และ `organs/` ใช้ข้ามตอน/ข้ามช่องได้ตรงๆ ไม่ต้องก๊อปไฟล์ซ้ำ)
 - เมื่อตอนอยู่ใน `G:\Reel\channels\<channel>\episodes\<slug>\` (หรือมี `"channel"` ใน `project.json`), `engine/render.js` จะเปิด route `/channel/...` (เช่น `import { HEALTH_PALETTE } from '/channel/channel.js';`) และ `/channel-assets/...` สำหรับ Asset เฉพาะช่อง 20% โดยอัตโนมัติ

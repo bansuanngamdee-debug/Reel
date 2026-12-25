@@ -1,0 +1,125 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "main_guy",
+      "voice": "Puck",
+      "style": "curious, pained, brisk, energetic",
+      "text": "กินยาแก้ปวดปุ๊บ มันรู้ได้ไงว่าเราปวดเข่า?!",
+      "captions": ["กินยาแก้ปวดปุ๊บ", "มันรู้ได้ไง", "ว่าเราปวดเข่า?!"],
+      "post_gap": 0.45
+    },
+    {
+      "id": "L02",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "upbeat, energetic, playful, brisk",
+      "text": "หลีกทาง! ยาระบบ จีพีเอส พร้อมลุยแล้ว!",
+      "captions": ["หลีกทาง!", "ยาระบบ GPS", "พร้อมลุยแล้ว!"]
+    },
+    {
+      "id": "L03",
+      "speaker": "stomach",
+      "voice": "Fenrir",
+      "style": "annoyed, sarcastic, brisk",
+      "text": "จีพีเอส บ้าอะไร เดี๋ยวฉันละลายแกทิ้งตรงนี้แหละ!",
+      "captions": ["GPS บ้าอะไร!", "เดี๋ยวฉันละลายแกทิ้ง", "ตรงนี้แหละ!"]
+    },
+    {
+      "id": "L04",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "surprised, panicked, urgent, brisk",
+      "text": "เฮ้ย อย่านะ! เดี๋ยวฉันไปไม่ถึงหัวเข่า!",
+      "captions": ["เฮ้ย อย่านะ!", "เดี๋ยวไปไม่ถึง", "หัวเข่า!"],
+      "post_gap": 0.50
+    },
+    {
+      "id": "L05",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "surprised, urgent, loud, clear, brisk",
+      "text": "ว้าย เร็วเกินไป! เลี้ยวไปหัวเข่าสิโว้ย!",
+      "captions": ["ว้าย เร็วเกินไป!", "เลี้ยวไปหัวเข่า", "สิโว้ย!"]
+    },
+    {
+      "id": "L06",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "flustered, surprised, clear, brisk",
+      "text": "อ้าว! เพื่อนแยกไปที่อื่นหมดแล้ว เหลือฉันคนเดียวเลย!",
+      "captions": ["อ้าว! เพื่อนแยกไป", "ที่อื่นหมดแล้ว", "เหลือฉันคนเดียวเลย!"],
+      "post_gap": 0.62
+    },
+    {
+      "id": "L07",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "resigned, light sigh, relaxed, clear",
+      "text": "เฮ้อ... ช่างเหอะ หว่านตัวปิดความปวดไปทั่ว เดี๋ยวก็โดนเอง",
+      "captions": ["เฮ้อ... ช่างเหอะ", "หว่านตัวปิดความปวดไปทั่ว", "เดี๋ยวก็โดนเอง"],
+      "post_gap": 0.22
+    },
+    {
+      "id": "L08",
+      "speaker": "knee",
+      "voice": "Leda",
+      "style": "pained, crying out, urgent, brisk",
+      "text": "โอ๊ย ปวดเข่า! ส่งสัญญาณไปสมองด่วน!",
+      "captions": ["โอ๊ย ปวดเข่า!", "ส่งสัญญาณ", "ไปสมองด่วน!"]
+    },
+    {
+      "id": "L09",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "cheerful, relieved, energetic, brisk",
+      "text": "เจอแล้วจ้า! ปิดสวิตช์สัญญาณปวดเรียบร้อย!",
+      "captions": ["เจอแล้วจ้า!", "ปิดสวิตช์ปวด", "เรียบร้อย!"],
+      "post_gap": 0.32
+    },
+    {
+      "id": "L10",
+      "speaker": "knee",
+      "voice": "Leda",
+      "style": "amazed, relieved, happy, brisk",
+      "text": "เฮ้ย หายปวดเฉย! นี่แกมี จีพีเอส จริงเหรอ?!",
+      "captions": ["เฮ้ย หายปวดเฉย!", "นี่แกมี GPS", "จริงเหรอ?!"]
+    },
+    {
+      "id": "L11",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "playful, teasing, upbeat, brisk",
+      "text": "เปล่าเลย! ลอยมั่วทั่วตัวแล้วฟลุ๊คเจอต่างหาก!",
+      "captions": ["เปล่าเลย!", "ลอยมั่วทั่วตัว", "แล้วฟลุ๊คเจอต่างหาก!"],
+      "post_gap": 0.24
+    },
+    {
+      "id": "L12",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, friendly, confident, brisk",
+      "text": "ใช่เลยครับ ยาไม่มี จีพีเอส แต่ไหลไปทั่วเลือด แล้วปิดสวิตช์เฉพาะจุดที่ส่งสารปวด",
+      "captions": ["ยาไม่มี GPS", "แต่ไหลไปทั่วเลือด", "ปิดสวิตช์เฉพาะจุดที่ปวด"]
+    },
+    {
+      "id": "L13",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "caring, firm, reassuring, brisk",
+      "text": "เพราะยาโดนทั้งตัว เลยห้ามกินเกินขนาด และควรทานหลังอาหารเพื่อเซฟกระเพาะ ตับ ไต",
+      "captions": ["ห้ามกินเกินขนาด", "ควรทานหลังอาหาร", "เซฟกระเพาะ ตับ ไต"]
+    },
+    {
+      "id": "L14",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "friendly, playful, brisk, leading",
+      "text": "จำให้ขึ้นใจนะครับ จะได้ไม่ต้องมานั่งงงเหมือนเดิมว่า",
+      "captions": ["จำให้ขึ้นใจนะครับ", "จะได้ไม่ต้องงงอีกว่า..."]
+    }
+  ]
+}
