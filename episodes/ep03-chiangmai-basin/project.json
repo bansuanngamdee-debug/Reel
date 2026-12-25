@@ -1,0 +1,29 @@
+{
+  "title": "ทำไมเชียงใหม่ฝุ่นหนัก",
+  "parch_wide": [
+    80,
+    122,
+    -8,
+    34
+  ],
+  "parch": [
+    94,
+    106,
+    12,
+    23
+  ],
+  "rivers_bbox": [
+    97,
+    15,
+    102.5,
+    21
+  ],
+  "focus": "เชียงใหม่",
+  "highlight_country": "Thailand",
+  "style": "geo-chibi-map",
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "voice_enz250mrkvdx",
+    "style": "engaging, energetic, clear Thai geography and history documentary storyteller"
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:PromptM;src:url(/fonts/Prompt-Medium.ttf)}
+@font-face{font-family:PromptSB;src:url(/fonts/Prompt-SemiBold.ttf)}
+@font-face{font-family:PromptB;src:url(/fonts/Prompt-Bold.ttf)}
+@font-face{font-family:KanitB;src:url(/fonts/Kanit-Bold.ttf)}
+@font-face{font-family:Trirong;src:url(/fonts/Trirong-Medium.ttf)}
+@font-face{font-family:Cinzel;src:url(/fonts/Cinzel.ttf)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="c"></canvas>
+<script src="/lib.js"></script><script src="/pmap.js"></script><script src="/spr.js"></script><script src="/chibi.js"></script><script src="/hall.js"></script><script src="/episode.js"></script>
+<script>
+window.READY=(async()=>{
+  for(const f of ['PromptM','PromptSB','PromptB','KanitB','Trirong']) await document.fonts.load('40px '+f,'กขค');
+  GEO=await (await fetch('geo.json')).json(); prepGeo(); prepProv();
+  try{ FLOW=await (await fetch('flow/manifest.json')).json(); }catch(e){ FLOW={}; }
+  CAPS=await (await fetch('caps.json')).json();
+  M=await (await fetch('media.json')).json(); SAT=M.sat||[]; PARCH=M.parch; if(M.parch_wide) PARCHW=M.parch_wide; VID=M.vid||{};
+  await loadImg('img/parch.jpg'); await loadImg('img/parch_wide.jpg'); await loadImg('img/grain.png'); await loadImg('img/feather.png');
+  for(const L of SAT) await loadImg(L.src);
+  return true;
+})();
+window.bench=async(t,set)=>{ await window.READY; ctx.setTransform(1,0,0,1,0,0); ctx.fillStyle='#C9B48A'; ctx.fillRect(0,0,W,H);
+  const L=set||[['C01',{pose:'point',ex:'idle'}],['C02',{}],['C03',{pose:'cross'}],['C03',{pose:'stop',ex:'stern'}],['C04',{}],['C04',{pose:'offer',ex:'happy'}],['C05',{}],['C05',{pose:'wave'}],['C06',{}],['C06',{pose:'umbrella',ex:'worried',look:-.5}],['C07',{pose:'point'}],['C07',{pose:'thumb'}],['C01',{pose:'scroll',ex:'happy'}]];
+  L.forEach(([id,st],i)=>{ const x=150+(i%4)*260, y=430+Math.floor(i/4)*470; chibi(ctx,id,x,y,300,Object.assign({t},st)); txt(ctx,id+' '+(st.pose||''),x,y+40,{size:26,col:'#222',shadow:0}); }); return true; };
+window.cover=async()=>{ await window.READY; for(let k=0;k<3;k++){ NEED.clear(); ctx.save(); drawCover(ctx); ctx.restore(); if(!NEED.size) break; await Promise.all([...NEED].map(loadImg)); } return true; };
+window.frame=async(t)=>{
+  await window.READY;
+  for(let k=0;k<3;k++){ NEED.clear(); compose(t); if(!NEED.size) break; await Promise.all([...NEED].map(loadImg)); }
+  return true;
+};
+</script></body></html>

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "tail_pad": 0.6,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "hero",
+      "voice": "Puck",
+      "style": "lively comedic Thai young man",
+      "text": "สวัสดีครับ นี่คือตอนตัวอย่างสไตล์การ์ตูนสองมิติ",
+      "captions": ["สวัสดีครับ", "นี่คือตอนตัวอย่าง", "การ์ตูน 2D!"],
+      "pre_gap": 0.2,
+      "post_gap": 0.4
+    }
+  ]
+}

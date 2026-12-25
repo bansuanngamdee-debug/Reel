@@ -1,0 +1,17 @@
+กรุงเทพฯ กำลังจม (9:16, 83 วิ) - เครดิตภาพและฟุตเทจ
+ภาพดาวเทียม: Esri World Imagery (Esri, Maxar, Earthstar Geographics)
+แผนที่เก่า/เส้นแม่น้ำ/เขตประเทศ: ทำเองจาก Natural Earth (public domain) + OpenGISData-Thailand (chingchai, ขอบเขต กทม.)
+รัชกาลที่ 1: "King Rama I Yodfa Chulalok Portrait Drawing", Wikimedia Commons, Public domain
+กรุงเทพฯ ปี 1828: John Heaviside Clark, "View of Bangkok" 1828, Public domain
+เรือสำเภา: William Smyth / F. Finden, "Departure of a Loo Choo Junk...", Public domain
+ไทม์แลปส์ตึกสีลม: Don Ramey Logan, CC BY-SA 4.0 (Wikimedia Commons)
+น้ำท่วม 2554 (มุมสูง): Cpl. Robert J. Maurer, USMC, Public domain
+น้ำท่วม 2554 (เด็กว่ายน้ำ): Daniel Julie, CC BY 2.0
+กำแพงกระสอบทราย 2554: USMC / Cpl. Robert J. Maurer, Public domain
+ประตูระบายน้ำคลองแสนแสบ: Thaweesak Churasri, CC BY 3.0
+แม่น้ำเจ้าพระยา (วิดีโอ): Deror avi, CC BY-SA 4.0
+โมชั่นกราฟิก ภาพตัดขวาง ไอคอน ซับ เพลงและเสียงประกอบ: ทำขึ้นเองทั้งหมด
+หมายเหตุ: ประตูระบายน้ำใช้แทนภาพอุโมงค์ระบายน้ำ (ไม่มีภาพอุโมงค์ลิขสิทธิ์เปิดบน Commons) และในคลิปติดป้ายว่า "ประตูระบายน้ำ"
+
+
+v2: ตัวละครกระดาษ ของ 3D ฉากท้องพระโรง และแผนที่เขตจังหวัด ทำเองทั้งหมด (ข้อมูลเขตจังหวัดจาก provinces.geojson, Natural Earth)

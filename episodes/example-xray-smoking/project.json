@@ -1,0 +1,9 @@
+{
+  "style": "xray-body",
+  "title": "ถ้าสูบบุหรี่ทุกวัน",
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Charon",
+    "style": "calm, clear Thai documentary explainer narrator"
+  }
+}

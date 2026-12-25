@@ -1,0 +1,38 @@
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+
+# OS, Python & Node artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+__pycache__/
+*.pyc
+shared/node_modules/
+shared/cache/
+
+# Local archives & cloud-sync upload deliverables
+Compressed/
+exports/
+
+# Exploration scratch previews
+styles/*/previews/
+
+# Legacy/sandbox episode build & render artifacts
+episodes/*/build/
+episodes/*/out/
+episodes/*/work/
+episodes/*/final/
+episodes/*/qa/
+episodes/*/vo.wav
+episodes/*/vo/*.wav
+
+# Multi-channel episode build & render artifacts
+channels/*/episodes/*/build/
+channels/*/episodes/*/out/
+channels/*/episodes/*/work/
+channels/*/episodes/*/final/
+channels/*/episodes/*/qa/
+channels/*/episodes/*/vo.wav
+channels/*/episodes/*/vo/*.wav

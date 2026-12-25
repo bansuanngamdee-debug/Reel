@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <title>Comic Toon</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+    canvas { display: block; width: 1080px; height: 1920px; }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <script>
+    window.frame = function (t) {
+      window.render(t);
+      return document.getElementById('c').toDataURL('image/jpeg', 0.92);
+    };
+    window.coverFrame = function () {
+      const cv = document.getElementById('c');
+      if (typeof window.drawCover === 'function') {
+        window.drawCover(cv.getContext('2d'));
+      } else {
+        window.render(Math.min(1.0, (window.DUR || 2) * 0.1));
+      }
+      return cv.toDataURL('image/jpeg', 0.94);
+    };
+  </script>
+  <script type="module" src="/episode/film.js"></script>
+</body>
+</html>

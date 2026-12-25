@@ -1,0 +1,97 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "Clean 2D vector cartoon illustration in the style of humorous medical explainer animations (like Adobe Animate / Flash comedy shorts). Uniform crisp dark charcoal-black ink outlines (~3-4px), flat solid colors with simple 1-step cel shading, no gradients, no airbrushing, no photorealism, no text, no watermark, no drop shadow.",
+  "assets": [
+    {
+      "id": "bg_snow",
+      "filename": "bg_snow.png",
+      "aspect_ratio": "9:16",
+      "image_size": "2K",
+      "transparent": false,
+      "prompt": "Vertical 9:16 snowy winter park background scene. Soft pale sky-blue sky with 2 puffy flat white clouds at top. Distant snowy evergreen trees along horizon line around middle-height. Thick bare brown tree trunk on the left side with simple white snow mounds resting on its branches. A rounded brownish-grey bush topped with thick white snow mound on the middle-left, and another small snow-covered bush at bottom-right corner. Wide clean open white snow ground in the center and lower-center where a character can stand. No people, no text."
+    },
+    {
+      "id": "guy_idle",
+      "filename": "guy_idle.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "prompt": "Full-body standing young man facing three-quarter view slightly toward the viewer's left, centered with generous padding around him. Fluffy curly orange-ginger hair, navy blue winter peacoat with 3 small yellow buttons, chunky slate-grey scarf wrapped around neck, brown trousers, black rounded winter shoes. Both arms hanging straight down at his sides with relaxed hands. CRITICAL FACE REQUIREMENT: His face is completely BLANK smooth flat peach skin with ONLY a tiny simple curved cartoon nose in the middle — strictly NO eyes, NO pupils, NO eyelashes, NO eyebrows, NO mouth, NO lips! Also make sure the right side of his head (viewer's right side) is smooth flat hair/head contour with NO ear drawn there (ear will be composited separately)."
+    },
+    {
+      "id": "guy_grab",
+      "filename": "guy_grab.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "guy_idle",
+      "prompt": "Edit Image 1 strictly preserving the EXACT same young man, exact same scale, exact same vertical and horizontal canvas position, exact same head/hair, navy coat, scarf, brown pants, black shoes, and exact same BLANK smooth face (ONLY the tiny nose, strictly NO eyes, NO eyebrows, NO mouth). The ONLY change: bend his arm on the viewer's right side upward at the elbow so his hand reaches up and touches the viewer's right side of his curly orange hair/cheek edge. CRITICAL EAR REQUIREMENT: Strictly NO ear drawn anywhere on the viewer's right side of his head — NO peach/flesh ear, NO ear lobe, NO ear outline next to his fingers! That area must remain smooth orange curly hair and cheek edge matching Image 1. Keep the other arm hanging straight down unchanged."
+    },
+    {
+      "id": "prop_ear_frozen",
+      "filename": "prop_ear_frozen.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "prompt": "A single detached human outer ear, frostbitten cold purple-lavender skin tone (#9E82BD with #7C609E cel shadow inside folds), clean thick black cartoon outline, side-front 2D view centered in frame with plenty of padding."
+    },
+    {
+      "id": "arm_base",
+      "filename": "arm_base.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "prompt": "Isolated 2D cartoon human left forearm and relaxed open hand (palm facing slightly down/sideways), stretching diagonally from bottom-left corner up toward top-right corner of the frame. Warm light peach skin (#F7D6BF) with one clean darker peach cel-shadow strip along the underside edge (#DEB59E). Completely smooth blank peach skin along the middle of the forearm — strictly NO face, NO eyes, NO mouth, NO hair, NO sleeve."
+    },
+    {
+      "id": "arm_bulge",
+      "filename": "arm_bulge.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "arm_base",
+      "prompt": "Edit Image 1 keeping the EXACT same forearm, wrist, fingers, diagonal angle, scale, colors, and canvas position identical. The ONLY change: raise a smooth rounded swollen dome/bump (like a small round lump underneath the skin) on the upper-middle top edge of the forearm. Keep the skin completely blank and smooth — strictly NO face, NO eyes, NO mouth, NO redness."
+    },
+    {
+      "id": "prop_syringe",
+      "filename": "prop_syringe.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "prompt": "Single 2D cartoon medical syringe tilted diagonally pointing downward-right (needle tip aimed toward bottom-right). Translucent pale grey-white plastic barrel filled halfway with light sky-blue liquid, grey plunger rod pulled up, thin sharp black needle. Clean black ink outline, completely smooth blank barrel — strictly NO face, NO eyes, NO mouth, NO measurement numbers."
+    },
+    {
+      "id": "prop_scalpel",
+      "filename": "prop_scalpel.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "prompt": "Single 2D cartoon silver surgical scalpel tilted horizontally with sharp pointed blade angled slightly downward to the right. Light cool-grey metal handle and bright silver blade with crisp black ink outline. Centered with generous padding."
+    },
+    {
+      "id": "prop_tweezers",
+      "filename": "prop_tweezers.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "prompt": "Single 2D cartoon curved silver surgical forceps / tweezers entering diagonally from upper-left pointing down-right toward center. Clean metallic grey with crisp dark ink outline, NO face, NO eyes."
+    },
+    {
+      "id": "prop_ear_healthy",
+      "filename": "prop_ear_healthy.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "prompt": "A single detached healthy human outer ear, warm light peach skin (#F7D6BF) matching cartoon skin tones with simple inner ear curves shaded slightly darker (#E0B49D), crisp dark charcoal-black ink outline, centered with generous padding."
+    },
+    {
+      "id": "scene_hospital",
+      "filename": "scene_hospital.png",
+      "aspect_ratio": "9:16",
+      "image_size": "2K",
+      "transparent": false,
+      "ref": "guy_idle",
+      "prompt": "Vertical 9:16 humorous 2D cartoon hospital room medium two-shot. Soft pale blue-grey wall (#CDE4EA) with one thin vertical pale stripe on the right side. Across the bottom 35% of frame is a big puffy white hospital bed blanket with simple grey fold shadows. On the LEFT side stands a kind older male doctor facing slightly right: neatly combed grey hair, white lab coat over light green scrubs, wearing a flat white surgical face mask covering his lower face, nose, and mouth. CRITICAL FOR DOCTOR: leave the skin area above his mask (where his eyes and eyebrows go) completely smooth BLANK peach skin — strictly NO eyes, NO pupils, NO eyebrows! On the RIGHT side sits the EXACT same young man from Image 1 (fluffy curly orange-ginger hair) wearing a dark charcoal-navy polo shirt, a white criss-cross bandage taped over the viewer's right side of his head, raising his left forearm slightly so a tiny cute sculpted peach human ear is visibly growing on his inner forearm. CRITICAL FOR PATIENT: his face is completely BLANK smooth flat peach skin with ONLY a tiny simple curved nose — strictly NO eyes, NO pupils, NO eyebrows, NO mouth!"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and Indie Comedy Ink 2D cartoon illustration style matching the EXACT line art, dip-pen ink weight (#1F1C1A with subtle dry-brush taper), flat matte gouache fills, subtle colored-pencil shadow hints, and playful stylized cartoon proportions of the reference image. Consistent artist hand across the entire cast. NO text, NO letters, NO numbers, NO labels, NO logos, NO speech bubbles, NO watermarks.",
+  "assets": [
+    {
+      "id": "doctor",
+      "filename": "doctor.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Create a clean isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper background, NO green circle, NO shadow, NO floating organ, NO stomach). Waist-up front-facing slightly three-quarter portrait of the friendly Thai male doctor from the reference image (early 30s, neat dark-brown side-parted hair, bold quirky dark-brown round glasses, crisp white medical lab coat over a slate-teal crew-neck shirt #3F6B7A, stethoscope resting around his neck). Calm relaxed friendly standing posture with arms resting naturally down/low near waist — hands NOT raised near face, torso extending cleanly straight down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: The doctor's face MUST be 100% BLANK smooth warm peach skin — absolutely NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips. Keep ONLY his hair, ears, head outline, EMPTY clear wireframe round glasses rims (both lenses completely empty blank skin with ZERO eye details inside), and ONE tiny minimal curved ink nose line below the glasses bridge."
+    },
+    {
+      "id": "main_guy",
+      "filename": "main_guy.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Create a clean isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper background, NO green circle, NO shadow, NO floating organ, NO stomach). Waist-up front-facing slightly three-quarter portrait of a relatable everyday Thai young man in his mid-20s (distinct new character, NOT the doctor — NO glasses, NO lab coat, NO stethoscope). Slightly messy dark-brown short hair with a playful cowlick tuft on top, wearing a warm terracotta-ochre casual crew-neck t-shirt (#D98A46) with a small chest pocket. Relaxed natural standing posture with arms resting gently at sides/down — hands NOT blocking face, torso extending cleanly straight down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: His face MUST be 100% BLANK smooth warm peach skin — absolutely NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips. Keep ONLY his hair, ears, head outline, and ONE tiny minimal curved ink nose line."
+    },
+    {
+      "id": "main_woman",
+      "filename": "main_woman.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Create a clean isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper background, NO green circle, NO shadow, NO floating organ, NO stomach). Waist-up front-facing slightly three-quarter portrait of a relatable everyday Thai young woman in her mid-20s (NO glasses, NO lab coat, NO stethoscope). Shoulder-length dark-brown hair gently tucked behind one ear with a tiny cream hairclip, wearing a soft dusty-coral knit cardigan (#D47670) open over a simple cream crew-neck tee. Relaxed natural friendly standing posture with arms resting down — hands NOT blocking face, torso extending cleanly straight down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: Her face MUST be 100% BLANK smooth warm skin — absolutely NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips. Keep ONLY her hair, ears, head outline, and ONE tiny minimal curved ink nose line."
+    },
+    {
+      "id": "elder",
+      "filename": "elder.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Create a clean isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper background, NO green circle, NO shadow, NO floating organ, NO stomach). Waist-up front-facing slightly three-quarter portrait of a warm likable Thai older man in his early 60s (NO lab coat, NO stethoscope). Neat salt-and-pepper silver-gray swept hair, thin classic round wire reading glasses, wearing a cozy olive-sage collared polo shirt (#6E8562). Gentle relaxed posture with arms resting low — hands NOT blocking face, torso extending cleanly straight down to the bottom edge of the frame. Keep forehead/cheeks clean and simple (no heavy wrinkle lines blocking eyes/mouth). CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: His face MUST be 100% BLANK smooth warm skin — absolutely NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO mustache. Keep ONLY his hair, ears, head outline, EMPTY clear wireframe round reading glasses rims (both lenses completely empty blank skin with ZERO eye details inside), and ONE tiny minimal curved ink nose line below the glasses bridge."
+    },
+    {
+      "id": "teen",
+      "filename": "teen.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Create a clean isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper background, NO green circle, NO shadow, NO floating organ, NO stomach). Waist-up front-facing slightly three-quarter portrait of a lively Thai young teen boy (~13-16 years old, NO glasses, NO lab coat, NO stethoscope). Fluffy slightly tousled dark-brown hair, wearing a soft sky-denim blue pullover hoodie (#4E88B5) with cream drawstrings. Relaxed lively posture with arms resting down — hands NOT blocking face, torso extending cleanly straight down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: His face MUST be 100% BLANK smooth warm skin — absolutely NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips. Keep ONLY his hair, ears, head outline, and ONE tiny minimal curved ink nose line."
+    },
+    {
+      "id": "child",
+      "filename": "child.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Create a clean isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper background, NO green circle, NO shadow, NO floating organ, NO stomach). Waist-up front-facing slightly three-quarter portrait of an adorable young Thai elementary-school child (5 to 6 years old — noticeably younger and littler than a teenager, rounder chubby little-kid cheeks, larger cute head-to-shoulder ratio, smaller narrow child shoulders, NO glasses, NO lab coat, NO stethoscope). Soft fluffy dark-brown kid bowl-cut hair with a tiny playful cowlick sprout on top. Wearing a cheerful warm sunflower-yellow striped casual kid t-shirt (#E8B948 with soft cream stripes) and simple soft blue denim overall straps. Relaxed innocent little-kid standing posture with arms resting naturally down at sides — hands NOT blocking face, torso extending cleanly down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: The child's face MUST be 100% BLANK smooth warm skin — absolutely NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips. Keep ONLY hair, ears, cute round child head outline, and ONE tiny minimal cute curved ink nose line."
+    },
+    {
+      "id": "clinic_desk",
+      "filename": "clinic_desk.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Full-bleed vertical 9:16 EMPTY cozy doctor's consultation room background scene (STRICTLY NO people, NO doctors, NO patients, NO characters, NO floating organs, NO chairs blocking center). Warm off-white/cream plaster upper wall (#F5EFE4) with a soft muted sage-green wainscoting panel along the lower third, a small framed minimalist graphic poster of a heart and botanical leaf (pure simple shapes, ZERO text) and a small wooden wall shelf holding a cute potted plant positioned neatly in the upper third. Soft warm daylight glow streaming gently from a window edge on the left. Clean uncluttered open wall space across the entire middle and lower frame so cartoon characters can be composited cleanly in front."
+    },
+    {
+      "id": "clinic_desk_fg",
+      "filename": "clinic_desk_fg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "clinic_desk",
+      "thinking_level": "medium",
+      "prompt": "Create a clean FOREGROUND wooden doctor's consultation desk strip on a 100% transparent alpha background (vertical 9:16 canvas). The desk top and front panel MUST occupy ONLY the BOTTOM 28% of the image (from y=72% down to y=100% bottom edge, spanning full width edge-to-edge). The ENTIRE TOP 72% of the image MUST be 100% completely empty transparent alpha (NO wall, NO poster, NO plant, NO characters, NO shadows in upper sky area). Warm light-oak wood desk surface matching the exact TED-Ed dip-pen ink (#1F1C1A) and matte gouache style of the reference clinic room. Place only a small ceramic mug and a small pen holder on the far left edge, and a closed cream medical chart folder with a pen on the far right edge — leaving the entire middle desk surface clean and uncluttered."
+    },
+    {
+      "id": "hospital_bed",
+      "filename": "hospital_bed.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Full-bleed vertical 9:16 EMPTY bright cozy hospital recovery room background scene (STRICTLY NO people, NO doctors, NO patients, NO characters, NO floating organs). Soft warm cream-sage plaster clinic wall, pale teal-mint fabric privacy curtain pulled gently along the left side, a small wall-mounted medical monitor showing only a simple green sine wave line (ZERO text, ZERO numbers) and a minimal framed wall illustration in the upper third, plus a clean light-wood and pale-linen hospital bed headboard edge resting low near the bottom quarter. Leave clean uncluttered open wall space across the middle frame for compositing standing or seated cartoon characters."
+    }
+  ]
+}

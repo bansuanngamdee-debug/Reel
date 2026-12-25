@@ -1,0 +1,83 @@
+{
+  "title": "เกลือหนึ่งเม็ด",
+  "music": {
+    "bpm": 106,
+    "chords": [
+      [
+        57,
+        [
+          57,
+          60,
+          64,
+          67
+        ]
+      ],
+      [
+        53,
+        [
+          53,
+          57,
+          60,
+          64
+        ]
+      ],
+      [
+        48,
+        [
+          48,
+          52,
+          55,
+          59
+        ]
+      ],
+      [
+        55,
+        [
+          55,
+          59,
+          62,
+          65
+        ]
+      ]
+    ],
+    "inst": "marimba",
+    "sparkle": 84,
+    "db": -19,
+    "pattern": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      1,
+      3,
+      2
+    ],
+    "seed": 5426
+  },
+  "sfx": {
+    "seed": 3898,
+    "pitch": 1.019,
+    "db": -11
+  },
+  "cover": [
+    [
+      "เกลือหนึ่งเม็ดบนนิ้ว",
+      "1 ล้านล้านล้าน",
+      "อะตอมซ่อนอยู่ข้างใน",
+      230
+    ],
+    [
+      "ซูมเกลือหนึ่งเม็ด",
+      "801 °C",
+      "ถึงจะยอมละลาย!",
+      280
+    ]
+  ],
+  "style": "iso-scale-zoom",
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "voice_enz250mrkvdx",
+    "style": "playful, curious, energetic Thai science explainer narrator, crisp articulation, lively pace for YouTube Shorts and Reels"
+  }
+}

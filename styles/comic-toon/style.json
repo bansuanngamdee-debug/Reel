@@ -1,0 +1,27 @@
+{
+  "name": "comic-toon",
+  "display_name": "Comic Organ & Dialogue Toon (2B TED-Ed Ink)",
+  "description": "Hybrid AI layered 2D cartoon art (gemini-nano-banana-3, TED-Ed / Indie Comedy Ink style) + deterministic Canvas 2D hand-inked Universal Face Rig, eye-tracking, pose swaps, projectile physics, comic VFX, and global watercolor paper overlay.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "caption_red_line_y": 0.78,
+  "palette": {
+    "outline_color": "#1F1C1A",
+    "paper_base": "#F5EFE4",
+    "backdrop_sage": "#C4D7C5",
+    "backdrop_ochre": "#E9CF97",
+    "backdrop_coral": "#E8A695",
+    "backdrop_cyan": "#8ED2E0",
+    "caption_fill": "#FFFDF7",
+    "caption_stroke": "#1F1C1A",
+    "caption_highlight": "#FFE066",
+    "caption_alert": "#E85D4A"
+  },
+  "line_art": {
+    "style": "TED-Ed / Indie Comedy Ink 2D cartoon: expressive hand-inked dip-pen outlines (#1F1C1A) with subtle dry-brush taper, flat matte gouache fills with light colored-pencil shadow hints, global watercolor paper overlay",
+    "no_gradients": false,
+    "blank_face_rig": true,
+    "style_ref": "assets/style_ref.png"
+  }
+}

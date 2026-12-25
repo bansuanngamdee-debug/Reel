@@ -1,0 +1,13 @@
+{
+  "style": "whatif-flat",
+  "title": "ถ้าทุกคนมีค่าโชคลอยบนหัว",
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "style": "lively, expressive Thai storytelling narrator for What-If comedy and explainer shorts"
+  },
+  "audio": {
+    "sfx_db": -10,
+    "music_db": -22
+  }
+}

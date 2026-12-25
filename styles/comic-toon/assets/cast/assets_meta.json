@@ -1,0 +1,119 @@
+{
+  "doctor": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1065,
+      0.2005,
+      0.7639,
+      1.0
+    ]
+  },
+  "main_guy": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1262,
+      0.1224,
+      0.8252,
+      1.0
+    ]
+  },
+  "main_woman": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1493,
+      0.2014,
+      0.7801,
+      1.0
+    ]
+  },
+  "elder": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1192,
+      0.204,
+      0.7488,
+      1.0
+    ]
+  },
+  "kid": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1007,
+      0.1918,
+      0.7546,
+      1.0
+    ]
+  },
+  "clinic_desk": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "clinic_desk_fg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.6972,
+      1.0,
+      1.0
+    ]
+  },
+  "hospital_bed": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "child": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2141,
+      0.1519,
+      0.7847,
+      1.0
+    ]
+  }
+}

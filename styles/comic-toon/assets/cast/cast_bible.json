@@ -1,0 +1,70 @@
+{
+  "brand_style": "2B — TED-Ed / Indie Comedy Ink",
+  "style_ref": "assets/style_ref.png",
+  "ink": "#1F1C1A",
+  "paper_base": "#F5EFE4",
+  "paper_overlay_alpha": 0.22,
+  "palette": {
+    "sage": "#C4D7C5",
+    "ochre": "#E9CF97",
+    "coral": "#E8A695",
+    "teal_scrub": "#3F6B7A",
+    "terracotta": "#D98A46",
+    "dusty_coral": "#D47670",
+    "olive_sage": "#6E8562",
+    "sky_denim": "#4E88B5"
+  },
+  "cast": {
+    "doctor": {
+      "label_th": "คุณหมอ (ประจำช่อง)",
+      "role": "อธิบายกลไกจริง + แนะนำวิธีดูแลตัวเอง (Act 3)",
+      "file": "cast/doctor.png",
+      "voice": "Charon",
+      "voice_note": "อบอุ่น น่าเชื่อถือ ใจดี เป็นกันเอง"
+    },
+    "main_guy": {
+      "label_th": "พี่เอก (หนุ่มประจำช่อง)",
+      "role": "คนไข้/เจ้าของเรื่องหลัก (ชายวัยทำงาน)",
+      "file": "cast/main_guy.png",
+      "voice": "Puck",
+      "voice_note": "สดใส ขี้สงสัย ตบมุกไว"
+    },
+    "main_woman": {
+      "label_th": "น้องมินต์ (สาวประจำช่อง)",
+      "role": "คนไข้/เจ้าของเรื่อง (หญิงวัยทำงาน/เรื่องสุขภาพผู้หญิง)",
+      "file": "cast/main_woman.png",
+      "voice": "Aoede",
+      "voice_note": "เป็นธรรมชาติ คุยสนุก สื่ออารมณ์ชัด"
+    },
+    "elder": {
+      "label_th": "คุณลุงสมชาย (ผู้ใหญ่)",
+      "role": "ผู้สูงอายุ/พ่อแม่ (โรคเรื้อรัง ข้อต่อ ความดัน)",
+      "file": "cast/elder.png",
+      "voice": "Orus",
+      "voice_note": "ทุ้มนุ่ม ใจเย็น อบอุ่น"
+    },
+    "teen": {
+      "label_th": "น้องต้น (วัยรุ่น)",
+      "role": "วัยรุ่น/ม.ต้น-ปลาย (ปอดรั่ว นอนดึก กินเผ็ด/กาแฟ)",
+      "file": "cast/teen.png",
+      "voice": "Leda",
+      "voice_note": "เสียงวัยรุ่นสดใส ร่าเริง พลังเยอะ"
+    },
+    "child": {
+      "label_th": "น้องปัน (เด็กเล็ก 5-7 ขวบ)",
+      "role": "เคสเด็กเล็ก/ประถม (ฟันน้ำนม ภูมิแพ้ กินขนม นอนดึก)",
+      "file": "cast/child.png",
+      "voice": "Zephyr",
+      "voice_note": "เสียงเด็กสดใส ช่างสงสัย น่ารัก"
+    }
+  },
+  "wildcard_organ_voices": [
+    "Fenrir",
+    "Kore"
+  ],
+  "backdrops": {
+    "clinic_desk": "cast/clinic_desk.png",
+    "clinic_desk_fg": "cast/clinic_desk_fg.png",
+    "hospital_bed": "cast/hospital_bed.png"
+  }
+}

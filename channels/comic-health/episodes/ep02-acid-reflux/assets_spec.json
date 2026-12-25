@@ -1,0 +1,42 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO letters, ZERO numbers, ZERO labels.",
+  "assets": [
+    {
+      "id": "esophagus_valve_cutaway",
+      "filename": "esophagus_valve_cutaway.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Clean vertical 9:16 2D storybook medical comedy cross-section of a stylized cartoon lower esophagus tube descending straight down from the top (y=0.05..0.52) in soft warm peach-coral (#E8A695 and #F2C6B8), narrowing smoothly through a rounded muscular sphincter doorway pinch around y=0.55, and opening wide into the upper dome of a stylized stomach cavity at the bottom (y=0.62..0.95) filled with bubbling bright chartreuse-ochre digestive acid (#CAD968 and #E6E2A2). Leave a clean, uncluttered vertical corridor inside the esophagus (x=0.35..0.65, y=0.18..0.46) with smooth peach walls, and warm cream paper #F5EFE4 outside with subtle soft sage and ochre watercolor wash. Cute clean diagram style, ZERO gore, ZERO blood, ZERO realistic tissue, ZERO faces, ZERO eyes, ZERO mouth, ZERO text."
+    },
+    {
+      "id": "acid_goblin",
+      "filename": "acid_goblin.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated plump cartoon liquid acid droplet mascot centered with generous transparent margin on all sides. Cheerful rounded teardrop/blob silhouette with two tiny playful liquid splash droplets floating near its top tip, warm matte chartreuse-lime-gold gouache (#C7D856 body, #EBF29A crescent highlight on left, subtle #9EB13B bottom shade) and crisp hand-inked #1F1C1A dip-pen outline. COMPLETELY BLANK smooth center surface: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO arms, ZERO legs, ZERO text, ZERO shadow on floor, pure transparent background."
+    },
+    {
+      "id": "sphincter_guard",
+      "filename": "sphincter_guard.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated cute plump round cartoon muscular doorway-cushion mascot centered with generous transparent margin on all sides. Soft warm coral-terracotta matte gouache rounded pillow/ring body (#E29282 with #F2C0B4 highlight on left) wearing a tiny cute dark-navy security-guard peaked cap (#2E3B4E with a tiny flat gold shield badge) perched neatly on the very top rim, crisp #1F1C1A hand-inked dip-pen outline. COMPLETELY BLANK smooth front face area below the cap: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO arms, ZERO legs, ZERO text, ZERO shadow on floor, pure transparent background."
+    },
+    {
+      "id": "woman_lying_full",
+      "filename": "woman_lying_full.png",
+      "aspect_ratio": "16:9",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/main_woman.png"],
+      "prompt": "Charming horizontal 2D TED-Ed storybook illustration of the EXACT same young Thai woman from the character reference (dark brown chin-length bob hair with small white side hairpin, warm dusty-coral unbuttoned knit cardigan over cream t-shirt, comfy dark pants) lying completely flat on her back on a cozy cream mattress with her head resting on a plump white pillow on the left, hands resting contentedly on her comfortably full tummy, peaceful happy closed curved smiling eyes (^^) and gentle relaxed smile after a big delicious meal. Full body visible horizontally from head to legs, clean warm matte gouache flat shading, hand-inked #1F1C1A dip-pen outline, generous transparent margin on all sides, ZERO background room, ZERO text, ZERO Zzz letters, pure transparent background."
+    }
+  ]
+}

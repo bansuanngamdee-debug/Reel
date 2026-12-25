@@ -1,0 +1,76 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "tail_pad": 0.65,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "guy",
+      "voice": "Puck",
+      "style": "shivering, freezing cold, comedic Thai young man",
+      "text": "โอ๊ย หนาวจนหูชาไปหมดแล้วเนี่ย!",
+      "captions": ["โอ๊ย!", "หนาวจน", "หูชา", "ไปหมดแล้ว!"],
+      "pre_gap": 0.45,
+      "post_gap": 0.80
+    },
+    {
+      "id": "L02",
+      "speaker": "guy",
+      "voice": "Puck",
+      "style": "panicked, shocked, hilarious screaming Thai young man",
+      "text": "เฮ้ย! หูฉันหลุดไปแล้ว!",
+      "captions": ["เฮ้ย!", "หูฉัน", "หลุด", "ไปแล้ว!"],
+      "pre_gap": 0.08,
+      "post_gap": 0.55
+    },
+    {
+      "id": "L03",
+      "speaker": "arm",
+      "voice": "Fenrir",
+      "style": "nervous, worried, defensive",
+      "text": "เดี๋ยวก่อน! ฉันไม่ได้ป่วยนะ จะฉีดยาฉันทำไม?",
+      "captions": ["เดี๋ยวก่อน!", "ฉันไม่ได้ป่วย", "จะฉีดยา", "ทำไมเนี่ย?"],
+      "pre_gap": 0.35,
+      "post_gap": 0.18
+    },
+    {
+      "id": "L04",
+      "speaker": "syringe",
+      "voice": "Aoede",
+      "style": "cheerful, mischievous, calm female cartoon nurse tool speaking Thai",
+      "text": "รู้แล้วจ้า แค่จะให้ช่วยเพาะหูใหม่แป๊บเดียวเอง",
+      "captions": ["รู้แล้วจ้า!", "แค่ให้ช่วย", "เพาะหูใหม่", "แป๊บเดียวเอง"],
+      "pre_gap": 0.08,
+      "post_gap": 2.95
+    },
+    {
+      "id": "L05",
+      "speaker": "arm",
+      "voice": "Fenrir",
+      "style": "shocked, panicked, loud",
+      "text": "เฮ้ย! ทำไมมีหูมางอกบนแขนฉันเนี่ย!",
+      "captions": ["เฮ้ย!", "ทำไมมีหู", "มางอกบน", "แขนฉันเนี่ย!"],
+      "pre_gap": 0.08,
+      "post_gap": 0.45
+    },
+    {
+      "id": "L06",
+      "speaker": "guy",
+      "voice": "Puck",
+      "style": "confused, baffled, annoyed Thai patient asking his doctor",
+      "text": "หมอครับ ทำไมหมอเอาหูมาเพาะบนแขนผมอะ?",
+      "captions": ["หมอครับ!", "ทำไมเอาหู", "มาเพาะบน", "แขนผมอะ?"],
+      "pre_gap": 0.25,
+      "post_gap": 0.25
+    },
+    {
+      "id": "L07",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "calm, deadpan, authoritative older Thai doctor explaining simply",
+      "text": "นี่เรียกว่าการเพาะใบหูใต้ผิวหนังครับ พอเลือดเลี้ยงครบ หมอค่อยย้ายกลับไปแปะที่หัวให้",
+      "captions": ["นี่เรียกว่า", "เพาะใบหู", "ใต้ผิวหนังครับ", "พอเลือดเลี้ยงครบ", "ค่อยย้ายกลับ", "ไปแปะให้!"],
+      "pre_gap": 0.08,
+      "post_gap": 0.35
+    }
+  ]
+}

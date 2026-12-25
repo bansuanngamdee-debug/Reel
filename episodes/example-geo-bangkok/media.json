@@ -1,0 +1,87 @@
+{
+ "sat": [
+  {
+   "src": "sat/sat_z6.jpg",
+   "bb": [
+    91.999512,
+    1.999106,
+    112.000122,
+    24.001308
+   ],
+   "z": 0
+  },
+  {
+   "src": "sat/sat_z9.jpg",
+   "bb": [
+    98.800049,
+    12.399695,
+    102.200317,
+    16.200169
+   ],
+   "z": 9.7
+  },
+  {
+   "src": "sat/sat_z12.jpg",
+   "bb": [
+    100.250072,
+    13.450064,
+    100.850029,
+    14.049999
+   ],
+   "z": 12
+  },
+  {
+   "src": "sat/sat_z15.jpg",
+   "bb": [
+    100.470003,
+    13.729995,
+    100.529999,
+    13.770002
+   ],
+   "z": 15
+  }
+ ],
+ "parch": [
+  95,
+  8,
+  106.5,
+  21
+ ],
+ "vid": {
+  "skyline": {
+   "dir": "vid/skyline",
+   "n": 90,
+   "fps": 30
+  },
+  "boats": {
+   "dir": "vid/boats",
+   "n": 126,
+   "fps": 30
+  }
+ },
+ "rama1": "photo/rama1_3.jpg",
+ "junk": "photo/junk_2.jpg",
+ "oldbkk": "photo/oldbkk_2.jpg",
+ "oldbkk2": "photo/oldbkk_3.jpg",
+ "skyline_photo": "photo/oldbkk_4.jpg",
+ "flood_a": "photo/flood2011_2.jpg",
+ "flood_b": "photo/flood2011_1.jpg",
+ "tunnel": "photo/tunnel_1.jpg",
+ "cr": {
+  "sat": "ภาพดาวเทียม: Esri World Imagery",
+  "rama1": "Wikimedia Commons (PD)",
+  "junk": "W. Smyth / F. Finden (PD)",
+  "oldbkk": "John Heaviside Clark, 1828 (PD)",
+  "oldbkk2": "Rijksmuseum (CC0)",
+  "skyline_photo": "John Thomson 1865, Wellcome (CC BY 4.0)",
+  "skyline": "วิดีโอ: Don Ramey Logan (CC BY-SA 4.0)",
+  "boats": "วิดีโอ: Deror avi (CC BY-SA 4.0)",
+  "flood_a": "ภาพ: Cpl. Robert J. Maurer, USMC (PD)",
+  "flood_b": "ภาพ: Daniel Julie (CC BY 2.0)",
+  "tunnel": "Thaweesak Churasri (CC BY 3.0)",
+  "dyke": "USMC / Cpl. R. J. Maurer (PD)",
+  "irony": "ภาพ: Wolfgang Weber (CC BY 3.0)"
+ },
+ "dyke": "photo/dyke_1.jpg",
+ "irony": "photo/skyline_1.jpg"
+}

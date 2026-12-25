@@ -1,0 +1,166 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "tail_pad": 0.55,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "capsule",
+      "voice": "Kore",
+      "style": "confident, upbeat, brisk",
+      "text": "หลีกทาง! ยาแก้ปวดระบบ จีพีเอส มาแล้ว!",
+      "captions": ["หลีกทาง!", "ยาแก้ปวดระบบ GPS", "มาแล้ว!"],
+      "pre_gap": 0.18,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L02",
+      "speaker": "stomach",
+      "voice": "Fenrir",
+      "style": "deadpan, sarcastic, brisk",
+      "text": "จีพีเอส อะไรของแก เดี๋ยวฉันละลายแกทิ้งตรงนี้แหละ",
+      "captions": ["GPS อะไรของแก", "เดี๋ยวฉันละลายแกทิ้ง", "ตรงนี้แหละ"],
+      "pre_gap": 0.08,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L03",
+      "speaker": "capsule",
+      "voice": "Kore",
+      "style": "shocked, panicked, loud",
+      "text": "เฮ้ย! อย่าเพิ่งละลายสิ ฉันต้องไปช่วยหัวเข่าที่ปวดอยู่!",
+      "captions": ["เฮ้ย!", "อย่าเพิ่งละลายสิ!", "ฉันต้องไปช่วย", "หัวเข่าที่ปวดอยู่!"],
+      "pre_gap": 0.08,
+      "post_gap": 0.12
+    },
+    {
+      "id": "L04",
+      "speaker": "stomach",
+      "voice": "Fenrir",
+      "style": "smug, teasing, brisk",
+      "text": "ละลายเสร็จก็ไปขึ้นรถไฟสายเลือดข้างล่างเอาเองนะ",
+      "captions": ["ละลายเสร็จก็ไป", "ขึ้นรถไฟสายเลือด", "ข้างล่างเอาเองนะ"],
+      "pre_gap": 0.22,
+      "post_gap": 0.18
+    },
+    {
+      "id": "L05",
+      "speaker": "capsule",
+      "voice": "Kore",
+      "style": "panicked, dizzy, fast",
+      "text": "ว้าย! เร็วเกินไปแล้ว! เลี้ยวขวาไปหัวเข่าสิโว้ย!",
+      "captions": ["ว้าย!", "เร็วเกินไปแล้ว!", "เลี้ยวขวาไป", "หัวเข่าสิโว้ย!"],
+      "pre_gap": 0.14,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L06",
+      "speaker": "capsule",
+      "voice": "Kore",
+      "style": "panicked, frantic, yelling fast, breathless",
+      "text": "อ้าว เพื่อนแยกไปสมอง ไปฟัน ลอยมั่วทั่วตัวเลย!",
+      "captions": ["อ้าว!", "แยกไปสมอง ไปฟัน", "ลอยมั่วทั่วตัวเลย!"],
+      "pre_gap": 0.08,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L07",
+      "speaker": "capsule",
+      "voice": "Kore",
+      "style": "resigned, tired sigh, giving up, deadpan casual",
+      "text": "ช่างเหอะ! โยนตัวปิดปวดหว่านไปทั่ว เดี๋ยวก็โดนเอง!",
+      "captions": ["ช่างเหอะ!", "โยนตัวปิดปวดหว่านไปทั่ว", "เดี๋ยวก็โดนเอง!"],
+      "pre_gap": 0.22,
+      "post_gap": 0.16
+    },
+    {
+      "id": "L08",
+      "speaker": "knee",
+      "voice": "Leda",
+      "style": "in pain, frantic, brisk",
+      "text": "โอ๊ย ปวดเข่า! ส่งสัญญาณไปสมองด่วนเลย!",
+      "captions": ["โอ๊ย ปวดเข่า!", "ส่งสัญญาณไปสมอง", "ด่วนเลย!"],
+      "pre_gap": 0.14,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L09",
+      "speaker": "capsule",
+      "voice": "Kore",
+      "style": "cheerful, upbeat, bright, brisk",
+      "text": "มาแล้วจ้า! ปิดสวิตช์สัญญาณปวดเรียบร้อย!",
+      "captions": ["มาแล้วจ้า!", "ปิดสวิตช์สัญญาณปวด", "เรียบร้อย!"],
+      "pre_gap": 0.08,
+      "post_gap": 0.72
+    },
+    {
+      "id": "L10",
+      "speaker": "knee",
+      "voice": "Leda",
+      "style": "relieved, amazed, brisk",
+      "text": "เฮ้ย หายปวดเฉย! นี่แกมี จีพีเอส จริงเหรอ?",
+      "captions": ["เฮ้ย หายปวดเฉย!", "นี่แกมี GPS จริงเหรอ?"],
+      "pre_gap": 0.08,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L11",
+      "speaker": "capsule",
+      "voice": "Kore",
+      "style": "cheeky, playful, brisk",
+      "text": "เปล่าเลย ลอยมั่วทั่วตัวแล้วฟลุ๊คเจอต่างหาก!",
+      "captions": ["เปล่าเลย...", "ลอยมั่วทั่วตัว", "แล้วฟลุ๊คเจอต่างหาก!"],
+      "pre_gap": 0.08,
+      "post_gap": 0.28
+    },
+    {
+      "id": "L12",
+      "speaker": "main_guy",
+      "voice": "Puck",
+      "style": "curious, surprised, brisk",
+      "text": "คุณหมอครับ สรุปยาแก้ปวดไม่รู้จุดปวดเหรอครับ?",
+      "captions": ["คุณหมอครับ", "สรุปยาแก้ปวด", "ไม่รู้จุดปวดเหรอครับ?"],
+      "pre_gap": 0.18,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L13",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, friendly, brisk, clear",
+      "text": "ใช่ครับ ยาไม่มี จีพีเอส กระเพาะจะละลายเข้ากระแสเลือด แล้วไหลไปทั่วร่างกายเลย",
+      "captions": ["ใช่ครับ ยาไม่มี GPS", "ละลายเข้ากระแสเลือด", "ไหลไปทั่วร่างกายเลย"],
+      "pre_gap": 0.10,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L14",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "calm, clear, brisk",
+      "text": "แต่จุดที่เจ็บจะสร้างสารปวดออกมา ยาที่ผ่านเลยปิดสวิตช์ได้พอดี สมองก็หยุดเจ็บครับ",
+      "captions": ["จุดที่เจ็บสร้างสารปวด", "ยาเลยปิดสวิตช์ได้พอดี", "สมองก็หยุดเจ็บครับ"],
+      "pre_gap": 0.08,
+      "post_gap": 0.12
+    },
+    {
+      "id": "L15",
+      "speaker": "main_guy",
+      "voice": "Puck",
+      "style": "realizing, curious, brisk",
+      "text": "อ๋อ งั้นอวัยวะอื่นก็โดนยาไปด้วยใช่ไหมครับ?",
+      "captions": ["อ๋อ...", "งั้นอวัยวะอื่น", "ก็โดนยาไปด้วยใช่ไหมครับ?"],
+      "pre_gap": 0.10,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L16",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, caring, brisk, clear",
+      "text": "ถูกต้องครับ เลยห้ามกินเกินขนาดหรือตอนท้องว่าง เพราะจะกัดกระเพาะและทำให้ตับกับไตทำงานหนักนะครับ",
+      "captions": ["ถูกต้องครับ!", "ห้ามกินเกินขนาด", "หรือตอนท้องว่าง", "ระวังกระเพาะ ตับ และไตนะครับ"],
+      "pre_gap": 0.08,
+      "post_gap": 0.12
+    }
+  ]
+}

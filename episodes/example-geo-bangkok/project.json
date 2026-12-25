@@ -1,0 +1,29 @@
+{
+  "title": "กรุงเทพฯ กำลังจม",
+  "parch_wide": [
+    80,
+    122,
+    -8,
+    34
+  ],
+  "parch": [
+    95,
+    106.5,
+    8,
+    21
+  ],
+  "rivers_bbox": [
+    97,
+    12,
+    102.5,
+    21
+  ],
+  "focus": "กรุงเทพมหานคร",
+  "highlight_country": "Thailand",
+  "style": "geo-chibi-map",
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore",
+    "style": "engaging, clear Thai geography and history storyteller"
+  }
+}

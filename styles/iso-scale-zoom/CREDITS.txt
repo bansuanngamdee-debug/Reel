@@ -1,0 +1,13 @@
+isometric-3d-scale-zoom-short - credits and licences
+
+Bundled
+- three.js r169 (engine/lib/three) - MIT licence (engine/lib/three/LICENSE)
+- Anuphan + Kanit fonts by Cadson Demak (engine/fonts) - SIL Open Font License 1.1 (engine/fonts/FONT-LICENSE-OFL.txt)
+- Everything else is original code: every 3D model is built from primitives in code, every texture is drawn in code,
+  every SFX and the music are synthesized in engine/audio_lib.py. No game assets, no samples, no third-party models.
+- examples/blood-drop/vo/*.mp3: the เลือดหนึ่งหยด voice-over made with ElevenLabs (eleven_v4).
+
+Downloaded at setup (NOT bundled)
+- Playwright 1.58 + Chromium (npm) - Apache 2.0 / BSD
+
+Nothing needs crediting in the video description.

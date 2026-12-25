@@ -1,0 +1,9 @@
+{
+  "style": "xray-body",
+  "title": "ถ้าดื่มน้ำหวานทุกวัน",
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "voice_enz250mrkvdx",
+    "style": "engaging, clear, slightly dramatic Thai science Reel narrator, crisp Thai pronunciation, lively documentary pace"
+  }
+}

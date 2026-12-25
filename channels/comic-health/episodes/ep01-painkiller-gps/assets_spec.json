@@ -1,0 +1,51 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO letters, ZERO numbers, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "stomach_cutaway",
+      "filename": "stomach_cutaway.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Clean vertical 9:16 2D storybook cross-section inside a stylized cute cartoon stomach cavity. Soft warm coral-peach curving stomach walls (#E8A695 and #F2C6B8) framing an open center, narrow esophageal entrance tube opening from top-center, and a calm translucent pale-ochre and sage digestive liquid pool at the bottom 25% with a few soft stylized bubbles. Leave a large clean, uncluttered flat smooth warm-peach wall patch on the upper-left wall (around x=0.18..0.44, y=0.26..0.46) with NO folds or lines so a cartoon face can be drawn on it later. Background outside the stomach wall is warm cream paper #F5EFE4. ZERO eyes, ZERO mouth, ZERO text, ZERO gore."
+    },
+    {
+      "id": "blood_vessel_cutaway",
+      "filename": "blood_vessel_cutaway.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Clean vertical 9:16 2D storybook cutaway of a wide, stylized cartoon bloodstream highway tunnel sweeping smoothly from upper-left to lower-right (and branching softly toward the right and bottom) on a warm cream paper #F5EFE4 backdrop. Soft matte terracotta-coral vessel walls (#D47670 and #E8A695) with pale rosy-cream interior stream, subtle flowing swirl lines, and 4 to 5 small flat-shaded cartoon red blood cell discs drifting softly in the background. Keep the central vessel corridor spacious and uncluttered so animated pill characters can surf along it cleanly. ZERO gore, ZERO wet realism, ZERO faces, ZERO text."
+    },
+    {
+      "id": "knee_joint_cutaway",
+      "filename": "knee_joint_cutaway.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Clean vertical 9:16 2D storybook medical comedy cross-section of a cartoon knee joint on a warm cream paper #F5EFE4 background with a soft sage-green watercolor wash behind it. Stylized smooth warm-ivory upper thigh bone end coming from top and lower shin bone end from bottom, meeting around a big plump rounded soft warm-peach/coral joint cushion in the center (roughly x=0.28..0.72, y=0.38..0.60). Keep the center of that rounded joint cushion completely smooth, bright, and uncluttered so a cartoon face can be overlaid directly on it later. Cute diagram style, ZERO gore, ZERO blood, ZERO realistic tendons, ZERO faces, ZERO text."
+    },
+    {
+      "id": "capsule",
+      "filename": "capsule.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated vertical upright 2D cartoon medicine capsule pill centered with generous transparent margin on all sides. Top half is warm coral-red (#E26352), bottom half is warm ivory cream (#FFFDF7), separated by a clean horizontal hand-inked seam line (#1F1C1A), subtle matte gouache highlight strip on the left side, crisp #1F1C1A dip-pen outline. COMPLETELY BLANK smooth front surface: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO arms, ZERO legs, ZERO text, ZERO shadow on floor, pure transparent background."
+    },
+    {
+      "id": "drug_orb",
+      "filename": "drug_orb.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated round 2D cartoon medicine molecule mascot sphere centered with generous transparent margin. Warm golden-ochre (#E9B95B) matte gouache sphere with a soft coral-cream crescent highlight and crisp #1F1C1A hand-inked dip-pen outline, plus a tiny cute glowing medicine-cross emblem badge near the very bottom rim (leaving the entire upper and middle face area completely blank and clean). COMPLETELY BLANK face: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO limbs, ZERO text, pure transparent background."
+    }
+  ]
+}
