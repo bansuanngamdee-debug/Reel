@@ -1,0 +1,60 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "detective_board_bg",
+      "filename": "detective_board_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 rich, cozy vintage TED-Ed storybook detective study room in warm 1-point perspective with genuine 3D room depth. Upper warm cream plaster wall (y=0.00..0.14) with subtle warm wood crown molding trim and soft golden sunlight depth (keep center y=0.08..0.14 calm for a headline pill). Elevated across the upper-middle back wall (y=0.14..0.46, x=0.06..0.94) hangs a large clean rectangular dark walnut wood-framed warm tan corkboard (#C99A6B) with a completely flat, soft matte cork interior. CRITICAL: the corkboard surface must be 100% EMPTY and unobstructed — ZERO photos, ZERO pinned notes, ZERO cards, ZERO strings, ZERO thumbtacks, ZERO tape, ZERO marks on the cork. Give the room real cozy 3D depth below and around the board: warm honey-walnut wood wainscoting wall paneling behind the desk, perspective side walls with edges of dark wooden bookshelves tucked on the far left and far right edges, a soft warm sunlit window glow on the far upper-left edge, and a cute small vintage green-shaded brass banker's lamp resting near the very far left corner of the desk (keep the entire center wide open!). Across the lower-middle (y=0.61..0.73) sits a wide, solid warm honey-oak wooden detective desk surface seen from slightly above in gentle 1-point perspective, running side-to-side so small cartoon mascot characters can stand solidly ON TOP of the wooden desk top (feet near y=0.63..0.66). Below the desk front lip (y=0.73..1.00) show dark walnut desk front drawers and warm oak plank floorboards grounded with soft shadows for authentic 3D room depth. Crisp hand-inked #1F1C1A dip-pen outlines, warm flat matte gouache shading. STRICT: ZERO people, ZERO animals, ZERO characters, ZERO folders or clutter in the center of the desk, ZERO text, ZERO letters, ZERO numbers, ZERO signs."
+    },
+    {
+      "id": "throat_nasal_cutaway",
+      "filename": "throat_nasal_cutaway.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 clean, friendly, charming 100% NON-GORE TED-Ed educational 2D side-profile cross-section diagram of a stylized cute cartoon human head, nose, mouth, and neck facing LEFT on a flat warm cream paper background (#F5EFE4). Keep generous clean warm cream space above the head (y=0.0..0.18) and below the shoulders (y=0.78..1.00). Show the outer head silhouette in flat soft warm peach skin with neat dark-brown hair cap on top. Inside the profile clearly carve smooth flat matte color-coded tunnels: (1) an upper sky-sage nasal cavity tunnel (#D8E7DF) starting from the nostril opening on the left and curving smoothly backward and down to the back throat junction; (2) a middle soft-peach mouth cavity (#F6D8C8) starting from the open lips on the left with a simple rounded flat coral tongue along the bottom and curving back into the same wide open throat junction; (3) keep the soft-palate junction roof area between the back of the mouth and nasal tunnel completely OPEN and uncluttered so an animated swinging door flap can be drawn on top later; (4) below the throat junction split cleanly into TWO distinct vertical tubes going down: the REAR tube is a smooth warm coral-peach esophagus (#E8A695) and the FRONT tube is a pale sky-blue windpipe (#C9DDE8) with a few simple horizontal cartilage rings. Crisp hand-inked #1F1C1A dip-pen outlines, warm flat matte gouache shading. STRICT: ZERO gore, ZERO blood, ZERO wet tissue, ZERO scary realistic teeth, ZERO eyes, ZERO eyebrows, ZERO facial expression, ZERO arrows, ZERO dashed lines, ZERO labels, ZERO text, ZERO letters, ZERO numbers."
+    },
+    {
+      "id": "guy_rice_sneeze",
+      "filename": "guy_rice_sneeze.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/main_guy.png"],
+      "prompt": "Single isolated waist-up 3/4 front 2D cartoon character matching the EXACT same friendly young Thai man from main_guy.png (neat short dark-brown hair, warm peach skin, wearing a warm mustard-ochre casual button-up shirt with a cream undershirt collar peeking at the neck). Comedic startled mid-meal pose: his right hand holds up a simple silver stainless-steel spoon heaped with fluffy white jasmine rice near upper chest level, and his left hand holds the side of a warm cream ceramic rice bowl filled with fluffy white rice at waist/lower-chest level. Slight lively shoulder shrug as if about to laugh while eating. Generous pure transparent margin on all four sides. STRICT BLANK FACE: completely smooth blank warm-peach face with ONLY one tiny minimal curved nose line — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO flying rice in the air, ZERO table, ZERO background, pure transparent background."
+    },
+    {
+      "id": "detective_brain",
+      "filename": "detective_brain.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute plump 2D storybook cartoon mascot character: a friendly rounded rosy-coral (#E8A695) stylized cartoon Brain dressed as a charming Sherlock detective. Perched neatly on top of the brain is a cute tan-ochre plaid deerstalker detective cap with ear flaps tied up cleanly. Draped around the lower rim is a tiny warm tweed-brown detective shoulder capelet collar with a neat button. One little cartoon hand on the right is raised holding a chunky round magnifying glass outward slightly to the side (not blocking the face), the other hand points upward thoughtfully. Two tiny cute rounded sneakers underneath. Keep the large central front area of the rosy-coral brain smooth, soft, and completely uncluttered warm pale-peach (#F7D9CE) for a cartoon face overlay (put soft subtle rounded brain groove lines only around the outer rim, keeping the center completely smooth). Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO gore, ZERO wet tissue, ZERO creepy texture, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow."
+    },
+    {
+      "id": "rice_witness",
+      "filename": "rice_witness.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute plump 2D storybook cartoon mascot character: an adorable rounded oval creamy-white Thai jasmine rice grain (#FAF5E8 with soft warm oatmeal shading along one side, crisp hand-inked #1F1C1A dip-pen outline). Expressive stubby cartoon arms raised frantically upward near its upper sides in shocked alarm, two tiny cute rounded sneakers peeking underneath. Large smooth uncluttered creamy-white center front area completely blank for a cartoon face overlay. Flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow."
+    },
+    {
+      "id": "uvula_gatekeeper",
+      "filename": "uvula_gatekeeper.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute plump 2D storybook cartoon mascot character: a charming rounded upside-down teardrop / plump bean-shaped rosy-coral (#E8968A) soft-palate gatekeeper mascot dressed as a tiny cartoon security guard. Perched cleanly on top is a cute dark-navy security guard cap with a tiny blank gold star badge (zero letters or text). Hanging lightly across its lower front chest on a thin blue lanyard is a tiny cute silver whistle. Expressive stubby cartoon arms raised sheepishly and defensively near its sides, two tiny cute rounded sneakers underneath. Large smooth uncluttered pale peach-cream (#FCE7DC) center front area completely blank for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO gore, ZERO blood, ZERO wet tissue, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "dining_table_bg",
+      "filename": "dining_table_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 cozy modern Thai home dining room / kitchen interior in clean straight-on 1-point perspective. Upper cream plaster wall (y=0.0..0.44) completely clean, calm, and uncluttered warm cream (#F5EFE4) for overlaid headline banner, with only subtle tiny decor tucked near the very far left and right edges (a small sunlit window frame corner on the far left, a tiny hanging pothos vine edge on the far right). A warm oak-wood dining table top runs straight edge-to-edge horizontally across the entire bottom 26% of the frame (y=0.74..1.00), flat surface seen from slightly above eye level so a waist-up person can sit naturally behind the table edge. Resting on the far left corner of the wooden table top is one plain brushed-metal teaspoon; resting on the far right corner is one clear glass of drinking water. Leave the entire middle of the table top completely unobstructed and clean. Warm sunlit matte gouache flat shading, crisp hand-inked #1F1C1A dip-pen outlines. STRICT: ZERO people, ZERO chairs blocking the front, ZERO text, ZERO letters, ZERO numbers, ZERO signs."
+    },
+    {
+      "id": "elder_pull_capsule",
+      "filename": "elder_pull_capsule.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/elder.png"],
+      "prompt": "Single isolated waist-up / 3/4-body 2D cartoon character matching the EXACT same warm Thai uncle from elder.png (short neatly combed greying charcoal hair, warm olive-sage green collared polo shirt #6E8562 with two buttons, thin round dark wire-frame eyeglasses, warm peach skin). Facing slightly 3/4 front, comedic focused pose raising both hands in front of his chest gripping and pulling/twisting apart a single coral-red and ivory-cream two-tone capsule pill between his fingers and thumbs (show the capsule cleanly between his hands at chest level). Generous pure transparent margin on all four sides. STRICT BLANK FACE: completely smooth blank warm-peach face wearing ONLY the empty thin round dark eyeglasses frames and one tiny minimal curved nose line inside/between the frames — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO strain marks, ZERO spark lines, ZERO table, ZERO chair, ZERO background, pure transparent background."
+    },
+    {
+      "id": "capsule_cracked_powder",
+      "filename": "capsule_cracked_powder.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "capsule.png"],
+      "prompt": "Single cute 2D storybook cartoon mascot character: a plump, round, soft creamy-white medicine powder-blob character bursting/emerging out from between two cracked separated halves of the EXACT same coral-red and ivory-cream capsule shell from capsule.png. The cracked coral-red upper cap floats tilted slightly above-left and the cracked ivory-cream lower shell sits tucked slightly below-right. The big soft creamy-white rounded powder body in the center is generous, smooth, and completely uncluttered as a blank canvas for a cartoon face overlay, with a few tiny scattered cream powder specks drifting near the outer rim. Crisp hand-inked #1F1C1A dip-pen outline and warm matte gouache shading. Pure transparent background with generous transparent margin on all sides. STRICT: ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat, ZERO text, ZERO shadow on floor."
+    },
+    {
+      "id": "intestine_cutaway",
+      "filename": "intestine_cutaway.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": ["style:style_ref.png", "style:organs/stomach_cutaway.png"],
+      "prompt": "Clean vertical 9:16 2D storybook medical cutaway illustration of a cozy stylized small intestine absorption tube curving smoothly in a gentle wide S-shape from left edge (x=0.0) to right edge (x=1.0) across the middle band of the frame (y=0.30..0.72). Cross-section cutaway showing warm soft coral-peach inner lining (#E8A695) with gentle rounded smooth scalloped mucosal folds and a wide clean unobstructed cream-ochre hollow lumen inside the tube for floating golden medicine orbs to travel smoothly through. Surrounded by a soft pastel sage-green (#C4D7C5) and warm ochre (#E9CF97) watercolor wash blooming gently onto a clean warm cream paper background (#F5EFE4). Hand-inked #1F1C1A dip-pen outlines, warm flat matte gouache shading matching stomach_cutaway.png. STRICT: ZERO gore, ZERO blood, ZERO wet raw tissue, ZERO creepy texture, ZERO eyes, ZERO mouth, ZERO text, ZERO labels, ZERO orbs/pills already inside."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "bedroom_nightstand_bg",
+      "filename": "bedroom_nightstand_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 cozy modern Thai bedroom / bedside corner interior in clean straight-on 1-point perspective. Upper warm cream plaster wall (y=0.0..0.44) completely clean, calm, and uncluttered warm cream (#F5EFE4) for overlaid headline banner, with only subtle tiny decor tucked near the very far left and right edges (a small sunlit sheer curtain edge on the far left, a tiny framed minimalist leaf print corner on the far right). A warm teak-wood bedside nightstand cabinet top runs straight edge-to-edge horizontally across the entire bottom 26% of the frame (y=0.74..1.00), flat wooden surface seen from slightly above eye level so a waist-up person can stand cleanly behind the table back edge. The front face of the teak nightstand features a slightly pulled-open wooden drawer on the right side with a simple brass knob. Resting near the far left edge of the nightstand top is one small cozy warm-cream pleated bedside lamp. Leave the entire middle and right side of the nightstand top completely unobstructed and clean. Warm sunlit matte gouache flat shading, crisp hand-inked #1F1C1A dip-pen outlines. STRICT: ZERO people, ZERO bed blocking the center, ZERO text, ZERO letters, ZERO numbers, ZERO signs."
+    },
+    {
+      "id": "guy_toss_blister",
+      "filename": "guy_toss_blister.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/main_guy.png"],
+      "prompt": "Single isolated waist-up 3/4 front 2D cartoon character matching the EXACT same friendly young Thai man from main_guy.png (neat slightly messy dark charcoal hair, warm peach skin, wearing a warm terracotta/ochre casual crew-neck t-shirt). Comedic relaxed relieved pose: his right hand holds up a half-used silver-and-mint medicine foil blister pack with half of the capsules missing, casually about to toss/put it aside; his left hand waves lightly near chest level. Generous pure transparent margin on all four sides. STRICT BLANK FACE: completely smooth blank warm-peach face with ONLY one tiny minimal curved nose line — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO spark lines, ZERO table, ZERO background, pure transparent background."
+    },
+    {
+      "id": "antibiotic_knight",
+      "filename": "antibiotic_knight.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute 2D storybook cartoon mascot character: a plump upright two-tone emerald-green (#4D8B68) and warm ivory-cream (#FFFDF7) antibiotic capsule pill styled as a tiny heroic RPG knight. He wears a small cream-and-gold rounded knight helmet crest with a tiny tuft plume sitting cleanly on the very top edge of his capsule cap. On one side his little cartoon hand holds a cute rounded warm-ochre wooden/gold shield (#E9CF97), and on the other side he holds a stubby blunt golden toy-like RPG sword raised slightly in a heroic stance. Tiny cute rounded boots peeking at the bottom. Large smooth uncluttered ivory-cream front face/chest canvas in the center completely blank for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO text, ZERO letters, ZERO numbers, ZERO gore, ZERO sharp scary weapons, ZERO shadow on floor."
+    },
+    {
+      "id": "bacteria_minion",
+      "filename": "bacteria_minion.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute 2D storybook cartoon bacterium mascot: a plump squishy olive-lime (#9AB85D) and soft teal-sage (#7FA89B) rounded bean-shaped germ blob with 3 tiny soft rounded wiggly flagella tabs along its outer rim and two cute tiny rounded stubby feet. A large smooth uncluttered pale olive-cream front center area completely blank for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, warm flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO teeth, ZERO text, ZERO letters, ZERO slime gore, ZERO creepy texture, ZERO shadow on floor."
+    },
+    {
+      "id": "bacteria_boss_lv99",
+      "filename": "bacteria_boss_lv99.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "bacteria_minion.png"],
+      "prompt": "Single cute-comical 2D storybook cartoon evolved RPG superbug boss mascot inspired by the rounded blob shape of bacteria_minion.png, upgraded into a much bulkier muscular dark-plum (#5C3D5E) and crimson-berry (#C44B58) rounded spiky germ creature with blunt rounded berry bumps along its back. Wearing chunky matte slate-iron (#5B6470) rounded knight shoulder pauldrons with rivets and a tiny crooked golden spiked crown sitting jauntily on top of its head. Comical buff cartoon arms flexed outward in a triumphant boss pose, tiny sturdy boots below. Large smooth uncluttered muted lavender-cream front center chest/face canvas completely blank for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, warm flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO teeth, ZERO blush, ZERO text, ZERO letters, ZERO numbers, ZERO gore, ZERO blood, ZERO horror vibe, ZERO shadow on floor."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "morning_kitchen_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "guy_boba_morning": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1817,
+      0.1224,
+      0.9097,
+      1.0
+    ]
+  },
+  "liver_factory_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "liver_worker": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1455,
+      0.1494,
+      0.8633,
+      0.8574
+    ]
+  },
+  "fat_blob": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1338,
+      0.1748,
+      0.8203,
+      0.9199
+    ]
+  },
+  "alcohol_intruder": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2061,
+      0.0947,
+      0.8564,
+      0.9209
+    ]
+  },
+  "guy_party_night": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0977,
+      0.0742,
+      0.8867,
+      1.0
+    ]
+  }
+}

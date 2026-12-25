@@ -328,6 +328,7 @@ export function drawHookBanner(ctx, text, t, opts = {}) {
     bg = '#FFE066',
     textColor = '#1F1C1A',
     tag = '',
+    tagSize = 44,
     tagBg = '#E85D4A',
     tagColor = '#FFFDF8',
   } = opts;
@@ -352,7 +353,7 @@ export function drawHookBanner(ctx, text, t, opts = {}) {
 
   let fontSize = size;
   const padX = 44;
-  const padY = 24;
+  const padY = 28;
   const innerMaxW = maxW - padX * 2;
   ctx.font = `700 ${fontSize}px Kanit`;
 
@@ -416,25 +417,25 @@ export function drawHookBanner(ctx, text, t, opts = {}) {
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.fillStyle = textColor;
-  const startY = -((lines.length - 1) * lineH) * 0.5 + 2;
+  const tagText = String(tag || '').trim();
+  const startY = -((lines.length - 1) * lineH) * 0.5 + (tagText ? 5 : 2);
   for (let i = 0; i < lines.length; i++) {
     ctx.fillText(lines[i], 0, startY + i * lineH);
   }
 
   // Optional top-center pill badge
-  const tagText = String(tag || '').trim();
   if (tagText) {
-    const tagFont = 28;
+    const tagFont = tagSize;
     ctx.font = `700 ${tagFont}px Kanit`;
     const tw = ctx.measureText(tagText).width;
-    const bw = tw + 34;
-    const bh = 44;
+    const bw = tw + Math.round(tagFont * 1.25);
+    const bh = Math.round(tagFont * 1.50);
     const bx = -bw * 0.5;
-    const by = py - bh * 0.56;
+    const by = py - bh * 0.62;
     traceRoundedRect(ctx, bx, by, bw, bh, bh * 0.5);
     ctx.fillStyle = tagBg;
     ctx.fill();
-    ctx.lineWidth = 4;
+    ctx.lineWidth = 5;
     ctx.strokeStyle = ink;
     ctx.stroke();
     ctx.fillStyle = tagColor;

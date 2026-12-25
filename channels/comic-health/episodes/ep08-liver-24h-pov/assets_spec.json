@@ -1,0 +1,69 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO veins, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO watermarks, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "morning_kitchen_bg",
+      "filename": "morning_kitchen_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 CLOSE, COZY, bright Thai morning home kitchen / breakfast counter interior at straight-on eye level in warm 1-point perspective. Soft sunlit morning window with sheer cream curtain framing the far-left edge, warm butter-cream plaster back wall (keep the entire upper 35% clean and calm for a hook banner), warm honey-oak wood counter near the lower edge (roughly y=0.76..0.88) with rich paneled base below (y=0.88..1.00). A tiny muted kettle and small green potted herb tucked subtly at the far-right and far-left counter edges, leaving the entire center counter and mid-background spacious and uncluttered. Crisp hand-inked #1F1C1A dip-pen outlines, warm flat matte gouache shading, golden morning sunlight. STRICT: ZERO people, ZERO characters, ZERO drinks, ZERO text, ZERO letters, ZERO numbers."
+    },
+    {
+      "id": "guy_boba_morning",
+      "filename": "guy_boba_morning.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/main_guy.png"],
+      "prompt": "Single isolated 3/4 view 2D cartoon character matching the EXACT same friendly young Thai man from main_guy.png (neat short dark hair, warm peach skin, casual muted teal-olive collared polo shirt, dark-slate casual trousers visible at waist/hips). Extended framing from head down to hips/upper thighs touching the bottom edge cleanly (v=1.00). CRITICAL POSE: facing slightly RIGHT, happily lifting his right hand HIGH UP to hold a tall clear plastic cup of iced Thai milk tea (creamy warm-orange tea with ice cubes, dark glossy tapioca boba pearls at the bottom of the cup, clear dome lid, and thick black drinking straw) prominently up at CHIN / SHOULDER HEIGHT directly beside the right side of his face/shoulder (cup centered around y=0.38..0.56 — NOT low near stomach or bottom edge!). Generous pure transparent margin on top, left, and right sides. STRICT BLANK FACE: completely smooth blank warm-peach face with ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO glasses, ZERO background, pure transparent background."
+    },
+    {
+      "id": "liver_factory_bg",
+      "filename": "liver_factory_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 CLOSE, COZY, charming TED-Ed 2D storybook cartoon interior of a clean, bright hepatic processing factory room (a playful friendly workshop, 100% NON-GORE!). Warm muted cream-and-terracotta plaster walls with subtle vertical wood trim (keep upper 22% calm and open for a clock HUD). On the upper-left back wall (roughly x=0.07..0.42, y=0.25..0.44) sits a LARGE round brass-and-ink porthole window with COMPLETELY CLEAR flat pale sky-blue glass interior (zero curtains, zero blinds). On the upper-right back wall sits a neat curved copper-and-steel vertical intake pipe/chute descending cleanly down toward the conveyor belt (spout ending around x=0.72, y=0.52). Across the middle-back (x=0.00..1.00, y=0.54..0.63) runs a clean horizontal industrial slate-steel conveyor belt supported by short legs, with a warm oak wooden shelf tucked lightly on the right wall edge behind it. Below (y=0.64..1.00) is a clean, uncluttered warm honey-wood workshop floor in gentle 1-point perspective so small cartoon mascots can stand firmly around y=0.68..0.72 above lower captions! Crisp hand-inked #1F1C1A dip-pen outlines, warm flat matte gouache shading. STRICT: ZERO gore, ZERO veins, ZERO organs, ZERO characters, ZERO crates, ZERO sugar cubes, ZERO text, ZERO letters, ZERO numbers, ZERO clocks."
+    },
+    {
+      "id": "liver_worker",
+      "filename": "liver_worker.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY cute 2D storybook cartoon mascot character: a friendly plump smooth two-lobed Liver organ shape in ONE SINGLE UNIFORM reddish-terracotta liver color (#C45B4B with only gentle soft darker-terracotta shading near the bottom/side edges and one tiny subtle curved glossy highlight on the top-left lobe — 100% clean smooth cartoon organ, ZERO gore, ZERO veins, ZERO wet texture!). CRITICAL: the ENTIRE front surface of the liver MUST be the EXACT SAME uniform reddish-terracotta liver color (#C45B4B) — ABSOLUTELY NO pale peach oval patch, NO skin-colored circle, NO belly patch, NO separate lighter face mask, NO inner outline ring pasted on the front! Wears a cute sunny-yellow (#F2C94C) factory worker hard hat perched neatly on top (100% blank smooth yellow hat, zero letters/logos) and a neat light-blue (#8BB8D6) open utility work vest around its sides leaving the entire smooth uniform reddish-terracotta liver front wide open and unobstructed. Tiny stubby cartoon arms matching the same reddish-terracotta liver color relaxing slightly out at sides and cute rounded white-and-ink sneakers standing upright flat underneath. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uniform reddish-terracotta front — ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO inner oval outline, ZERO text, ZERO letters, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "fat_blob",
+      "filename": "fat_blob.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY cute chubby 2D storybook cartoon mascot character: a plump butter-yellow rounded fat droplet blob (#F7DC79 with soft pale-cream central front area #FFF3C4 and one tiny glossy white curved highlight on top-left). Holds a cute small rolled pastel-sage sleeping mat / pillow tucked snugly under its right arm (viewer's left). Tiny stubby cartoon arm on the opposite side and cute tiny rounded cream-and-peach slippers standing upright flat underneath. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uncluttered pale-cream front face area — ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO text, ZERO letters, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "alcohol_intruder",
+      "filename": "alcohol_intruder.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY cocky 2D storybook cartoon mascot character: a stout rebellious purple-violet liquid-drop toxin character (#7D56A8 with smooth soft lavender-cream front face area #E2D5F0) shaped like a droplet with a cool spiky flame-like purple top crest. Wears a cropped dark-charcoal (#2F2D33) sleeveless cartoon biker vest around its sides (leaving the front lavender face area wide open and unobstructed) and chunky dark-ink biker boots standing upright flat in a confident wide stance. One stubby arm resting on hip, the other raised slightly outward in a cocky gesture. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uncluttered lavender-cream front face area — ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO sunglasses, ZERO glasses, ZERO blush, ZERO text, ZERO letters, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "guy_party_night",
+      "filename": "guy_party_night.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/main_guy.png"],
+      "prompt": "Single isolated waist-up 2D cartoon portrait matching the EXACT same young Thai man from main_guy.png (neat short dark hair, warm peach skin, casual teal-olive polo shirt), warm cozy evening vibe. Happily raising a frothy amber glass mug in his right hand beside his chest/shoulder, and holding a sizzling golden grilled-pork skewer in his left hand (no text, no logos on mug). Generous pure transparent margin on top, left, and right sides; torso finishes cleanly near bottom edge. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth blank warm-peach face with ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO glasses, ZERO background, pure transparent background."
+    }
+  ]
+}

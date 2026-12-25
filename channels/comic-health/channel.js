@@ -16,15 +16,20 @@ export const HEALTH_PALETTE = {
 
 export const HEALTH_FORMATS = {
   ORGAN_DRAMA: 'organ_drama',
-  SPLIT_TEST: 'split_test',
   TIMELINE: 'timeline',
+  SPLIT_TEST: 'split_test',
+  ORGAN_COURT: 'organ_court',
+  BODY_RPG: 'body_rpg',
+  MYTH_BUSTER: 'myth_buster',
   BODY_MYSTERY: 'body_mystery',
+  POV_24H: 'pov_24h',
 };
 
 export const HEALTH_HOOK_STYLE = {
-  y: 225,
+  y: 355,
   maxW: 860,
-  size: 56,
+  size: 58,
+  tagSize: 46,
   ink: HEALTH_PALETTE.INK,
   bg: HEALTH_PALETTE.GOLD,
   textColor: HEALTH_PALETTE.INK,

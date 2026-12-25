@@ -1,0 +1,69 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "office_morning_bg",
+      "filename": "office_morning_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 cozy sunlit modern Thai morning home-office / office desk corner in clean straight-on 1-point perspective. Upper warm cream plaster wall (y=0.0..0.44) completely clean, calm, and uncluttered warm cream (#F5EFE4) for overlaid headline banner, with only subtle soft sunlight rays coming from a tiny sheer curtain edge on the far left. A warm light-oak wood office desk top runs straight edge-to-edge horizontally across the entire bottom 26% of the frame (y=0.74..1.00), flat wooden surface seen from slightly above eye level so a waist-up person can stand or sit cleanly behind the desk back edge. Resting near the very far left edge of the desk is the edge of a sleek minimalist silver laptop corner; resting near the very far right edge is a small cute terracotta potted green plant. Leave the entire middle of the desk top completely unobstructed and clean. Warm sunlit matte gouache flat shading, crisp hand-inked #1F1C1A dip-pen outlines. STRICT: ZERO people, ZERO chair blocking the center, ZERO coffee cups on the desk, ZERO text, ZERO letters, ZERO numbers, ZERO signs."
+    },
+    {
+      "id": "woman_sip_coffee",
+      "filename": "woman_sip_coffee.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/main_woman.png"],
+      "prompt": "Single isolated waist-up 3/4 front 2D cartoon character matching the EXACT same friendly young Thai woman from main_woman.png (neat dark brown shoulder-length hair, warm peach skin, wearing a warm cream and sage-green casual blouse). Comedic morning pose: her right hand holds up a tall clear plastic Thai iced-coffee cup filled with rich brown iced coffee, creamy milk swirl, floating ice cubes, domed clear lid, and a dark green straw near chest level as she is happily about to take a sip; her left hand rests lightly relaxed near her elbow. Generous pure transparent margin on all four sides. STRICT BLANK FACE: completely smooth blank warm-peach face with ONLY one tiny minimal curved nose line — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO text or logo on the cup, ZERO table, ZERO background, pure transparent background."
+    },
+    {
+      "id": "courtroom_bg",
+      "filename": "courtroom_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 charming warm TED-Ed 2D storybook courtroom interior in clean straight-on 1-point perspective. Warm honey-walnut wood-paneled back wall with soft cream plaster upper arch panels. Centered high on the upper back wall (y=0.14..0.24) is one subtle minimalist flat golden scales-of-justice emblem (no words, no crest text). Across the mid-upper center of the frame (y=0.43..0.59) sits a wide elevated walnut-wood Judge's Bench podium with clean carved rectangular front panels and a straight horizontal wooden top edge so a cute cartoon judge character can sit cleanly behind it. Below the Judge's Bench (y=0.59..1.00) is an open, completely clean, uncluttered warm honey-oak wooden courtroom floor with soft perspective planks. ZERO side lecterns, ZERO podiums on the left or right floor, ZERO chairs blocking the floor, ZERO railings cutting across the foreground. Warm inviting golden storybook lighting, flat matte gouache shading, crisp hand-inked #1F1C1A dip-pen outlines. STRICT: ZERO people, ZERO animals, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO signs."
+    },
+    {
+      "id": "judge_brain",
+      "filename": "judge_brain.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute plump 2D storybook cartoon mascot character: a friendly rounded rosy-coral (#E8A695) stylized cartoon Brain dressed as a comic courtroom judge. Perched cleanly on top of the brain is a fluffy curly ivory-white powdered judge wig with neat side curls. Around the lower rim is a cute tiny black judge robe collar with a neat white pleated jabot ruffle. One little cartoon hand on the right is raised holding a chunky warm-wood courtroom gavel upright, the other rests lightly near the front. Keep the large central front area of the rosy-coral brain smooth, soft, and completely uncluttered warm pale-peach (#F7D9CE) for a cartoon face overlay (put soft subtle rounded brain groove lines only around the outer rim, keeping the center completely smooth). Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO gore, ZERO wet tissue, ZERO creepy texture, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow."
+    },
+    {
+      "id": "stomach_plaintiff",
+      "filename": "stomach_plaintiff.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute plump 2D storybook cartoon mascot character: a charming rounded J-shaped warm-coral and soft peach (#E8A695) cartoon Stomach standing upright on two tiny cute stubby rounded sneakers. Expressive little cartoon arms: one hand clutching its side dramatically in complaint, the other arm reaching outward pointing forward to accuse someone. Large smooth uncluttered pale peach-cream (#FCE7DC) center front area completely blank for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO tear drops, ZERO gore, ZERO blood, ZERO wet tissue, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow."
+    },
+    {
+      "id": "coffee_defendant",
+      "filename": "coffee_defendant.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute cocky 2D storybook cartoon mascot character: a tall chunky plastic Thai iced-coffee cup filled with rich iced espresso-brown and creamy milk swirl layers, cute rounded translucent ice cubes on top, a clear rounded dome lid, and a jaunty dark-green drinking straw tilted slightly. Wrapped cleanly around the middle of the cup is a wide smooth uncluttered warm-cream cardboard sleeve band completely blank for a cartoon face overlay. Expressive little cartoon arms: one arm pointing confidently sideways like a slick lawyer, the other hand resting cockily on its hip. Two cute tiny rounded sneakers peeking underneath. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO logo, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow."
+    },
+    {
+      "id": "heart_witness",
+      "filename": "heart_witness.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute plump 2D storybook cartoon mascot character: a charming stylized warm berry-coral (#D95D5D) cartoon Heart character (clean cute plump heart-like silhouette with two tiny soft rounded storybook tube tufts on top, zero scary anatomy or wet veins) standing upright on two tiny cute stubby rounded sneakers. Expressive little cartoon arms: both little hands raised nervously near its upper sides in a startled flustered pose. Large smooth uncluttered pale blush-cream (#FADBD5) center front area completely blank for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO gore, ZERO blood, ZERO wet tissue, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow."
+    }
+  ]
+}

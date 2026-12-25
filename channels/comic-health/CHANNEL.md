@@ -10,20 +10,24 @@
 
 ## Content & Retention Strategy v2 (Anti-Inauthentic & High-Retention Shorts)
 
-### 1. สลับ 4 โครงสร้างการเล่าเรื่อง (ห้ามเดินสูตรเดียวติดกัน!)
-| รหัส | Format | โครงสร้างการเล่า | ตัวอย่างเหมาะกับ |
-|---|---|---|---|
-| **A** | `ORGAN_DRAMA` | ละครอวัยวะคุย/เถียงกัน → คลี่คลาย | ยาแก้ปวดหลงทาง, กระเพาะทะเลาะกับกรด |
-| **B** | `SPLIT_TEST` | เทียบ A vs B ให้เห็นผลต่างจะ ๆ | กลืนแคปซูลทั้งเม็ด vs แกะ/เคี้ยว, น้ำเย็น vs นม |
-| **C** | `TIMELINE` | นับเวลาถอยหลัง / นาทีต่อนาที (ชม. 1 → 3 → 6) | กลั้นฉี่นาน, กินข้าวไม่ดื่มน้ำ, ดื้อยาปฏิชีวนะ |
-| **D** | `BODY_MYSTERY` | ไขปริศนาอาการแปลก → ซูมเฉลยเบื้องหลัง | อาหารขึ้นจมูก, หายใจทางปากหน้าเปลี่ยน, เล็บขบ |
+### 1. สลับ 8 โครงสร้างการเล่าเรื่อง (Format Library — ห้ามเดินสูตรเดียวติดกัน!)
+| รหัส | Format | โครงสร้างภาพ & จังหวะเล่า | วิธีปิดฉาก (ไม่ซ้ำโต๊ะหมอ!) | ตัวอย่างเหมาะกับ |
+|---|---|---|---|---|
+| **A** | `ORGAN_DRAMA` | ละครอวัยวะคุย/เถียงกัน → คลี่คลาย | โต๊ะหมอ/เภสัชกร + ไอคอนสรุป *(EP 1)* | ยาแก้ปวดหลงทาง, อวัยวะทำงานขัดกัน |
+| **B** | `TIMELINE` | นับเวลาถอยหลัง / นาทีต่อนาที (ชม. 1 → 3 → 6) | เกจเตือนสีแดง + วิธีเบรก *(EP 2)* | กลั้นฉี่นาน, กินข้าวไม่ดื่มน้ำ |
+| **C** | `SPLIT_TEST` | **แบ่งจอ บน-ล่าง สด ๆ** เทียบ A (ถูก) vs B (พลาด) | Verdict Scoreboard `รอด! ✓` VS `พัง! ✗` *(EP 3)* | แกะ/เคี้ยวแคปซูล, น้ำเย็น vs น้ำอุ่น |
+| **D** | `ORGAN_COURT` | ห้องพิจารณาคดี อวัยวะฟ้องพฤติกรรมคน | คำพิพากษาศาล + ค้อนผู้พิพากษา (`ปัง!`) | กาแฟตอนท้องว่าง, น้ำซุปหมูกระทะ |
+| **E** | `BODY_RPG` | หน้าจอเกม 2D มีหลอด `HP`, บอส, ดาเมจเด้ง | จอ `GAME OVER` / `VICTORY` + ทริคอัปเวล | ดื้อยาปฏิชีวนะ, เม็ดเลือดขาวสู้ไวรัส |
+| **F** | `MYTH_BUSTER` | คำถามชวนเถียง + นับ `3-2-1` → เฉลยหักมุม | ตรา **`ผิดคาด!`** + กฎจำ 1 ประโยค | ทารกห้ามดื่มน้ำเปล่า, หักนิ้วข้อเสื่อมไหม |
+| **G** | `BODY_MYSTERY` | นักสืบไขคดีร่างกาย ตัดผู้ต้องสงสัย → ชี้ตัวการ | ตรา **`CASE CLOSED!`** | อาหารขึ้นจมูก, เล็บขบ, หายใจทางปาก |
+| **H** | `POV_24H` | เล่ามุมมองบุคคลที่ 1 ชีวิต 1 วันของอวัยวะ | จบหักมุมฮา ๆ แล้ว Loop วนวันใหม่ | ตับวันศุกร์, ฟันกรามสายกินจุกจิก |
 
 - **บริบทไทยแท้ 100%:** ดึงพฤติกรรมจริงของคนไทยเข้าบทและฉาก (หมูกระทะ, ส้มตำเผ็ด, กาแฟเย็นตอนท้องว่าง, ซื้อยาแก้ปวดชุดกินเอง, เภสัชกรร้านยาปากซอย) เพื่อให้เป็น Original Content ชัดเจนและเพิ่มยอดแชร์ในไทย
 
 ### 2. ความหลากหลายฉากเปิด & ฉากหมอ (Opening & Set Diversity)
 - **Behavioral Cold Open (`0.0–2.5s`):** สลับเปิดด้วยภาพ **พฤติกรรมคนจริง** ก่อนแล้วค่อย **Zoom Dive** ทะลุเข้าไปในร่างกาย (ไม่เปิดเป็นอวัยวะลอย ๆ ซ้ำทุกตอน)
 - **Contextual Medical Set Library (ทยอยสร้างเพิ่มตามหัวข้อ):**
-  - พร้อมใช้แล้ว: `clinic_desk.png` (+ `clinic_desk_fg.png`), `hospital_bed.png`, `pharmacy_counter.png` (+ `pharmacy_counter_fg.png`), `pharmacy_interior_standing.png`, `living_room_sofa.png` (ใน `channels/comic-health/assets/`)
+  - พร้อมใช้แล้ว: `clinic_desk.png` (+ `clinic_desk_fg.png`), `hospital_bed.png`, `pharmacy_counter.png` (+ `pharmacy_counter_fg.png`), `pharmacy_interior_standing.png`, `living_room_sofa.png`, `dining_table_bg.png`, `bedroom_nightstand_bg.png`, `office_morning_bg.png`, `courtroom_bg.png`, `detective_board_bg.png`, `nursery_room_bg.png`, `myth_stage_bg.png`, `pediatric_nursery_stage_bg.png`, `doctor_standing.png`, `morning_kitchen_bg.png`, `liver_factory_bg.png` (ใน `channels/comic-health/assets/`)
   - แผนเพิ่มใน `channels/comic-health/assets/` หรือ promote ขึ้นกลาง: `dental_room` (ห้องทำฟัน), `xray_room` (ห้องเอกซเรย์), `clinic_board` (หมอยืนชี้บอร์ด/โมเดล)
 
 ### 3. มาตรฐาน Shorts Retention v2
@@ -60,6 +64,8 @@
   - `knee_joint_cutaway.png`
   - `knee_joint_cutout.png` *(transparent 2-layer tremor cutout)*
   - `esophagus_valve_cutaway.png`
+  - `intestine_cutaway.png` *(small intestine absorption tube cutaway)*
+  - `throat_nasal_cutaway.png` *(non-gore nasal/oral/esophagus/windpipe cross-section cutaway)*
 - **Asset เฉพาะช่องสุขภาพเท่านั้น:** เก็บที่ `G:\Reel\channels\comic-health\assets\` (เรียกผ่าน `/channel-assets/...` หรือ `ref: "channel:..."`)
 
 ## Visual / Color Overrides (`channel.js`)
@@ -76,15 +82,21 @@
 | 01-v2 | `ep01-painkiller-gps-v2` | ทำไมยาแก้ปวดถึงรู้ว่าเราปวดตรงไหน? (v2) | `ORGAN_DRAMA` | `v4` | Done (55.23s — Gold Standard v2/v4) |
 | 02 | `ep02-acid-reflux` | ทำไมกินข้าวเสร็จแล้วนอนทันที ถึงเป็นกรดไหลย้อน? | `ORGAN_DRAMA` | `v3` | v1 Baseline (72.31s — kept for A/B) |
 | 02-v2 | `ep02-acid-reflux-v2` | ทำไมกินข้าวเสร็จแล้วนอนทันที ถึงเป็นกรดไหลย้อน? (v2) | `TIMELINE` | `v1` | Done (58.66s — Sofa Cold Open, Loop) |
+| 03 | `ep03-capsule-split-test` | ห้ามแกะหรือเคี้ยวแคปซูลยาก่อนกลืน! | `SPLIT_TEST` | `v4` | Done (58.43s — Glass FG, Freeze-Dim Spotlight, Half-Body Doctor + Mint Wash, Loop) |
+| 04 | `ep04-antibiotic-rpg` | หยุดกินยาฆ่าเชื้อเอง = อัปเวลบอสดื้อยา LV.99! | `BODY_RPG` | `v3` | Done (55.49s — `flash-tts`, Bigger Hook Tag, 4-Bacteria Voice Fix, Half-Body Doctor + Mint Wash, Loop) |
+| 05 | `ep05-coffee-empty-stomach-court` | กระเพาะฟ้องกาแฟเย็น! ดื่มตอนท้องว่างเกิดอะไรขึ้น? | `ORGAN_COURT` | `v2` | Done (55.74s — `flash-tts`, Iced-Coffee Pour+Ice+Splash, 0ms Loop Seam, Judge Brain + Witness Heart 121 BPM, Verdict Card + Half-Body Doctor) |
+| 06 | `ep06-rice-up-nose-mystery` | คดีพิศวง! กินข้าวอยู่ดี ๆ ทำไมเม็ดข้าวพุ่งขึ้นจมูก? | `BODY_MYSTERY` | `v2` | Done (58.12s — `flash-tts`, 3D Elevated Detective Study, Grounded Cast Above Captions, Active-Card Spotlight, Throat-Nasal Flap+Wind+Rice Rocket, `15ms` Loop-Edge Full-Volume Seam) |
+| 07 | `ep07-baby-water-myth` | จริงหรือมั่ว! ทารกต่ำกว่า 6 เดือน ห้ามดื่มน้ำเปล่า | `MYTH_BUSTER` | `v5` | Done (60.93s — `flash-tts`, Raised Hero Bottle Clear Above Captions, Lying Baby Behind Crib Slats, Close Cozy Baby Nursery Stage + Full-Body Standing Doctor + Small Side Table, Clear Scared `L05`, Enlarged `swollen_brain` Cloud, Distinct `L09` Comparison + `ขอโทษ!` Flag, `15ms` Full-Volume Loop Seam) |
+| 08 | `ep08-liver-24h-pov` | ชีวิต 24 ชม. ของตับ! ทำไมตับไม่เคยได้นอน? | `POV_24H` | `v2` | Done (59.35s — `flash-tts`, Uniform Terracotta Liver + `sclera` Eyes Across All Scenes & Cover, Morning Kitchen Counter + Raised Boba Cup Clear Above Captions, Hepatic Factory Porthole Day→Night→Midnight + Sugar/Fried/Fat-Crates/`fat_blob`/`alcohol_intruder`, `02:00` Doomscroll Cloud + Sigh Puff + `อวัยวะเงียบ!` Stamp, 24H Overtime Timecard + Half-Body Doctor, `15ms` Full-Volume Loop Seam) |
 
 ## S-Tier Topic Backlog (10 ตอนหลักเพื่อดันเจลเบรก)
 1. [ ] **ทำไมกินข้าวไม่ดื่มน้ำถึงท้องผูก?** (`TIMELINE` · เคสอ้างอิง 28M)
 2. [ ] **ทำไมกินของร้อน/เผ็ด แล้วห้ามซัดน้ำเย็นจัดทันที?** (`SPLIT_TEST` · เคสอ้างอิง 21M · บริบทส้มตำ/หมูกระทะ)
-3. [ ] **ทำไมห้ามเคี้ยว หรือแกะแคปซูลยาก่อนกลืน?** (`SPLIT_TEST` · reuse `stomach_cutaway` + `esophagus_valve_cutaway` · เพิ่มฉาก `pharmacy_counter`)
-4. [ ] **ทำไมบางทีกินข้าวอยู่ดี ๆ อาหารเด้งขึ้นจมูก?** (`BODY_MYSTERY` · เคสอ้างอิง 20M/22M)
+3. [x] **ทำไมห้ามเคี้ยว หรือแกะแคปซูลยาก่อนกลืน?** (`SPLIT_TEST` · EP 3 `ep03-capsule-split-test` · Done!)
+4. [x] **ทำไมบางทีกินข้าวอยู่ดี ๆ อาหารเด้งขึ้นจมูก?** (`BODY_MYSTERY` · EP 6 `ep06-rice-up-nose-mystery` · Done!)
 5. [ ] **ทำไมหมอสั่ง "งดน้ำงดอาหาร" ก่อนผ่าตัด?** (`TIMELINE` · เคสอ้างอิง 32M · reuse `hospital_bed` + `stomach_cutaway`)
 6. [ ] **ตัดเล็บเท้าผิดวิธี ทำให้เกิด "เล็บขบ" ได้ยังไง?** (`BODY_MYSTERY` · เคสอ้างอิง 13M)
-7. [ ] **ดื่มกาแฟตอนท้องว่าง เกิดอะไรขึ้นในกระเพาะกับหัวใจ?** (`TIMELINE` · reuse `stomach_cutaway` + `blood_vessel_cutaway` · Mass ในไทยสูงมาก)
-8. [ ] **ทำไม "ดื้อยาปฏิชีวนะ" ถึงอันตรายกว่าที่คิด?** (`ORGAN_DRAMA` · เคสอ้างอิง 17M · เพิ่มฉาก `pharmacy_counter`)
+7. [x] **ดื่มกาแฟตอนท้องว่าง เกิดอะไรขึ้นในกระเพาะกับหัวใจ?** (`ORGAN_COURT` · EP 5 `ep05-coffee-empty-stomach-court` · Done!)
+8. [x] **ทำไม "ดื้อยาปฏิชีวนะ" ถึงอันตรายกว่าที่คิด?** (`BODY_RPG` · EP 4 `ep04-antibiotic-rpg` · Done!)
 9. [ ] **หายใจทางปากตอนนอน ทำให้ "รูปหน้าเปลี่ยน" จริงเหรอ?** (`BODY_MYSTERY` · เคสอ้างอิง 13M)
-10. [ ] **ทำไมทารกต่ำกว่า 6 เดือน "ห้ามดื่มน้ำเปล่า"?** (`BODY_MYSTERY` · เคสอ้างอิง 13M · ยอดแชร์กลุ่มพ่อแม่สูงมาก)
+10. [x] **ทำไมทารกต่ำกว่า 6 เดือน "ห้ามดื่มน้ำเปล่า"?** (`MYTH_BUSTER` · EP 7 `ep07-baby-water-myth` · Done!)

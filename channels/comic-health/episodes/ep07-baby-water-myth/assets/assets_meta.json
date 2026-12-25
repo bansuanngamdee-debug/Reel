@@ -1,0 +1,145 @@
+{
+  "nursery_room_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "myth_stage_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "elder_water_cup": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1192,
+      0.204,
+      0.9167,
+      1.0
+    ]
+  },
+  "baby_mascot": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.291,
+      0.0752,
+      0.709,
+      0.9268
+    ]
+  },
+  "baby_kidney": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.209,
+      0.085,
+      0.7959,
+      0.9189
+    ]
+  },
+  "water_drop": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2441,
+      0.209,
+      0.7559,
+      0.8096
+    ]
+  },
+  "sodium_guard": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1045,
+      0.0908,
+      0.8896,
+      0.9209
+    ]
+  },
+  "baby_lying": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1533,
+      0.1553,
+      0.835,
+      0.8613
+    ]
+  },
+  "swollen_brain": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1084,
+      0.0986,
+      0.8916,
+      0.9082
+    ]
+  },
+  "pediatric_nursery_stage_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "doctor_standing": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2905,
+      0.0807,
+      0.8275,
+      0.967
+    ]
+  }
+}

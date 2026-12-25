@@ -1,0 +1,80 @@
+{
+  "detective_board_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "throat_nasal_cutaway": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "guy_rice_sneeze": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1053,
+      0.1224,
+      0.8553,
+      1.0
+    ]
+  },
+  "detective_brain": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1641,
+      0.0957,
+      0.9326,
+      0.9072
+    ]
+  },
+  "rice_witness": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1758,
+      0.1123,
+      0.8232,
+      0.916
+    ]
+  },
+  "uvula_gatekeeper": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1836,
+      0.1309,
+      0.8164,
+      0.8857
+    ]
+  }
+}

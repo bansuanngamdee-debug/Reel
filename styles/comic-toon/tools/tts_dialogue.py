@@ -102,7 +102,7 @@ def main():
     if not dlg_path.exists():
         sys.exit(f"Missing {dlg_path}")
     dlg = json.loads(dlg_path.read_text(encoding="utf-8"))
-    model = dlg.get("model", "gemini-3.8-flash-tts")
+    model = dlg.get("model", "gemini-3.8-flash-lite-tts")
     lines = dlg.get("lines", [])
     if not lines:
         sys.exit("dialogue.json contains no lines.")
@@ -163,14 +163,20 @@ def main():
             sp = max(0.75, min(1.5, speed))
             s0 /= sp
             s1 /= sp
-        # Keep tiny safe pad so plosives/breaths stay crisp
-        i0 = max(0, int((s0 - lead_pad) * SR))
-        i1 = min(len(pcm), int((s1 + trail_pad) * SR))
+        # Keep tiny safe pad so plosives/breaths stay crisp; optional per-line trim_start / trim_end
+        t_start = float(ln.get("trim_start", 0.0))
+        t_end = float(ln.get("trim_end", 0.0))
+        i0 = max(0, int((s0 - lead_pad + t_start) * SR))
+        i1 = min(len(pcm), int((s1 + trail_pad - t_end) * SR))
         trimmed = pcm[i0:i1]
         if len(trimmed) < int(0.1 * SR):
             trimmed = pcm
-        # Gentle 12ms fade in/out to prevent clicks
-        fade = min(int(0.012 * SR), len(trimmed) // 4)
+        # Gentle de-click fade (crisp 8ms on tight loop edges, 12ms otherwise)
+        is_loop_edge = (idx == 0 and float(ln.get("pre_gap", 1.0)) == 0.0) or (
+            idx == len(lines) - 1 and ending == "loop" and t_end > 0
+        )
+        fade_s = 0.008 if is_loop_edge else 0.012
+        fade = min(int(fade_s * SR), len(trimmed) // 4)
         if fade > 0:
             trimmed[:fade] *= np.linspace(0.0, 1.0, fade, dtype=np.float32)
             trimmed[-fade:] *= np.linspace(1.0, 0.0, fade, dtype=np.float32)

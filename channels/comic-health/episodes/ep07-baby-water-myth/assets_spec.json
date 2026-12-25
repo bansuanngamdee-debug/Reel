@@ -1,0 +1,105 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "nursery_room_bg",
+      "filename": "nursery_room_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 cozy Thai family home nursery / living room interior at straight-on eye level in gentle warm 1-point perspective. Soft warm cream plaster back wall (keep the entire upper 35% clean and uncluttered for a hook banner), soft sage-mint fabric curtains framing the far-left window edge, warm potted plant tucked subtly on the upper-left corner, warm honey-oak wooden plank floor with a soft oval woven cream rug. In the lower-right foreground/midground (roughly x=0.45..0.96, y=0.58..0.92), draw a charming warm pale-wood slatted baby crib seen slightly from above with open cream wooden vertical bars on its front rail, a tidy soft cream-and-peach folded baby blanket and flat pillow inside — CRITICAL: the crib is 100% EMPTY! ZERO baby, ZERO toys hanging over center, ZERO people, ZERO animals, ZERO characters, ZERO text, ZERO letters, ZERO numbers. Warm soft sunlit morning glow, crisp hand-inked #1F1C1A dip-pen outlines, flat matte gouache shading."
+    },
+    {
+      "id": "myth_stage_bg",
+      "filename": "myth_stage_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 rich, cozy TED-Ed storybook quiz-show study/studio interior in warm 1-point perspective with genuine 3D room depth. Upper warm cream plaster wall (y=0.00..0.16) with warm wood crown molding trim and two cute warm brass pendant lamps hanging subtly near the far-left and far-right upper corners (keep the entire upper center calm and open). Elevated across the upper-middle back wall (y=0.18..0.49, x=0.07..0.93) hangs a large wide rectangular warm-oak wood-framed dark-teal/charcoal chalkboard-style quiz board (#22373E) with a completely flat, smooth matte interior. CRITICAL: the dark-teal board interior must be 100% EMPTY and unobstructed — ZERO chalk drawings, ZERO icons, ZERO cards, ZERO text, ZERO numbers, ZERO marks. Give the room real 3D depth below and around the board: warm honey-wood wainscoting wall paneling, subtle edges of wooden bookshelves tucked at the far-left and far-right wall margins. Across the lower third (y=0.65..0.78) sits a wide, solid warm honey-oak wooden stage counter/desk seen slightly from above in gentle 1-point perspective running side-to-side so small cartoon mascot characters can stand solidly ON TOP of the desk top (feet near y=0.66..0.69), with rich oak drawers/paneling and warm wooden plank floorboards below (y=0.78..1.00). Keep the entire desk surface EMPTY and clean in the center. Crisp hand-inked #1F1C1A dip-pen outlines, warm flat matte gouache shading. STRICT: ZERO people, ZERO animals, ZERO characters, ZERO clutter, ZERO text, ZERO letters, ZERO numbers."
+    },
+    {
+      "id": "elder_water_cup",
+      "filename": "elder_water_cup.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/elder.png"],
+      "prompt": "Single isolated 3/4 view 2D cartoon character matching the EXACT same warm Thai grandfather from elder.png (neat short silver-grey hair, warm peach skin, round tortoiseshell eyeglasses with completely EMPTY clear lenses, cozy warm beige collared polo shirt, simple dark-khaki trousers visible at hips/waist). Extended framing from head down to hips/upper thighs touching the bottom edge cleanly (v=1.00). CRITICAL POSE: facing RIGHT toward the viewer's right side, lifting his right arm HIGH UP so his hand holds a small clear baby feeding bottle filled with crystal-clear pale-blue water (with cream collar and silicone nipple) prominently up at CHIN / SHOULDER HEIGHT directly beside the right side of his face/shoulder (bottle centered around y=0.36..0.52, NOT low near chest or stomach!), leaning affectionately forward slightly. Generous pure transparent margin on top, left, and right sides. STRICT BLANK FACE: completely smooth blank warm-peach face with empty clear round glasses frames and ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO wrinkles across eyes, ZERO blush, ZERO sweat drops, ZERO crib, ZERO background, pure transparent background."
+    },
+    {
+      "id": "baby_mascot",
+      "filename": "baby_mascot.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated adorable stylized 3-month-old Thai 2D cartoon baby, rounded chubby head with warm peach skin and one cute tiny curl of soft black hair on top, wrapped snugly in a cozy pastel sage-mint (#C4D7C5) soft cloth swaddle blanket forming a cute plump upright oval cocoon body. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uncluttered warm-peach face with ONLY one tiny minimal button nose dot/curve — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO pacifier, ZERO crib, ZERO text, ZERO background, pure transparent background."
+    },
+    {
+      "id": "baby_kidney",
+      "filename": "baby_kidney.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated cute miniature 2D storybook cartoon mascot character: a friendly plump rounded bean-shaped baby kidney in warm terracotta-coral (#D97E6A with soft peach front center #F7D8CE) wearing a slightly oversized sunny-yellow (#F2C94C) rookie construction hard hat perched neatly on top (100% blank smooth yellow hat, ZERO letters or logos). Tiny stubby cartoon stick arms slightly raised defensively and tiny cute rounded sneakers standing upright underneath. Keep the entire central front belly/face area smooth, soft, and completely uncluttered for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO gore, ZERO blood, ZERO wet tissue, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "water_drop",
+      "filename": "water_drop.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated cute plump 2D storybook cartoon mascot character: an adorable cheerful rounded sky-blue water droplet (#7CC6E8 with soft pale-aqua inner front #CBEBF8 and a single cute tiny white glossy highlight crescent on the upper-left curve). Tiny stubby cartoon arms slightly raised at its sides and cute tiny pale-blue rounded sneakers standing upright underneath. Large smooth uncluttered pale-aqua center front area completely blank for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO splashes, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "sodium_guard",
+      "filename": "sodium_guard.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated cute sturdy 2D storybook cartoon mascot character: a charming rounded-square white-and-warm-cream mineral salt crystal block (#FAF6EC with subtle warm gold bevel edges #E9CF97) dressed as a tiny cartoon guard. Wears a cute small dark-navy patrol cap perched on top (100% blank cap, zero letters/badge text). Holds a small smooth round golden shield on its left side (facing viewer's right, 100% blank flat gold shield surface with thin dark ink rim — ZERO letters, ZERO symbols, ZERO text). Tiny stubby cartoon arm raised bravely on the opposite side and cute tiny rounded dark-brown boots standing upright underneath. Large smooth uncluttered warm-cream center front area completely blank for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO text, ZERO letters, ZERO numbers, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "baby_lying",
+      "filename": "baby_lying.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated adorable stylized 3-month-old Thai 2D cartoon baby lying comfortably on its back at a gentle diagonal angle seen slightly from above (matching a baby resting snugly inside a crib mattress seen in 3/4 view): rounded chubby head positioned toward the UPPER-RIGHT resting peacefully, warm peach skin, one cute tiny curl of soft black hair on top, cozy pastel sage-mint (#C4D7C5) soft cloth swaddle cocoon body extending gently diagonally toward the LOWER-LEFT. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uncluttered warm-peach face with ONLY one tiny minimal curved button nose line — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO pacifier, ZERO pillow, ZERO blanket underneath, ZERO crib, ZERO floor shadow, ZERO text, pure transparent background."
+    },
+    {
+      "id": "swollen_brain",
+      "filename": "swollen_brain.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated unmistakable, charming 100% NON-GORE TED-Ed 2D storybook cartoon Human Brain mascot front view in warm rosy-coral (#E8A695 with soft pale-peach central front face zone #F7D9CE). Clearly sculpted rounded symmetrical left and right cerebral hemispheres with unmistakable curved cartoonish brain gyri/folds around the outer contour, a subtle top center groove separating left and right halves, and gentle hand-inked curvy fold lines near the outer edges so ANY viewer instantly recognizes it as a HUMAN BRAIN at first glance! Keep the middle front pale-peach area smooth and uncluttered for a cartoon face overlay. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO gore, ZERO blood, ZERO wet tissue, ZERO veins, ZERO creepy texture, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO text, ZERO letters, ZERO background, pure transparent background."
+    },
+    {
+      "id": "pediatric_nursery_stage_bg",
+      "filename": "pediatric_nursery_stage_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 CLOSE-UP INTIMATE MEDIUM-SHOT cozy Thai baby nursery / pediatric room interior (camera positioned CLOSE to the back wall — NO wide distant hallway, NO tall empty ceiling, NO vast empty bare floor!). Soft warm cream upper wall with gentle pastel watercolor clouds and charming pastel sage-mint, peach, and butter-yellow fabric bunting flags draped snugly across the top corners (keep center y=0.06..0.15 calm and readable for a pill badge). Filling most of the upper-middle back wall CLOSE to camera (x=0.06..0.94, y=0.22..0.48) hangs a LARGE wide rectangular pale-oak wood-framed dark-teal/slate teaching chalkboard (#22373E) with a completely flat, smooth matte interior. CRITICAL: the dark-teal board interior must be 100% EMPTY and unobstructed — ZERO chalk drawings, ZERO icons, ZERO cards, ZERO text, ZERO numbers, ZERO marks. Pack the sides & edges with heartwarming, unmistakable BABY NURSERY charm (ABSOLUTELY NO library, NO bookshelves, NO dark study!): on the LEFT wall edge show a cozy sunlit window with pastel sage-mint curtains, a cute wooden baby-height growth-chart strip (no numbers!), and a small framed watercolor baby-giraffe print; on the RIGHT wall edge show a charming pastel wooden nursery toy shelf/cubby holding a plush teddy bear, soft bunny doll, wooden rainbow arch, and colorful pastel wooden stacking blocks (pure shapes, zero letters!). Lower wall features cozy pastel sage-cream beadboard wainscoting and a soft plush round woven pastel rug closer in the foreground (y=0.70..0.96). Placed neatly on the RIGHT foreground ONLY sits ONE sleek, compact light-oak wooden side table (x=0.56..0.96, flat clean empty tabletop around y=0.63..0.68, slender legs reaching floor around y=0.88) — leaving the LEFT and CENTER foreground (x=0.04..0.55) open for a large, close full-body standing doctor! Warm soft golden daylight, crisp hand-inked #1F1C1A dip-pen outlines, rich flat matte gouache shading. STRICT: ZERO people, ZERO babies, ZERO bottles or clutter on the small side table top, ZERO text, ZERO letters, ZERO numbers."
+    },
+    {
+      "id": "doctor_standing",
+      "filename": "doctor_standing.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/doctor.png"],
+      "prompt": "Single isolated FULL-BODY HEAD-TO-TOE STANDING 2D cartoon character matching the EXACT same friendly young Thai pediatrician from doctor.png (neat short dark-brown hair, warm peach skin, round tortoiseshell eyeglasses with completely EMPTY clear lenses, crisp white doctor's lab coat with silver stethoscope draped around neck, muted teal-slate undershirt, neat dark-grey tailored trousers, clean warm-brown leather shoes standing flat). Friendly presenter pose in 3/4 view facing slightly RIGHT: standing comfortably upright with BOTH feet and shoes 100% visible inside the frame with generous pure transparent margin below shoes and above head, right hand gesturing warmly and openly toward the right side, left arm relaxed neatly at his side. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth blank warm-peach face with empty clear round glasses frames and ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO clipboard, ZERO desk, ZERO floor shadow, ZERO background, pure transparent background."
+    }
+  ]
+}

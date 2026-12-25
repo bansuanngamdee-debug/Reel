@@ -1,0 +1,67 @@
+{
+  "bedroom_nightstand_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "guy_toss_blister": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.11,
+      0.1224,
+      0.9572,
+      1.0
+    ]
+  },
+  "antibiotic_knight": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1885,
+      0.0645,
+      0.8486,
+      0.9404
+    ]
+  },
+  "bacteria_minion": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1904,
+      0.0938,
+      0.8105,
+      0.9111
+    ]
+  },
+  "bacteria_boss_lv99": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0713,
+      0.0811,
+      0.9287,
+      0.9199
+    ]
+  }
+}

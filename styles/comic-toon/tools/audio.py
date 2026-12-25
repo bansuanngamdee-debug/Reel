@@ -311,6 +311,321 @@ def sfx_record_scratch(v=1.0):
     return lib.norm((saw * 0.65 + ns) * env) * v
 
 
+def sfx_sword_hit(v=1.0):
+    """Crisp cartoon slash whoosh + punchy thwack pop."""
+    d = 0.26
+    tt = lib.t_(d)
+    whoosh_f = 1800 * np.exp(-9.0 * tt) + 450
+    slash = lib.bp(lib.noise(d), 900, 4800) * np.exp(-tt / 0.045) * 0.75
+    thwack = np.sin(2 * np.pi * np.cumsum(290 * np.exp(-14.0 * tt) + 85) / SR) * np.exp(-tt / 0.038)
+    edge = np.sin(2 * np.pi * np.cumsum(whoosh_f) / SR) * np.exp(-tt / 0.022) * 0.32
+    return lib.norm(slash * 0.85 + thwack * 0.9 + edge) * v
+
+
+def sfx_level_up(v=1.0):
+    """Bright ascending 4-note RPG arpeggio (C5, E5, G5, C6) with shimmer harmonic."""
+    notes = [523.25, 659.25, 783.99, 1046.50]
+    step = 0.095
+    d = step * 3 + 0.46
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    for idx, f in enumerate(notes):
+        nd = 0.42 if idx == 3 else 0.20
+        nt = lib.t_(nd)
+        tone = (
+            np.sin(2 * np.pi * f * nt)
+            + 0.30 * np.sin(4 * np.pi * f * nt)
+            + 0.14 * np.sin(6 * np.pi * f * nt)
+        )
+        env = np.minimum(1.0, nt / 0.008) * np.exp(-(3.8 if idx == 3 else 8.5) * nt)
+        i0 = int(round(idx * step * SR))
+        i1 = min(n, i0 + len(nt))
+        out[i0:i1] += (tone * env)[: i1 - i0] * (1.0 if idx == 3 else 0.82)
+    return lib.norm(out) * v
+
+
+def sfx_shield_clang(v=1.0):
+    """Metallic comic ricochet tink-boing for 0-damage immune hits."""
+    d = 0.38
+    tt = lib.t_(d)
+    f1 = 1580 * (1.0 + 0.04 * np.exp(-18.0 * tt))
+    f2 = 2420 * (1.0 + 0.06 * np.sin(2 * np.pi * 24 * tt) * np.exp(-10.0 * tt))
+    f3 = 3190.0
+    ring = (
+        np.sin(2 * np.pi * np.cumsum(f1) / SR) * np.exp(-tt / 0.085) * 0.55
+        + np.sin(2 * np.pi * np.cumsum(f2) / SR) * np.exp(-tt / 0.065) * 0.45
+        + np.sin(2 * np.pi * f3 * tt) * np.exp(-tt / 0.045) * 0.25
+    )
+    ping = lib.hp(lib.noise(d), 2600) * np.exp(-tt / 0.006) * 0.5
+    return lib.norm(ring + ping) * v
+
+
+def sfx_game_over(v=1.0):
+    """Classic comedic 4-note descending RPG defeat cadence (E4 -> Eb4 -> D4 -> C4)."""
+    notes = [329.63, 311.13, 293.66, 261.63]
+    step = 0.22
+    d = step * 3 + 0.62
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    for idx, f in enumerate(notes):
+        nd = 0.58 if idx == 3 else 0.26
+        nt = lib.t_(nd)
+        wobble = 1.0 - 0.03 * np.clip(nt / nd, 0, 1) if idx == 3 else 1.0
+        phase = 2 * np.pi * np.cumsum(np.full_like(nt, f) * wobble) / SR
+        tone = np.sin(phase) + 0.28 * np.sin(2 * phase) + 0.12 * np.sin(3 * phase)
+        env = np.minimum(1.0, nt / 0.012) * np.exp(-(3.4 if idx == 3 else 6.0) * nt)
+        i0 = int(round(idx * step * SR))
+        i1 = min(n, i0 + len(nt))
+        out[i0:i1] += (tone * env)[: i1 - i0] * (1.0 if idx == 3 else 0.80)
+    return lib.norm(out) * v
+
+
+def sfx_gavel_bang(v=1.0):
+    """Two authoritative wooden courtroom gavel knocks."""
+    d = 0.48
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    for at, amp, scale_f in [(0.0, 1.0, 1.0), (0.20, 0.82, 0.94)]:
+        kd = 0.18
+        kt = lib.t_(kd)
+        f = (210.0 * scale_f) * np.exp(-14.0 * kt) + 78.0
+        thump = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-kt / 0.042)
+        crack = lib.bp(lib.noise(kd), 1200, 4200) * np.exp(-kt / 0.014) * 0.95
+        knock = thump * 0.95 + crack * 0.85
+        i0 = int(round(at * SR))
+        i1 = min(n, i0 + len(knock))
+        out[i0:i1] += knock[: i1 - i0] * amp
+    return lib.norm(out) * v
+
+
+def sfx_objection_hit(v=1.0):
+    """Punchy desk-slam thud + bold comic brass chord accent for Objection beats."""
+    d = 0.56
+    n = int(round(d * SR))
+    tt = lib.t_(d)
+    # Desk slam thud
+    td = 0.18
+    t_th = lib.t_(td)
+    thud = np.sin(2 * np.pi * np.cumsum(165.0 * np.exp(-12.0 * t_th) + 52.0) / SR) * np.exp(-t_th / 0.045)
+    slap = lib.bp(lib.noise(td), 600, 2800) * np.exp(-t_th / 0.018) * 0.72
+    out = np.zeros(n, dtype=np.float32)
+    out[: len(thud)] += thud * 0.9 + slap * 0.65
+    # Bold D-major comic brass chord (D4 + F#4 + A4 + D5)
+    chord = np.zeros(n, dtype=np.float32)
+    for freq, amp in [(293.66, 0.32), (369.99, 0.28), (440.00, 0.30), (587.33, 0.34)]:
+        ph = 2 * np.pi * freq * tt
+        brass = np.sin(ph) + 0.42 * np.sin(2 * ph) + 0.20 * np.sin(3 * ph) + 0.09 * np.sin(4 * ph)
+        chord += brass * amp
+    c_env = np.minimum(1.0, tt / 0.010) * np.exp(-tt / 0.24) * np.minimum(1.0, (d - tt) / 0.04)
+    out += chord * c_env * 0.85
+    return lib.norm(out) * v
+
+
+def sfx_heartbeat_fast(d=3.5, v=1.0):
+    """Racing cartoon ~128 BPM double lub-dub bass heartbeat."""
+    d = max(0.5, d)
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    period = 60.0 / 128.0
+    for at in np.arange(0.0, d, period):
+        for offset, f0, amp, decay in [(0.0, 78.0, 1.0, 0.042), (0.145, 62.0, 0.72, 0.036)]:
+            bt = at + offset
+            if bt >= d:
+                continue
+            bd = 0.14
+            t_b = lib.t_(bd)
+            f = f0 * (1.28 * np.exp(-18.0 * t_b) + 0.72)
+            pulse = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1.0, t_b / 0.006) * np.exp(-t_b / decay)
+            i0 = int(round(bt * SR))
+            i1 = min(n, i0 + len(pulse))
+            out[i0:i1] += pulse[: i1 - i0] * amp
+    fade = min(int(0.025 * SR), n // 4)
+    if fade > 0:
+        out[-fade:] *= np.linspace(1.0, 0.0, fade, dtype=np.float32)
+    return lib.norm(out) * v
+
+
+def sfx_verdict_stamp(v=1.0):
+    """Heavy rubber-stamp smash + decisive 2-note courtroom cadence (G4 -> C5)."""
+    d = 0.54
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    sd = 0.16
+    st = lib.t_(sd)
+    thump = np.sin(2 * np.pi * np.cumsum(150.0 * np.exp(-15.0 * st) + 48.0) / SR) * np.exp(-st / 0.038)
+    slap = lib.bp(lib.noise(sd), 1000, 4800) * np.exp(-st / 0.014) * 0.90
+    out[: len(thump)] += thump * 0.95 + slap * 0.85
+    for at, f, nd, amp in [(0.11, 392.00, 0.16, 0.72), (0.24, 523.25, 0.28, 0.88)]:
+        nt = lib.t_(nd)
+        tone = np.sin(2 * np.pi * f * nt) + 0.26 * np.sin(4 * np.pi * f * nt) + 0.12 * np.sin(6 * np.pi * f * nt)
+        env = np.minimum(1.0, nt / 0.008) * np.exp(-nt / (0.18 if f > 450 else 0.09))
+        i0 = int(round(at * SR))
+        i1 = min(n, i0 + len(nt))
+        out[i0:i1] += (tone * env)[: i1 - i0] * amp
+    return lib.norm(out) * v
+
+
+def sfx_mystery_sting(v=1.0):
+    """Cheeky detective noir plucked-bass + minor-6th pizzicato/vibraphone chord."""
+    d = 0.62
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    # Walking noir bass pluck (A2 -> C3)
+    for at, f0, nd, amp in [(0.0, 110.0, 0.24, 0.72), (0.14, 130.81, 0.26, 0.68)]:
+        bt = lib.t_(nd)
+        bass = (
+            np.sin(2 * np.pi * f0 * bt)
+            + 0.45 * np.sin(4 * np.pi * f0 * bt)
+            + 0.18 * np.sin(6 * np.pi * f0 * bt)
+        )
+        b_env = np.minimum(1.0, bt / 0.008) * np.exp(-bt / 0.095)
+        i0 = int(round(at * SR))
+        i1 = min(n, i0 + len(bt))
+        out[i0:i1] += (bass * b_env)[: i1 - i0] * amp
+    # Minor-6th vibraphone mystery chord (C4, Eb4, F#4, A4)
+    ct_off = 0.18
+    cd = d - ct_off
+    ct = lib.t_(cd)
+    chord = np.zeros_like(ct)
+    for freq, amp in [(261.63, 0.28), (311.13, 0.30), (369.99, 0.26), (440.00, 0.32)]:
+        ph = 2 * np.pi * freq * ct
+        vibr = 1.0 + 0.06 * np.sin(2 * np.pi * 6.5 * ct)
+        chord += (np.sin(ph) + 0.22 * np.sin(2 * ph)) * vibr * amp
+    c_env = np.minimum(1.0, ct / 0.010) * np.exp(-ct / 0.24) * np.minimum(1.0, (cd - ct) / 0.04)
+    i0 = int(round(ct_off * SR))
+    out[i0 : i0 + len(ct)] += chord * c_env * 0.90
+    return lib.norm(out) * v
+
+
+def sfx_cross_out(v=1.0):
+    """Crisp double red-marker scratch / zip-zip for ruled-out suspect cards."""
+    d = 0.34
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    for at, f_start, f_end, amp in [(0.0, 2100.0, 950.0, 0.92), (0.145, 2450.0, 1150.0, 1.0)]:
+        sd = 0.14
+        st = lib.t_(sd)
+        scratch = lib.bp(lib.noise(sd), 1300, 5200) * np.minimum(1.0, st / 0.006) * np.exp(-st / 0.052)
+        f_sw = np.linspace(f_start, f_end, len(st))
+        zip_t = np.sin(2 * np.pi * np.cumsum(f_sw) / SR) * np.exp(-st / 0.040) * 0.34
+        stroke = scratch * 0.88 + zip_t
+        i0 = int(round(at * SR))
+        i1 = min(n, i0 + len(stroke))
+        out[i0:i1] += stroke[: i1 - i0] * amp
+    return lib.norm(out) * v
+
+
+def sfx_case_closed(v=1.0):
+    """Heavy rubber-stamp smash + triumphant 3-note detective cadence (G4 -> B4 -> D5)."""
+    d = 0.64
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    sd = 0.18
+    st = lib.t_(sd)
+    thump = np.sin(2 * np.pi * np.cumsum(155.0 * np.exp(-15.0 * st) + 46.0) / SR) * np.exp(-st / 0.042)
+    slap = lib.bp(lib.noise(sd), 950, 4600) * np.exp(-st / 0.014) * 0.92
+    out[: len(thump)] += thump * 0.95 + slap * 0.85
+    for at, f, nd, amp in [(0.12, 392.00, 0.18, 0.68), (0.24, 493.88, 0.18, 0.74), (0.36, 587.33, 0.28, 0.92)]:
+        nt = lib.t_(nd)
+        tone = (
+            np.sin(2 * np.pi * f * nt)
+            + 0.32 * np.sin(4 * np.pi * f * nt)
+            + 0.16 * np.sin(6 * np.pi * f * nt)
+        )
+        env = np.minimum(1.0, nt / 0.008) * np.exp(-nt / (0.19 if f > 550 else 0.10))
+        i0 = int(round(at * SR))
+        i1 = min(n, i0 + len(nt))
+        out[i0:i1] += (tone * env)[: i1 - i0] * amp
+    return lib.norm(out) * v
+
+
+def sfx_countdown_beep(v=1.0):
+    """Crisp 0.15s quiz-show countdown tick (880 Hz + subtle 1760 Hz harmonic bell decay)."""
+    d = 0.15
+    tt = lib.t_(d)
+    tone = np.sin(2 * np.pi * 880.0 * tt) + 0.28 * np.sin(2 * np.pi * 1760.0 * tt)
+    env = np.minimum(1.0, tt / 0.005) * np.exp(-tt / 0.055)
+    out = tone * env
+    return lib.norm(out) * v
+
+
+def sfx_myth_reveal(v=1.0):
+    """Punchy 0.55s game-show reveal chord (C5+E5+G5+C6) + deep 110->55 Hz stamp thump."""
+    d = 0.55
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    sd = 0.18
+    st = lib.t_(sd)
+    thump = np.sin(2 * np.pi * np.cumsum(55.0 + 55.0 * np.exp(-16.0 * st)) / SR) * np.exp(-st / 0.048)
+    slap = lib.bp(lib.noise(sd), 1100, 4600) * np.exp(-st / 0.014) * 0.55
+    out[: len(thump)] += thump * 0.92 + slap
+    ct_off = 0.04
+    cd = d - ct_off
+    ct = lib.t_(cd)
+    chord = np.zeros_like(ct)
+    for freq, amp in [(523.25, 0.34), (659.25, 0.30), (783.99, 0.30), (1046.50, 0.36)]:
+        ph = 2 * np.pi * freq * ct
+        chord += (np.sin(ph) + 0.24 * np.sin(2 * ph) + 0.10 * np.sin(3 * ph)) * amp
+    c_env = np.minimum(1.0, ct / 0.010) * np.exp(-ct / 0.21) * np.minimum(1.0, (cd - ct) / 0.04)
+    i0 = int(round(ct_off * SR))
+    i1 = min(n, i0 + len(ct))
+    out[i0:i1] += chord[: i1 - i0] * c_env[: i1 - i0] * 0.92
+    return lib.norm(out) * v
+
+
+def sfx_timecard_punch(v=1.0):
+    """Crisp factory punch-clock ka-chunk + bright brass desk-bell ding (~0.38s)."""
+    d = 0.38
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    # Mechanical ka-chunk impact
+    kd = 0.10
+    kt = lib.t_(kd)
+    ka = np.sin(2 * np.pi * np.cumsum(185.0 * np.exp(-22.0 * kt) + 64.0) / SR) * np.exp(-kt / 0.026)
+    clack = lib.bp(lib.noise(kd), 1400, 5200) * np.exp(-kt / 0.010) * 0.90
+    out[: len(ka)] += ka * 0.85 + clack * 0.78
+    # Ratchet click at 0.055s
+    clk = lib.click(0.95, 1.0)
+    r0 = int(0.055 * SR)
+    r1 = min(n, r0 + len(clk))
+    out[r0:r1] += clk[: r1 - r0] * 0.75
+    # Bright brass desk-bell ding at 0.095s
+    b0 = int(0.095 * SR)
+    bd = d - 0.095
+    bt = lib.t_(bd)
+    bell = (
+        np.sin(2 * np.pi * 1396.91 * bt) * 0.55
+        + np.sin(2 * np.pi * 2793.83 * bt) * 0.32
+        + np.sin(2 * np.pi * 4190.74 * bt) * 0.16
+    ) * np.minimum(1.0, bt / 0.004) * np.exp(-bt / 0.13)
+    b1 = min(n, b0 + len(bell))
+    out[b0:b1] += bell[: b1 - b0] * 0.88
+    return lib.norm(out) * v
+
+
+def sfx_clock_fast_tick(v=1.0):
+    """5 rapid accelerating wooden/mechanical clock ticks + soft air swoosh (~0.45s)."""
+    d = 0.45
+    n = int(round(d * SR))
+    out = np.zeros(n, dtype=np.float32)
+    times = [0.00, 0.105, 0.195, 0.270, 0.332]
+    for idx, at in enumerate(times):
+        td = 0.045
+        tt = lib.t_(td)
+        f0 = 1050.0 + idx * 140.0
+        wood = np.sin(2 * np.pi * f0 * tt) * np.exp(-tt / 0.011)
+        tick = lib.bp(lib.noise(td), 1800, 5600) * np.exp(-tt / 0.006) * 0.85
+        hit = wood * 0.78 + tick * 0.72
+        i0 = int(round(at * SR))
+        i1 = min(n, i0 + len(hit))
+        out[i0:i1] += hit[: i1 - i0] * (0.72 + idx * 0.07)
+    sw = lib.whoosh(0.32) * 0.38
+    s0 = int(0.08 * SR)
+    s1 = min(n, s0 + len(sw))
+    out[s0:s1] += sw[: s1 - s0]
+    return lib.norm(out) * v
+
+
 def build_default_tracks(dur: float, events: list[dict]) -> tuple[np.ndarray, np.ndarray]:
     n = int(round(dur * SR))
     mus = np.zeros((n, 2), dtype=np.float32)
@@ -381,6 +696,36 @@ def build_default_tracks(dur: float, events: list[dict]) -> tuple[np.ndarray, np
             lib.add(fx, sfx_page_pop(), at, 0.62 * g)
         elif kind == "record_scratch":
             lib.add(fx, sfx_record_scratch(), at, 0.58 * g)
+        elif kind == "sword_hit":
+            lib.add(fx, sfx_sword_hit(), at, 0.78 * g)
+        elif kind == "level_up":
+            lib.add(fx, sfx_level_up(), at, 0.72 * g)
+        elif kind == "shield_clang":
+            lib.add(fx, sfx_shield_clang(), at, 0.75 * g)
+        elif kind == "game_over":
+            lib.add(fx, sfx_game_over(), at, 0.70 * g)
+        elif kind == "gavel_bang":
+            lib.add(fx, sfx_gavel_bang(), at, 0.85 * g)
+        elif kind == "objection_hit":
+            lib.add(fx, sfx_objection_hit(), at, 0.80 * g)
+        elif kind == "heartbeat_fast":
+            lib.add(fx, sfx_heartbeat_fast(float(e.get("d", 3.5))), at, 0.52 * g)
+        elif kind == "verdict_stamp":
+            lib.add(fx, sfx_verdict_stamp(), at, 0.82 * g)
+        elif kind == "mystery_sting":
+            lib.add(fx, sfx_mystery_sting(), at, 0.72 * g)
+        elif kind == "cross_out":
+            lib.add(fx, sfx_cross_out(), at, 0.80 * g)
+        elif kind == "case_closed":
+            lib.add(fx, sfx_case_closed(), at, 0.84 * g)
+        elif kind == "countdown_beep":
+            lib.add(fx, sfx_countdown_beep(), at, 0.72 * g)
+        elif kind == "myth_reveal":
+            lib.add(fx, sfx_myth_reveal(), at, 0.85 * g)
+        elif kind == "timecard_punch":
+            lib.add(fx, sfx_timecard_punch(), at, 0.80 * g)
+        elif kind == "clock_fast_tick":
+            lib.add(fx, sfx_clock_fast_tick(), at, 0.72 * g)
 
     return mus, fx
 
@@ -526,11 +871,27 @@ def main():
         mix_nomusic = fx.copy()
         print("audio: instrumental mode")
 
-    fo = min(int(0.4 * SR), n)
+    dlg_path = ep / "dialogue.json"
+    ending = ""
+    if dlg_path.exists():
+        try:
+            dlg_meta = json.loads(dlg_path.read_text(encoding="utf-8"))
+            ending = str(dlg_meta.get("ending", "")).lower()
+        except Exception:
+            ending = ""
+    if "fade_out_s" in acfg:
+        fade_out_s = max(0.0, float(acfg["fade_out_s"]))
+    elif ending == "loop":
+        fade_out_s = 0.015  # Preserve 100% vocal punch on seamless loop edges (anti-click only)
+    else:
+        fade_out_s = 0.4
+
+    fo = min(int(round(fade_out_s * SR)), n)
     if fo > 0:
         fade = np.linspace(1, 0, fo)[:, None]
         mix_music[-fo:] *= fade
         mix_nomusic[-fo:] *= fade
+    print(f"audio: fade_out={fade_out_s*1000:.0f}ms (ending={ending or 'standard'})")
 
     def finalize(arr: np.ndarray) -> np.ndarray:
         return np.stack([lib.limit(arr[:, 0], 0.65), lib.limit(arr[:, 1], 0.65)], axis=1).astype(np.float32)
