@@ -1,0 +1,24 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie New Yorker editorial 2D comedy cartoon illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F6F2EA cream paper, #C8DBC9 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), minimalist clean Western aesthetic with generous breathing room. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO creepy texture, ZERO text, ZERO letters, ZERO numbers, ZERO labels, ZERO signs, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "bedroom_nightstand_bg",
+      "filename": "bedroom_nightstand_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 minimalist Western bedroom bedside corner interior in clean straight-on 1-point perspective. Upper warm cream plaster wall (y=0.0..0.46) completely clean, calm, and uncluttered (#F6F2EA) for overlaid headline banner, with only subtle airy decor tucked toward the far edges (a soft white linen curtain corner on the very far left edge, one small neutral minimalist framed abstract geometric art print on the far right wall). A cozy light-oak wooden bedside nightstand cabinet top runs straight edge-to-edge horizontally across the entire bottom 26% of the frame (y=0.74..1.00), flat matte wooden surface seen from slightly above eye level so a waist-up person can stand cleanly behind the table back edge. The front face of the oak nightstand shows a simple clean drawer with a small round brass knob. Resting on the far LEFT side of the nightstand top (around x=0.10..0.30) is one cozy minimalist warm table lamp with a cream drum shade and wooden base rising gently above the nightstand back edge. Leave the entire middle and right side of the nightstand top completely clean and unobstructed. Warm sunlit matte gouache flat shading, crisp hand-inked #1F1C1A dip-pen outlines. STRICT: ZERO people, ZERO bed blocking the center, ZERO Thai decor, ZERO calendars, ZERO text, ZERO letters, ZERO numbers, ZERO logos, ZERO clocks with digits."
+    },
+    {
+      "id": "guy_toss_blister",
+      "filename": "guy_toss_blister.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/main_guy.png"],
+      "prompt": "Single isolated waist-up 3/4 front minimalist Western indie-editorial 2D cartoon character matching the EXACT same friendly young man Max from main_guy.png: messy honey-blonde graphic hair, fair warm skin, wearing a dusty cobalt-blue casual crew-neck t-shirt. Comedic relaxed relieved pose: his raised hand casually tosses/holds a half-finished silver-and-coral antibiotic foil blister pack (with several capsules missing and a few coral capsules still inside) HIGH above chest/chin height (around y=0.22..0.44 near shoulder/head level, well above any lower nightstand or table edge!), while his other hand waves lightly near upper-chest level. Torso extends cleanly straight down to the bottom edge (v=1.00) with generous pure transparent margin on left, right, and top sides. STRICT BLANK FACE: completely smooth blank fair-warm-skin face with ONLY one tiny stylized minimal curved nose — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO beard, ZERO stubble, ZERO blush, ZERO sweat drops, ZERO motion lines, ZERO spark lines, ZERO table, ZERO lamp, ZERO furniture, ZERO background, pure transparent background."
+    }
+  ]
+}

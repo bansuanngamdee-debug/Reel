@@ -1,0 +1,16 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "Quirky, arty, minimalist Western indie-editorial 2D cartoon character illustration matching the exact hand-inked dip-pen outline weight (#1F1C1A), slightly uneven expressive line quality, flat matte gouache coloring, and exact character identity of main_guy.png. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO text, ZERO letters, ZERO numbers, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "guy_knee_pain",
+      "filename": "guy_knee_pain.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/main_guy.png"],
+      "thinking_level": "medium",
+      "prompt": "Single isolated 3/4-to-full-body 2D cartoon character cutout matching the EXACT same quirky Western young man (Max) from main_guy.png: messy honey-blonde wavy-spiky graphic hair silhouette, fair warm peach skin, playful curved cartoon nose, clean minimalist dusty cobalt-blue crew-neck t-shirt (#4A7BA7), dark slate casual trousers, simple clean warm-brown/tan sneakers. Comedic pose: leaning slightly forward in exaggerated discomfort clutching his aching right knee (positioned comfortably around y=0.58..0.64) with his left hand, while raising his right hand HIGH near shoulder/chest height (around y=0.25..0.38) holding up a single small coral-red and ivory-cream capsule pill between his fingers. Generous transparent margin around entire body. CRITICAL BLANK-FACE REQUIREMENT: completely smooth blank warm peach face with ONLY his one simple curved cartoon nose — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO lightning bolts, ZERO sparks, ZERO pain lines, ZERO text, ZERO floor shadow, pure transparent alpha background."
+    }
+  ]
+}

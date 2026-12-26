@@ -1,0 +1,15 @@
+{
+  "vet_standing_th": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2986,
+      0.079,
+      0.816,
+      0.954
+    ]
+  }
+}

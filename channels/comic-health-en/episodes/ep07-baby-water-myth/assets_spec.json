@@ -1,0 +1,60 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and New Yorker indie editorial 2D comedy cartoon illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm flat matte gouache shading, subtle paper-friendly warm palette (#F6F2EA paper, #C8DBC9 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta). Clean minimalist Western storybook aesthetic. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "nursery_room_bg",
+      "filename": "nursery_room_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 cozy sunlit Western baby nursery interior at straight-on eye level in gentle warm 1-point perspective. Soft pastel sage-cream plaster back wall (keep the upper 35% clean and uncluttered for a hook banner), crisp white trim window on the far-left edge with airy oatmeal-cream linen curtains, small minimalist pastel wooden hanging mobile tucked neatly high near the upper-right above the crib (do NOT block center), warm pale-oak wooden plank floor with a soft neutral woven oval rug. In the lower-right foreground/midground (roughly x=0.45..0.96, y=0.58..0.92), draw a charming warm pale-oak slatted Western baby crib seen slightly from above with open vertical wooden bars along its front rail and generous wide open gaps between the slats, a tidy soft cream-and-butter-yellow folded baby blanket and flat pillow inside — CRITICAL: the crib is 100% EMPTY! ZERO baby, ZERO Thai decor, ZERO people, ZERO animals, ZERO characters, ZERO text, ZERO letters, ZERO numbers. Warm soft sunlit morning glow, crisp hand-inked #1F1C1A dip-pen outlines, flat matte gouache shading."
+    },
+    {
+      "id": "pediatric_nursery_stage_bg",
+      "filename": "pediatric_nursery_stage_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 CLOSE-UP INTIMATE MEDIUM-SHOT cozy Western pediatric / baby nursery teaching room interior (camera positioned CLOSE to the back wall — NO wide distant hallway, NO tall empty ceiling, NO dark library, NO vast empty bare floor!). Soft warm cream upper wall with gentle pastel watercolor clouds and charming pastel sage, ochre, coral, and cream fabric bunting flags draped snugly across the top corners (keep center y=0.06..0.15 calm and open for a pill badge). Filling most of the upper-middle back wall CLOSE to camera (x=0.06..0.94, y=0.22..0.48) hangs a LARGE wide rectangular pale-oak wood-framed dark-teal/slate teaching chalkboard (#22373E) with a completely flat, smooth matte interior. CRITICAL: the dark-teal board interior must be 100% EMPTY and unobstructed — ZERO chalk drawings, ZERO icons, ZERO cards, ZERO text, ZERO numbers, ZERO marks. Pack the sides & edges with unmistakable Western baby nursery charm: on the LEFT wall edge show a cozy sunlit window with sage-cream curtains, a minimalist wooden height-growth-chart strip (pure tick marks, ZERO numbers!), and a small framed pastel cloud/star print; on the RIGHT wall edge show a charming white-and-oak wooden nursery toy shelf holding a plush teddy bear, wooden rainbow arch, and simple pastel wooden blocks (pure shapes, ZERO letters!). Lower wall features soft pastel sage-cream beadboard wainscoting and a cozy round pastel rainbow braided rug closer in the foreground (y=0.70..0.96). Placed neatly on the RIGHT foreground ONLY sits ONE sleek, compact light-oak wooden side table (x=0.56..0.96, flat clean empty tabletop around y=0.63..0.68, slender legs reaching floor around y=0.88) — leaving the LEFT and CENTER foreground (x=0.04..0.55) open for a large full-body standing doctor! Warm soft daylight, crisp hand-inked #1F1C1A dip-pen outlines, flat matte gouache shading. STRICT: ZERO dark library, ZERO bookshelves, ZERO Thai decor, ZERO people, ZERO babies, ZERO bottles or clutter on the small side table top, ZERO text, ZERO letters, ZERO numbers."
+    },
+    {
+      "id": "doctor_standing",
+      "filename": "doctor_standing.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/doctor.png"],
+      "prompt": "Single isolated FULL-BODY HEAD-TO-TOE STANDING 2D cartoon character matching the EXACT same friendly Western Dr. Sam from doctor.png (late 30s, sandy-auburn wavy hair tuft, warm fair skin, rounded-square tortoiseshell eyeglasses with completely EMPTY clear lenses, crisp white doctor's lab coat with silver stethoscope draped around neck, muted navy-teal crewneck tee underneath, neat khaki trousers, casual clean brown-and-cream sneakers standing flat). Friendly presenter pose in 3/4 view facing slightly RIGHT: standing comfortably upright with BOTH feet and sneakers 100% visible inside the frame with generous pure transparent margin below shoes and above head, right hand gesturing warmly and openly toward the right side, left arm relaxed neatly at his side. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth blank warm fair-skin face with empty clear tortoiseshell glasses frames and ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO mustache, ZERO beard, ZERO blush, ZERO sweat drops, ZERO clipboard, ZERO desk, ZERO floor shadow, ZERO background, pure transparent background."
+    },
+    {
+      "id": "elder_water_cup",
+      "filename": "elder_water_cup.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/elder.png"],
+      "prompt": "Single isolated 3/4 view 2D cartoon character matching the EXACT same friendly Western older gentleman Arthur from elder.png (fluffy snow-white side hair tufts, warm fair skin, round thin wire reading glasses with completely EMPTY clear lenses, olive-sage knit sweater vest layered over a crisp cream collared button-up shirt, dark-khaki trousers visible at waist, clean-shaven with ZERO mustache and ZERO beard). Framed from head down to hips/waist touching the bottom edge cleanly (v=1.00). POSE: facing RIGHT toward the viewer's right side, cheerfully raising his right arm UP so his hand holds a small clear drink bottle filled with plain pale-blue water (with a smooth white domed twist cap and drinking spout) prominently UP AT CHIN / SHOULDER HEIGHT directly beside the right side of his face/shoulder (bottle centered around v=0.42..0.56, NOT low near chest or stomach!). Generous pure transparent margin on top, left, and right sides. STRICT BLANK FACE: completely smooth blank warm fair-skin face with empty clear round wire glasses frames and ONE tiny minimal curved nose line ONLY — ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO mustache, ZERO beard, ZERO blush, ZERO sweat drops, ZERO furniture, ZERO background, pure transparent background."
+    },
+    {
+      "id": "baby_lying",
+      "filename": "baby_lying.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated adorable stylized 3-month-old Western 2D cartoon baby lying comfortably on its back at a gentle diagonal angle seen slightly from above (matching a baby resting inside a crib seen in 3/4 view): rounded chubby head positioned toward the UPPER-RIGHT resting peacefully, soft warm peach-fair skin, one cute wispy sandy-blonde curl of baby hair on top, wearing a cozy pastel butter-yellow (#F4DF8D) cotton baby onesie (cute tiny bare baby hands and covered little yellow booties/feet) extending gently diagonally toward the LOWER-LEFT. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uncluttered warm peach-fair face with ONLY one tiny minimal curved button nose line — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO pacifier, ZERO pillow, ZERO blanket underneath, ZERO crib, ZERO bed, ZERO floor shadow, ZERO text, pure transparent background."
+    },
+    {
+      "id": "baby_mascot",
+      "filename": "baby_mascot.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "baby_lying.png"],
+      "prompt": "Single isolated adorable stylized 3-month-old Western 2D cartoon baby matching the EXACT same baby from baby_lying.png: front portrait / cute seated upright pose facing straight forward, rounded chubby head, soft warm peach-fair skin, the same cute wispy sandy-blonde curl of baby hair on top, wearing the same cozy pastel butter-yellow (#F4DF8D) cotton baby onesie. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uncluttered warm peach-fair face with ONLY one tiny minimal button nose dot/curve — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO pacifier, ZERO crib, ZERO blanket, ZERO floor shadow, ZERO text, pure transparent background."
+    }
+  ]
+}

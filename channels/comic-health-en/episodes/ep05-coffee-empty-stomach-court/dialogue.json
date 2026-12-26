@@ -1,0 +1,179 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "default_pre_gap": 0.02,
+  "default_post_gap": 0.04,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "woman",
+      "voice": "Aoede",
+      "speed": 1.18,
+      "style": "cheerful, sleepy-excited, casual, brisk, neutral American English",
+      "text": "Drink iced coffee on an empty stomach! Instant wake-up—I'll just skip breakfast till noon!",
+      "captions": [
+        "Drink iced coffee on",
+        "an empty stomach!",
+        "Skip breakfast till noon!"
+      ],
+      "pre_gap": 0.0,
+      "post_gap": 0.1,
+      "trim_start": 0.015
+    },
+    {
+      "id": "L02",
+      "speaker": "judge",
+      "voice": "Orus",
+      "speed": 1.22,
+      "style": "authoritative, dramatic, booming, clear articulation, neutral American English",
+      "text": "Organ Court is in session! Stomach is suing Iced Coffee for trespassing on an empty gut!",
+      "captions": [
+        "Organ Court is in session!",
+        "Stomach sues Iced Coffee",
+        "for trespassing empty!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L03",
+      "speaker": "stomach",
+      "voice": "Sadachbia",
+      "speed": 1.22,
+      "style": "indignant, whining, dramatic, clear articulation, neutral American English",
+      "text": "Your Honor! Zero food down here, yet it dumps coffee in and tricks me into pumping out acid!",
+      "captions": [
+        "Your Honor! Zero food,",
+        "yet it dumps coffee in",
+        "and pumps out acid!"
+      ],
+      "post_gap": 0.04
+    },
+    {
+      "id": "L04",
+      "speaker": "stomach",
+      "voice": "Sadachbia",
+      "speed": 1.22,
+      "style": "pained, distressed, dramatic, clear articulation, neutral American English",
+      "text": "With nothing to digest, that acid burns my lining—I'm cramping and nauseous!",
+      "captions": [
+        "Nothing to digest!",
+        "Acid burns my lining—",
+        "cramping and nauseous!"
+      ],
+      "post_gap": 0.04
+    },
+    {
+      "id": "L05",
+      "speaker": "coffee",
+      "voice": "Puck",
+      "speed": 1.2,
+      "style": "cocky, defensive, bold, brisk, neutral American English",
+      "text": "Objection, Your Honor! I just rushed caffeine to wake up the brain—what's wrong with working fast?!",
+      "captions": [
+        "OBJECTION, Your Honor!",
+        "Just waking up the brain—",
+        "what's wrong with fast?!"
+      ],
+      "post_gap": 0.04
+    },
+    {
+      "id": "L06",
+      "speaker": "stomach",
+      "voice": "Sadachbia",
+      "speed": 1.18,
+      "style": "sharp, triumphant, accusing, clear articulation, neutral American English",
+      "text": "It hits the blood way too fast on an empty gut! I call our star witness!",
+      "captions": [
+        "Hits blood way too fast",
+        "on an empty gut!",
+        "Call our star witness!"
+      ],
+      "post_gap": 0.04
+    },
+    {
+      "id": "L07",
+      "speaker": "heart",
+      "voice": "Zephyr",
+      "speed": 1.1,
+      "style": "panicked, breathless, frantic, clear articulation, neutral American English",
+      "text": "Help me, Your Honor! Caffeine flooded the blood all at once—I'm racing, hands shaking, totally dizzy!",
+      "captions": [
+        "Help me, Your Honor!",
+        "Caffeine flooded at once—",
+        "racing, shaky, dizzy!"
+      ],
+      "post_gap": 0.04
+    },
+    {
+      "id": "L08",
+      "speaker": "coffee",
+      "voice": "Puck",
+      "speed": 1.18,
+      "style": "nervous, sheepish, stammering, clear articulation, neutral American English",
+      "text": "Uh... barely anything! I only spiked stress hormones a tiny bit.",
+      "captions": [
+        "Uh... barely anything!",
+        "Only spiked stress hormones",
+        "a tiny bit..."
+      ],
+      "post_gap": 0.04
+    },
+    {
+      "id": "L09",
+      "speaker": "judge",
+      "voice": "Orus",
+      "speed": 1.1,
+      "style": "firm, decisive, commanding, clear articulation, neutral American English",
+      "text": "The evidence is overwhelming! Iced Coffee on an empty stomach is GUILTY of wrecking the gut and jolting the heart!",
+      "captions": [
+        "Evidence is overwhelming!",
+        "Iced Coffee is GUILTY!",
+        "Wrecks gut, jolts heart!"
+      ],
+      "post_gap": 0.14
+    },
+    {
+      "id": "L10",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.22,
+      "style": "calm, warm, informative, brisk, clear worldwide English",
+      "text": "Case closed! Coffee isn't the villain—on an empty stomach, acid stings and caffeine spikes way too hard.",
+      "captions": [
+        "Case closed! Not the villain—",
+        "on an empty stomach, acid",
+        "& caffeine spike too hard!"
+      ],
+      "post_gap": 0.04
+    },
+    {
+      "id": "L11",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.2,
+      "style": "clear, helpful, structured, brisk, clear worldwide English",
+      "text": "Stay out of court: eat first, sip water alongside, and wait one hour after waking.",
+      "captions": [
+        "Eat something first",
+        "Sip water alongside",
+        "Wait 1 hour after waking!"
+      ],
+      "post_gap": 0.04
+    },
+    {
+      "id": "L12",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.16,
+      "style": "warm, punchy, playful, brisk, leading seamlessly, clear worldwide English",
+      "text": "So if you don't want your stomach taking you to court, never—",
+      "captions": [
+        "Don't want your stomach",
+        "taking you to court—never..."
+      ],
+      "trim_end": 0.12
+    }
+  ]
+}

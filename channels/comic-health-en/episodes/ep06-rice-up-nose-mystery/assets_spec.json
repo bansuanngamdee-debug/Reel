@@ -1,0 +1,15 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie New Yorker editorial 2D comedy cartoon illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F6F2EA cream paper, #C8DBC9 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), minimalist clean Western aesthetic with generous breathing room. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO creepy texture, ZERO text, ZERO letters, ZERO numbers, ZERO labels, ZERO signs, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "guy_rice_sneeze",
+      "filename": "guy_rice_sneeze.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/main_guy.png"],
+      "prompt": "Single isolated waist-up 3/4 front minimalist Western indie-editorial 2D cartoon character matching the EXACT same friendly young man Max from main_guy.png: messy honey-blonde graphic hair, fair warm skin, wearing a dusty cobalt-blue casual crew-neck t-shirt. Comedic startled mid-meal pose: leaning slightly back as if surprised mid-laugh or mid-sneeze! His right hand raises a simple shiny silver metal dinner fork with a small fluffy mound of white rice perched on the tines near chest/shoulder height (well above any lower table edge!), and his left hand is lightly raised near chest height in surprise. Torso extends cleanly straight down to the bottom edge (v=1.00) with generous pure transparent margin on left, right, and top sides. STRICT BLANK FACE: completely smooth blank fair-warm-skin face with ONLY one tiny stylized minimal curved nose — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO beard, ZERO stubble, ZERO blush, ZERO sweat drops, ZERO flying rice in the air, ZERO sneeze puffs, ZERO motion lines, ZERO bowl, ZERO plate, ZERO table, ZERO furniture, ZERO background, pure transparent background."
+    }
+  ]
+}

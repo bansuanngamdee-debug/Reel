@@ -1,0 +1,41 @@
+{
+  "living_room_sofa": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woman_sofa_heartburn": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2523,
+      0.0773,
+      0.7986,
+      0.947
+    ]
+  },
+  "woman_lying_full": {
+    "width": 1344,
+    "height": 756,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0677,
+      0.3598,
+      0.9338,
+      0.7421
+    ]
+  }
+}

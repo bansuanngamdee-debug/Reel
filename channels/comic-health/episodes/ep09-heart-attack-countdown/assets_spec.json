@@ -1,0 +1,51 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO veins, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO watermarks, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "elder_chest_clutch",
+      "filename": "elder_chest_clutch.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/elder.png"],
+      "prompt": "Single isolated SEATED 3/4 view 2D cartoon character matching the EXACT same friendly older Thai uncle from elder.png (short salt-and-pepper hair, warm peach skin, thin round dark-ink eyeglasses with COMPLETELY EMPTY transparent lenses matching elder.png, muted sage-olive collared polo shirt, khaki trousers, casual dark shoes). NO baked sofa, NO chair, NO cushion, NO furniture — pure transparent background only! CRITICAL POSE: seated upright facing slightly RIGHT, leaning very slightly forward, pressing his right hand firmly HIGH over the center of his upper chest (chest hand clearly centered around v=0.46..0.58 so it stays high above lower captions!), left hand resting on his knee/thigh, bent knees and seated hips with casual shoes visible cleanly near the bottom. Generous pure transparent margin on top, left, and right sides. Crisp hand-inked #1F1C1A dip-pen outline, warm flat matte gouache shading. STRICT BLANK FACE: completely smooth blank warm-peach face with ONE tiny minimal curved nose line and empty round eyeglasses frames ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "heart_room_bg",
+      "filename": "heart_room_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 CLOSE, COZY, charming TED-Ed 2D storybook cartoon interior of a clean warm cardiac pumping control room (a friendly retro-industrial workshop, 100% NON-GORE!). Warm muted cream-and-soft-peach plaster back wall with subtle warm wood wainscoting (keep the entire upper 22% calm, clean, and uncluttered for a countdown clock HUD). On the upper-left back wall (roughly x=0.07..0.34, y=0.26..0.52) sits a neat curved brass-and-copper oxygen intake pipe coming down from the wall with a downward open nozzle spout. On the upper-right back wall (roughly x=0.52..0.92, y=0.26..0.46) hangs a clean rounded-rectangular retro wall-mounted medical monitor with a cream-and-ink bezel and a COMPLETELY BLANK flat dark-charcoal glass screen (ABSOLUTELY ZERO wavy lines, ZERO dots, ZERO text, ZERO numbers on the screen!). Across the middle wall behind the standing area is simple clean plaster wall with a tiny subtle brass pressure valve far off on the edge. Below (y=0.65..1.00) is a clean, uncluttered warm honey-wood workshop floor in gentle 1-point perspective so small cartoon mascots can stand firmly around y=0.68..0.72 cleanly above lower captions! Crisp hand-inked #1F1C1A dip-pen outlines, warm flat matte gouache shading. STRICT: ZERO gore, ZERO blood, ZERO veins, ZERO organs, ZERO characters, ZERO heart shapes, ZERO text, ZERO letters, ZERO numbers, ZERO clocks, ZERO monitor waves."
+    },
+    {
+      "id": "heart_hero",
+      "filename": "heart_hero.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY cute 2D storybook cartoon mascot character: a plump friendly stylized Heart organ shape in ONE SINGLE UNIFORM warm coral-crimson color (#D85552 with only gentle soft darker-coral shading near the bottom/side edges and one tiny curved glossy highlight on the top-left lobe — 100% clean smooth cartoon heart, ZERO gore, ZERO blood, ZERO veins, ZERO arteries, ZERO wet texture!). CRITICAL: the ENTIRE front surface of the heart MUST be the EXACT SAME uniform coral-crimson color (#D85552) — ABSOLUTELY NO pale peach oval patch, NO skin-colored circle, NO belly patch, NO separate lighter face mask, NO inner outline ring pasted on the front! Wears a cute clean white-and-gold striped sporty fabric headband perched neatly across its upper forehead (100% blank smooth fabric, ZERO letters, ZERO logos) and cute rounded white-and-coral running sneakers standing upright flat underneath. Tiny stubby cartoon arms matching the same coral-crimson color relaxing slightly out at sides. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uniform coral-crimson front — ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO inner oval outline, ZERO text, ZERO letters, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "clot_blocker",
+      "filename": "clot_blocker.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY stubborn 2D storybook cartoon villain mascot character representing a Cholesterol Plaque and Calcified Fatty Clot (100% NON-GORE!): a chunky, bumpy, lumpy waxy golden-yellow cholesterol fat mass (#E8BE4A with soft warm ochre shading #D19E2E along edges and rounded bumpy fat lobes) encrusted across the top head and shoulders with hard chalky off-white ivory calcified calcium-plaque ridges (#EFE6C8, crunchy matte gouache texture, ZERO purple, ZERO royal crown, ZERO wet blood, ZERO gore!). CRITICAL: the central front chest/face surface MUST remain smooth, uncluttered uniform warm golden-yellow (#ECC554) with ZERO pale oval patch, ZERO inner ring, leaving a clean face area for cartoon eyes! CRITICAL BLOCKING POSE: wide stubborn sumo roadblock stance — BOTH chunky stubby golden-fat arms stretched WIDE OUT horizontally to the left and right with open palms pushing firmly outward (as if bracing wall-to-wall inside a pipe to block traffic!), wide-planted sturdy dark-brown cartoon boots standing flat underneath. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uniform golden-yellow front — ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO sunglasses, ZERO text, ZERO letters, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "coronary_vessel_bg",
+      "filename": "coronary_vessel_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 dedicated TED-Ed 2D storybook cutaway illustration of a CORONARY ARTERY FEEDING THE HEART (100% NON-GORE, warm matte gouache!). Soft warm cream paper outer backdrop (#F5EFE4), keeping the entire upper 22% calm, clean, and uncluttered for a countdown clock HUD. A bold, wide stylized coronary artery tunnel curves smoothly from the upper-left (x=0.26, y=0.16) gently right and down through the center of the frame (x=0.50, y=0.40..0.62, clean soft coral-pink smooth lumen interior #F2B5A7 framed by crisp hand-inked cream-and-coral artery wall layers) and flows directly downward into a clean stylized warm coral-red HEART muscle entrance silhouette visible across the lower section (x=0.18..0.88, y=0.72..0.96) so viewers IMMEDIATELY recognize this is a coronary artery feeding the heart! CRITICAL: along BOTH inner left and right walls of the middle artery channel (roughly y=0.45..0.60), paint thick bumpy waxy golden-yellow cholesterol fat deposits (#E8BE4A) crusted with chalky ivory calcified calcium-plaque ridges (#EFE6C8) that visibly narrow the passage down into a tight pinch/choke point right in the center! Include a couple of tiny flat pale-red cartoon blood discs ONLY in the clean upper channel. Crisp hand-inked #1F1C1A dip-pen outlines, flat matte gouache shading. STRICT: ZERO gore, ZERO wet raw tissue, ZERO characters, ZERO cartoon faces, ZERO eyes, ZERO mouths, ZERO text, ZERO letters, ZERO numbers, ZERO labels."
+    }
+  ]
+}

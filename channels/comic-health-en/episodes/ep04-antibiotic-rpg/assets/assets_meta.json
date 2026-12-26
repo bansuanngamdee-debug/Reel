@@ -1,0 +1,28 @@
+{
+  "bedroom_nightstand_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "guy_toss_blister": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0706,
+      0.0738,
+      0.9514,
+      1.0
+    ]
+  }
+}

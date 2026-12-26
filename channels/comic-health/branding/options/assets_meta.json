@@ -1,0 +1,80 @@
+{
+  "logo_a_duo": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "logo_b_doctor": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "logo_c_organs": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "logo_d_capsule_heart": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "banner_1_showcase": {
+    "width": 2720,
+    "height": 1530,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "banner_2_formats": {
+    "width": 2720,
+    "height": 1530,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  }
+}

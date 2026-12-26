@@ -1,0 +1,33 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F6F2EA paper, #C8DBC9 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean minimalist Western editorial feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO letters, ZERO numbers, ZERO labels.",
+  "assets": [
+    {
+      "id": "living_room_sofa",
+      "filename": "living_room_sofa.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 minimalist Western sunlit living room interior in clean straight-on 1-point perspective. Upper wall (y=0.0..0.44): uncluttered warm cream plaster wall (#F6F2EA) with soft sunlight shadow, a clean minimalist framed abstract botanical art print tucked high-left and a subtle trailing houseplant corner far right so the entire upper-center wall (x=0.10..0.90, y=0.08..0.38) stays wide open and empty for a headline banner. Lower-middle (y=0.50..0.80): a modern minimalist soft sage-oatmeal fabric 3-seater sofa facing straight forward in 1-point perspective with plump backrest cushions, clean straight armrests, and a clear flat horizontal seat surface around y=0.64..0.67, supported by tapered light-oak wooden legs standing cleanly on pale light-oak hardwood floorboards (y=0.78..1.00) with crisp white baseboard trim behind the sofa. Lower-right foreground edge (x=0.70..0.97, y=0.78..0.95): corner of a clean round light-oak side table holding an empty minimalist ceramic dinner plate and folded napkin (post-meal cue), leaving the sofa seat center-left completely unobstructed. Crisp hand-inked #1F1C1A dip-pen outlines, warm sunlit matte gouache flat shading. ZERO Thai decor, ZERO wood spirit houses, ZERO chopsticks, ZERO TV, ZERO people, ZERO characters, ZERO pets, ZERO text, ZERO letters, ZERO numbers."
+    },
+    {
+      "id": "woman_sofa_heartburn",
+      "filename": "woman_sofa_heartburn.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/main_woman.png"],
+      "prompt": "Full-body seated pose of Chloe, the EXACT same young Western woman from the character reference (copper-ginger wavy bob hair, light warm skin, mustard-yellow knit sweater over a crisp white collared shirt, dark charcoal-navy casual pants, clean minimalist dark casual shoes). She is seated facing 3/4 front-right as if sitting on the edge of a sofa (thighs horizontal forward, knees bent downward at 90 degrees, lower legs and both feet hanging naturally downward to rest on the floor below). She leans back and slouches slightly in heartburn discomfort, clutching the center of her upper chest with one hand while resting her other hand lightly on her comfortably full belly. COMPLETELY BLANK smooth light-warm skin face: ONLY a tiny simple hand-inked curved nose; ZERO eyes, ZERO eyebrows, ZERO eyelashes, ZERO mouth, ZERO glasses, ZERO tears, ZERO sweat drops, ZERO red glow or flames on chest, ZERO sofa, ZERO chair, ZERO bench, ZERO cushion, ZERO floor shadow. Pure transparent background with generous transparent margin on all four sides. Clean flat matte gouache shading and hand-inked #1F1C1A dip-pen outline."
+    },
+    {
+      "id": "woman_lying_full",
+      "filename": "woman_lying_full.png",
+      "aspect_ratio": "16:9",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/main_woman.png"],
+      "prompt": "Full-body horizontal profile pose of Chloe, the EXACT same young Western woman from the character reference (copper-ginger wavy bob hair, light warm skin, mustard-yellow knit sweater over a crisp white collared shirt, dark charcoal-navy casual pants, clean minimalist dark casual shoes). She is lying completely flat on her back horizontally across the center of the frame (head on the left side, legs and feet stretched comfortably straight to the right side), sporting a comically round very full stuffed belly after a huge meal, with both arms resting comfortably on her sides/belly. COMPLETELY BLANK smooth light-warm skin face turned slightly upward/toward viewer: ONLY a tiny simple hand-inked nose; ZERO eyes, ZERO eyebrows, ZERO eyelashes, ZERO mouth, ZERO glasses, ZERO Zzz text, ZERO bed, ZERO pillow, ZERO sofa, ZERO blanket, ZERO floor, ZERO shadow. Pure transparent background with generous transparent margin on all four sides. Clean flat matte gouache shading and hand-inked #1F1C1A dip-pen outline."
+    }
+  ]
+}

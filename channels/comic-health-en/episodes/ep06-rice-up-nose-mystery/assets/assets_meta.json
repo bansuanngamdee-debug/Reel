@@ -1,0 +1,15 @@
+{
+  "guy_rice_sneeze": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0764,
+      0.1632,
+      0.9051,
+      1.0
+    ]
+  }
+}

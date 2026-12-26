@@ -1,0 +1,33 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "Minimalist Western editorial TED-Ed indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), clean slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F6F2EA paper, #C8DBC9 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta). STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO creepy texture, ZERO text, ZERO English or Thai letters, ZERO numbers, ZERO logos, ZERO labels, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "office_morning_bg",
+      "filename": "office_morning_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 minimalist Western sunlit home-office desk corner in clean straight-on 1-point perspective. Upper calm warm cream plaster wall (y=0.0..0.46) completely clean, flat, and uncluttered (#F6F2EA) for overlaid headline banner, bathed in gentle diagonal morning window light coming from a minimalist white window frame edge on the far left. Subtle framed abstract geometric line print on the far right wall background (no words). A clean light-oak Scandinavian wood desk top runs straight edge-to-edge horizontally across the entire bottom 26% of the frame (y=0.73..1.00), flat surface seen slightly from above eye level so a waist-up person stands or sits cleanly behind the desk back edge. Resting near the very far left edge of the desk is just the corner of a sleek minimalist silver laptop; resting near the very far right edge is a small closed muted-sage notebook and pencil (leave the entire center 65% of the desk completely empty and clean). Crisp hand-inked #1F1C1A dip-pen outlines, flat matte gouache shading, airy Western New Yorker / TED-Ed editorial minimalism. STRICT: ZERO Thai decor, ZERO people, ZERO chair blocking the center, ZERO coffee cups on the desk, ZERO text, ZERO letters, ZERO numbers, ZERO logos, ZERO signs."
+    },
+    {
+      "id": "woman_sip_coffee",
+      "filename": "woman_sip_coffee.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/main_woman.png"],
+      "prompt": "Single isolated waist-up 3/4 front 2D cartoon character matching the EXACT same Western indie-editorial woman Chloe from main_woman.png (copper-ginger wavy bob hair, light warm skin, cozy mustard-yellow knit sweater over a crisp white shirt collar). Cheerful morning pose: both hands or her right hand happily raising a clear plastic Western café iced coffee cup with a plain unbranded kraft brown cardboard sleeve, rich brown iced coffee with creamy swirl, translucent ice cubes, clear dome lid, and dark straw HELD HIGH near chin-to-chest height (high above any desk edge) as she is about to take a happy sip. Generous pure transparent margin on all sides except waist neatly ending at bottom edge. STRICT BLANK FACE: completely smooth blank light-warm-skin face with ONLY one tiny stylized minimal nose line — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO sclera, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO text or logo on sleeve or cup, ZERO desk, ZERO table, ZERO chair, ZERO background, pure transparent background."
+    },
+    {
+      "id": "coffee_defendant",
+      "filename": "coffee_defendant.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single cute cocky 2D storybook cartoon mascot character: a chunky clear plastic Western café iced coffee cup filled with rich espresso-brown iced coffee, swirling milk cream layers, cute rounded translucent ice cubes floating on top, a clear rounded dome lid, and a dark-charcoal straw tilted jauntily. Wrapped around the wide middle of the cup is a smooth uncluttered plain unbranded kraft cardboard sleeve band (warm tan-cream #E8D2B5, completely blank smooth front center for a cartoon face overlay). Expressive stubby cartoon arms: one arm pointing confidently sideways like a slick defense lawyer, the other hand resting cockily on its hip. Two cute tiny stubby cartoon legs with minimal rounded sneakers peeking underneath. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides. STRICT: ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO logo, ZERO Starbucks siren, ZERO text, ZERO letters, ZERO numbers, ZERO Thai street bag, ZERO floor shadow, pure transparent background."
+    }
+  ]
+}

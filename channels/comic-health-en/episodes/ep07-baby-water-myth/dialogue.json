@@ -1,0 +1,132 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "lines": [
+    {
+      "id": "L01",
+      "pre_gap": 0.0,
+      "trim_start": 0.015,
+      "speed": 1.12,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "elder",
+      "voice": "Orus",
+      "style": "warm, affectionate, insistent, brisk",
+      "text": "Give the baby plain water after milk! Come on, the little guy must be thirsty!",
+      "captions": ["Give the baby plain water!", "The little guy must be thirsty!"]
+    },
+    {
+      "id": "L02",
+      "speed": 1.15,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "energetic, playful quiz host, decisive reveal, brisk",
+      "text": "Whoa, Grandpa! Babies under six months can't drink water. Fact or myth? Three, two, one... Fact! Never!",
+      "captions": ["Babies under 6 months:", "NO water? Fact or myth?", "3-2-1... FACT!"]
+    },
+    {
+      "id": "L03",
+      "speed": 1.14,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "water",
+      "voice": "Zephyr",
+      "style": "innocent, baffled, offended, brisk",
+      "text": "Hey! I'm pure, clean water! How could I hurt a baby?",
+      "captions": ["Hey! I'm pure water!", "How could I hurt a baby?"]
+    },
+    {
+      "id": "L04",
+      "speed": 1.16,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "clear, sharp, reassuring, brisk",
+      "text": "First, breast milk is already eighty-eight percent water! Adding more crowds out real nutrition!",
+      "captions": ["Fact #1: Milk is 88% water!", "Adding water crowds out nutrition!"]
+    },
+    {
+      "id": "L05",
+      "speed": 1.05,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "kidney",
+      "voice": "Sadachbia",
+      "style": "scared, worried, pleading, clear articulation, moderate pace",
+      "text": "Second... help me! Baby kidneys are too tiny—I can't drain all this extra water!",
+      "captions": ["Fact #2: Help me!", "Baby kidneys are too tiny!", "Can't drain extra water!"]
+    },
+    {
+      "id": "L06",
+      "speed": 1.14,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "water",
+      "voice": "Zephyr",
+      "style": "surprised, flustered, apologetic, brisk",
+      "text": "Oops! The drain's jammed—I'm spilling into the bloodstream!",
+      "captions": ["Oops! The drain's jammed!", "Spilling into the bloodstream!"]
+    },
+    {
+      "id": "L07",
+      "speed": 1.14,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "sodium",
+      "voice": "Puck",
+      "style": "alarmed, shouting, struggling, brisk",
+      "text": "Hey! Stop flooding in here! We sodium guards are getting diluted and levels are crashing fast!",
+      "captions": ["Stop flooding in here!", "Sodium is getting diluted!", "Levels are crashing fast!"]
+    },
+    {
+      "id": "L08",
+      "speed": 1.12,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "sodium",
+      "voice": "Puck",
+      "style": "urgent, worried, serious, brisk",
+      "text": "When blood gets too watery, fluid rushes into the brain and makes it swell—which can cause seizures!",
+      "captions": ["When blood gets too watery...", "fluid makes the brain swell!", "Risk of drowsiness or seizures!"]
+    },
+    {
+      "id": "L09",
+      "speed": 1.16,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "punchy, surprised, clear, authoritative, brisk",
+      "text": "Myth busted! Great for adults, but tiny babies risk water intoxication!",
+      "captions": ["Myth busted!", "Great for adults—risky for babies!", "Water intoxication risk!"],
+      "post_gap": 0.16
+    },
+    {
+      "id": "L10",
+      "speed": 1.16,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, calm, clear, structured, brisk",
+      "text": "Zero to six months: milk or formula only—all the water they need!",
+      "captions": ["0–6 months: milk only!", "All the water they need!"]
+    },
+    {
+      "id": "L11",
+      "speed": 1.16,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "clear, practical, firm, brisk",
+      "text": "Wait six months for tiny sips, and mix formula to the exact ratio!",
+      "captions": ["Wait 6 months for sips!", "Mix formula to exact ratio!"]
+    },
+    {
+      "id": "L12",
+      "trim_end": 0.14,
+      "speed": 1.12,
+      "model": "gemini-3.8-flash-lite-tts",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, punchy, conclusive, brisk",
+      "text": "If you truly want to keep your baby safe before six months, never",
+      "captions": ["To keep your baby safe", "before 6 months, never..."]
+    }
+  ]
+}

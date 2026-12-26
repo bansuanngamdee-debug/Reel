@@ -1,0 +1,172 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "default_pre_gap": 0.02,
+  "default_post_gap": 0.04,
+  "lines": [
+    {
+      "id": "L01",
+      "pre_gap": 0.0,
+      "trim_start": 0.015,
+      "speed": 1.08,
+      "speaker": "guy",
+      "voice": "Puck",
+      "style": "laughing then suddenly choking, shocked, panicked, neutral American English",
+      "text": "Laugh while swallowing rice! Ack—how did it shoot out my nose?!",
+      "captions": [
+        "Laugh while swallowing rice!",
+        "Ack—how did it",
+        "shoot out my nose?!"
+      ]
+    },
+    {
+      "id": "L02",
+      "speed": 1.18,
+      "speaker": "detective",
+      "voice": "Orus",
+      "style": "dramatic, mysterious, confident, brisk, neutral American English",
+      "text": "Throat mystery! Detective Brain is here—who fired rice up the nose?",
+      "captions": [
+        "Throat mystery!",
+        "Detective Brain is here—",
+        "who fired rice up the nose?"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L03",
+      "speed": 1.10,
+      "speaker": "rice",
+      "voice": "Zephyr",
+      "style": "frantic, dizzy, breathless, panicked, clear articulation, neutral American English",
+      "text": "Help me, Detective! I was heading straight to the stomach, then boom—blasted straight up the nose!",
+      "captions": [
+        "Help me, Detective!",
+        "Heading to the stomach—",
+        "blasted up the nose!"
+      ]
+    },
+    {
+      "id": "L04",
+      "speed": 1.18,
+      "speaker": "detective",
+      "voice": "Orus",
+      "style": "sharp, analytical, firm, brisk, neutral American English",
+      "text": "Suspect one: a hidden hole between mouth and nose? Ruled out! They already connect so you can breathe.",
+      "captions": [
+        "Suspect #1: a hole?",
+        "RULED OUT!",
+        "Mouth & nose already connect."
+      ]
+    },
+    {
+      "id": "L05",
+      "speed": 1.18,
+      "speaker": "detective",
+      "voice": "Orus",
+      "style": "sharp, decisive, brisk, neutral American English",
+      "text": "Suspect two: a blocked throat bouncing food back up? Ruled out too! That road is wide open.",
+      "captions": [
+        "Suspect #2: blocked?",
+        "RULED OUT!",
+        "That road is wide open."
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L06",
+      "speed": 1.18,
+      "speaker": "detective",
+      "voice": "Orus",
+      "style": "dramatic, authoritative, brisk, neutral American English",
+      "text": "One suspect left! Normally, your soft palate and uvula slam the nasal door shut.",
+      "captions": [
+        "One suspect left!",
+        "Normally when swallowing,",
+        "your uvula slams the door!"
+      ]
+    },
+    {
+      "id": "L07",
+      "speed": 1.18,
+      "speaker": "uvula",
+      "voice": "Sadachbia",
+      "style": "flustered, defensive, excited, brisk, neutral American English",
+      "text": "I was guarding the gate, I swear! Then the boss laughed mid-bite, and lung air blasted straight up!",
+      "captions": [
+        "I guarded the gate!",
+        "Then he laughed mid-bite—",
+        "lung air blasted right up!"
+      ]
+    },
+    {
+      "id": "L08",
+      "speed": 1.10,
+      "speaker": "uvula",
+      "voice": "Sadachbia",
+      "style": "panicked, apologetic, dramatic, clear articulation, neutral American English",
+      "text": "The nasal trapdoor flew wide open, and that poor rice grain rocketed up the express lane!",
+      "captions": [
+        "The trapdoor flew open!",
+        "That rice grain rocketed",
+        "up the nose express lane!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L09",
+      "speed": 1.18,
+      "speaker": "detective",
+      "voice": "Orus",
+      "style": "triumphant, dramatic, booming, brisk, neutral American English",
+      "text": "Got our culprit! No hole—just a swallow colliding with a laugh. Case closed!",
+      "captions": [
+        "Got our culprit!",
+        "Swallow met a laugh...",
+        "CASE CLOSED!"
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L10",
+      "speed": 1.18,
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "calm, warm, informative, brisk, clear worldwide English",
+      "text": "Mystery solved! Nose and throat share one tunnel—laughing catches the door open.",
+      "captions": [
+        "Mystery solved!",
+        "Nose & throat connect—",
+        "laughing catches it open."
+      ]
+    },
+    {
+      "id": "L11",
+      "speed": 1.18,
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "clear, helpful, structured, brisk, clear worldwide English",
+      "text": "Easy fix: blow gently one side, skip talking while chewing, swallow before laughing.",
+      "captions": [
+        "Blow gently, one side",
+        "No talking while chewing",
+        "Swallow before laughing!"
+      ]
+    },
+    {
+      "id": "L12",
+      "trim_end": 0.12,
+      "speed": 1.16,
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, punchy, playful, brisk, leading seamlessly, clear worldwide English",
+      "text": "So if you never want rice up your nose again, don't—",
+      "captions": [
+        "Never want rice up",
+        "your nose again? Don't—"
+      ]
+    }
+  ]
+}

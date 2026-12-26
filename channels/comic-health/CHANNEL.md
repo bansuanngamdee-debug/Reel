@@ -10,7 +10,7 @@
 
 ## Content & Retention Strategy v2 (Anti-Inauthentic & High-Retention Shorts)
 
-### 1. สลับ 8 โครงสร้างการเล่าเรื่อง (Format Library — ห้ามเดินสูตรเดียวติดกัน!)
+### 1. สลับ 9 โครงสร้างการเล่าเรื่อง (Format Library A–I · Format I มี 2 โทน A/B — ห้ามเดินสูตรเดียวติดกัน!)
 | รหัส | Format | โครงสร้างภาพ & จังหวะเล่า | วิธีปิดฉาก (ไม่ซ้ำโต๊ะหมอ!) | ตัวอย่างเหมาะกับ |
 |---|---|---|---|---|
 | **A** | `ORGAN_DRAMA` | ละครอวัยวะคุย/เถียงกัน → คลี่คลาย | โต๊ะหมอ/เภสัชกร + ไอคอนสรุป *(EP 1)* | ยาแก้ปวดหลงทาง, อวัยวะทำงานขัดกัน |
@@ -21,6 +21,9 @@
 | **F** | `MYTH_BUSTER` | คำถามชวนเถียง + นับ `3-2-1` → เฉลยหักมุม | ตรา **`ผิดคาด!`** + กฎจำ 1 ประโยค | ทารกห้ามดื่มน้ำเปล่า, หักนิ้วข้อเสื่อมไหม |
 | **G** | `BODY_MYSTERY` | นักสืบไขคดีร่างกาย ตัดผู้ต้องสงสัย → ชี้ตัวการ | ตรา **`CASE CLOSED!`** | อาหารขึ้นจมูก, เล็บขบ, หายใจทางปาก |
 | **H** | `POV_24H` | เล่ามุมมองบุคคลที่ 1 ชีวิต 1 วันของอวัยวะ | จบหักมุมฮา ๆ แล้ว Loop วนวันใหม่ | ตับวันศุกร์, ฟันกรามสายกินจุกจิก |
+| **I** | `SURVIVAL_COUNTDOWN` | สตาร์ทเหตุการณ์ `T+0:00` → นับเวลาวิกฤต (นาที/ชม.) พร้อมแถบนาฬิกา & เกจอันตราย (`เขียว→เหลือง→แดง`) → จุดเลยเส้นตายพังถาวร · แบ่ง **2 โทน**: **โทน A (ฉุกเฉินนาทีทอง / Emergency Golden Hour)** และ **โทน B (ระเบิดเวลาใกล้ตัว / Everyday Time-Bomb)** | **Save Point** — เช็กลิสต์วิธีเอาตัวรอด 1–3 ข้อก่อนหมดเวลา (ดัน Save & Share) + Loop กลับ `T+0:00` | **โทน A:** หัวใจขาดเลือด, Stroke 4.5 ชม., สำลักติดคอ 4 นาที · **โทน B:** พาราเกินขนาด, กลั้นฉี่นาน, อดนอน 18–48 ชม. |
+
+> ดูตารางสลับฟอร์แมตและคิวลงคลิปประจำวัน **Day 1–30 (วันละ 1 คลิป)** ฉบับเต็มได้ที่ [CONTENT_PLAN.md](./CONTENT_PLAN.md)
 
 - **บริบทไทยแท้ 100%:** ดึงพฤติกรรมจริงของคนไทยเข้าบทและฉาก (หมูกระทะ, ส้มตำเผ็ด, กาแฟเย็นตอนท้องว่าง, ซื้อยาแก้ปวดชุดกินเอง, เภสัชกรร้านยาปากซอย) เพื่อให้เป็น Original Content ชัดเจนและเพิ่มยอดแชร์ในไทย
 
@@ -30,14 +33,14 @@
   - พร้อมใช้แล้ว: `clinic_desk.png` (+ `clinic_desk_fg.png`), `hospital_bed.png`, `pharmacy_counter.png` (+ `pharmacy_counter_fg.png`), `pharmacy_interior_standing.png`, `living_room_sofa.png`, `dining_table_bg.png`, `bedroom_nightstand_bg.png`, `office_morning_bg.png`, `courtroom_bg.png`, `detective_board_bg.png`, `nursery_room_bg.png`, `myth_stage_bg.png`, `pediatric_nursery_stage_bg.png`, `doctor_standing.png`, `morning_kitchen_bg.png`, `liver_factory_bg.png` (ใน `channels/comic-health/assets/`)
   - แผนเพิ่มใน `channels/comic-health/assets/` หรือ promote ขึ้นกลาง: `dental_room` (ห้องทำฟัน), `xray_room` (ห้องเอกซเรย์), `clinic_board` (หมอยืนชี้บอร์ด/โมเดล)
 
-### 3. มาตรฐาน Shorts Retention v2
-- **ความยาวเป้าหมาย:** **48–58 วินาที** (กระชับ แน่น เพื่อดัน `% ดูจนจบ` และ `Loop Rate`)
-- **Pacing & Dead Air:** ใช้ `"pacing": "tight"` ใน `dialogue.json` (เว้นระหว่างบท `0.08–0.15s`, บรรทัดแรก `0.03s`, คุมสปีดรายบรรทัดด้วย `"speed"` ได้เมื่อจำเป็น)
-- **Top Curiosity Hook Banner (`0.0–2.8s`):** เรียก `drawHookBanner()` นอก `withCamera` ด้วย `HEALTH_HOOK_STYLE` ดึงคนดูที่ไถฟีดแบบปิดเสียง
+### 3. มาตรฐาน Shorts Retention v2 + Full-Frame Clean Cartoon (Group B — ล็อกมาตรฐานตั้งแต่ EP 10 `v3`)
+- **Full-Frame Clean Cartoon Standard (บังคับใช้ตั้งแต่ EP 10+):** ให้คนดูรู้สึกเหมือน **"ดูการ์ตูน"** ไม่ใช่สไลด์สอนหนังสือ — **งดกล่อง Hook Banner ทับหัวตอนเปิด, งดเกจ % / ป้ายเตือนข้อความย่อย, งดการ์ดสรุป/Verdict กล่องใหญ่ใน Act 3 และห้ามย่อตัวหมอเข้ามุม** ทุกกราฟิกเสริมนอกจากซับล่างต้อง **ดูเข้าใจได้ใน `<= 0.5 วินาที` โดยไม่ต้องอ่าน** (`STOP`, ไอคอนกลม `r=72`, เครื่องหมาย `✓`/`✗`, หรือพร็อพจริงในฉาก) และ **ห้ามเขียนซ้ำซับล่าง** ตอนจบให้ตัดกลับมา **ฉากห้องเต็มเฟรม** (`zoom: 1.00` นิ่ง) ตัวละครสเกล 1:1 แสดงภาพทริก 1–3 ข้อแทนการอ่านการ์ด
+- **ความยาวเป้าหมาย:** **48–59 วินาที** (กระชับ แน่น เพื่อดัน `% ดูจนจบ` และ `Loop Rate`)
+- **Pacing & Dead Air:** ใช้ `"pacing": "tight"` ใน `dialogue.json` (เว้นระหว่างบท `0.06–0.14s`, บรรทัดแรก `0.00–0.03s`, คุมสปีดรายบรรทัดด้วย `"speed"` ได้เมื่อจำเป็น)
 - **Motivated Dynamic Camera (`evalCameraTrack`):**
   - `0.0–2.5s` ห้ามแช่นิ่ง ต้องมี Push-in หรือ Snap-zoom + SFX Whoosh
   - Beat Reframe ทุก `3–5s` (Wide → Punch-in `1.15–1.30x` ตอนมุก/ช็อก → Pull-out รับเหตุการณ์ใหญ่)
-  - **Screen-Space Lock:** ล็อกซับล่าง, `drawHookBanner`, และกราฟิกโซนบนไว้นอก `withCamera` เสมอ
+  - **Screen-Space Lock:** ล็อกซับล่างและกราฟิกไอคอนโซนบนไว้นอก `withCamera` เสมอ
 - **Zero-Outro Ending (เลือก 1 แบบ ไม่พูดคำบอกลา):**
   1. `Sentence-Bridge Loop` (`"ending": "loop"`): ประโยคสุดท้ายเชื่อมเข้าคำแรกของคลิปเป๊ะ (`tail_pad: 0.06s`)
   2. `Hard-Stop Punchline` (`"ending": "hard_stop"`): สรุปคมจบปุ๊บ ตัดฉับภายใน `0.22s`
@@ -88,10 +91,13 @@
 | 06 | `ep06-rice-up-nose-mystery` | คดีพิศวง! กินข้าวอยู่ดี ๆ ทำไมเม็ดข้าวพุ่งขึ้นจมูก? | `BODY_MYSTERY` | `v2` | Done (58.12s — `flash-tts`, 3D Elevated Detective Study, Grounded Cast Above Captions, Active-Card Spotlight, Throat-Nasal Flap+Wind+Rice Rocket, `15ms` Loop-Edge Full-Volume Seam) |
 | 07 | `ep07-baby-water-myth` | จริงหรือมั่ว! ทารกต่ำกว่า 6 เดือน ห้ามดื่มน้ำเปล่า | `MYTH_BUSTER` | `v5` | Done (60.93s — `flash-tts`, Raised Hero Bottle Clear Above Captions, Lying Baby Behind Crib Slats, Close Cozy Baby Nursery Stage + Full-Body Standing Doctor + Small Side Table, Clear Scared `L05`, Enlarged `swollen_brain` Cloud, Distinct `L09` Comparison + `ขอโทษ!` Flag, `15ms` Full-Volume Loop Seam) |
 | 08 | `ep08-liver-24h-pov` | ชีวิต 24 ชม. ของตับ! ทำไมตับไม่เคยได้นอน? | `POV_24H` | `v2` | Done (59.35s — `flash-tts`, Uniform Terracotta Liver + `sclera` Eyes Across All Scenes & Cover, Morning Kitchen Counter + Raised Boba Cup Clear Above Captions, Hepatic Factory Porthole Day→Night→Midnight + Sugar/Fried/Fat-Crates/`fat_blob`/`alcohol_intruder`, `02:00` Doomscroll Cloud + Sigh Puff + `อวัยวะเงียบ!` Stamp, 24H Overtime Timecard + Half-Body Doctor, `15ms` Full-Volume Loop Seam) |
+| 09 | `ep09-heart-attack-countdown` | วินาทีที่หัวใจเริ่มขาดเลือด! นับถอยหลังก่อนกล้ามเนื้อหัวใจพังถาวร | `SURVIVAL_COUNTDOWN (I-A)` | `v3` | Done (59.10s — `gemini-2.5-pro-preview-tts`, Sofa Cold Open + Pain Ring, Dedicated `coronary_vessel_bg` + Rolling Golden Cholesterol/Calcium `clot_blocker`, 2-Row Survival Countdown HUD + 4-Zone Green→Red Hazard Spectrum Bar, `heart_room_bg` Pipe+CRT ECG + Large Damaged `heart_hero` (`source-atop`) + Screen-Space Stamp, 1:1 Scale Full-Body `doctor_standing`, `SAVE POINT` Card + Half-Body Doctor + 3 Whisper-Synced Icons, `20ms` Loop Seam) |
+| 10 | `ep10-hot-food-cold-water-split` | กินของร้อน/เผ็ด ซัดน้ำเย็นจัดทันที! เกิดอะไรขึ้น? | `SPLIT_TEST` *(Group B Ultra-Clean Test)* | `v4` | Done (59.26s — `-14.0 LUFS`, `gemini-2.5-pro-preview-tts`, **Group B Clean Full-Frame Cartoon v4**: Real-life scale `mookata_grill` (`560px`), Anatomically natural 3/4 `mouth_interior_filled` w/ seamless in-row matching molar + perspective-aligned animated face directly on enamel wall (zero loose pasted tooth!), Unified full-height sweeping foamy water & milk waves (sweep completely through & exit), Stomach centerline translucent pour w/ face overlaid on top, Contour-hugging rhythmic tremor arcs, Strict per-panel mouth lip-sync gating, Clean Act-3 steam calm w/o blow puff, `25ms` Full-Volume Loop Seam) |
 
 ## S-Tier Topic Backlog (10 ตอนหลักเพื่อดันเจลเบรก)
+> คิวจัดลำดับผลิตและสลับฟอร์แมตรายวันครบ 30 วันแรก (EP 01–30) อยู่ที่ [CONTENT_PLAN.md](./CONTENT_PLAN.md)
 1. [ ] **ทำไมกินข้าวไม่ดื่มน้ำถึงท้องผูก?** (`TIMELINE` · เคสอ้างอิง 28M)
-2. [ ] **ทำไมกินของร้อน/เผ็ด แล้วห้ามซัดน้ำเย็นจัดทันที?** (`SPLIT_TEST` · เคสอ้างอิง 21M · บริบทส้มตำ/หมูกระทะ)
+2. [x] **ทำไมกินของร้อน/เผ็ด แล้วห้ามซัดน้ำเย็นจัดทันที?** (`SPLIT_TEST` · EP 10 `ep10-hot-food-cold-water-split` · Done! — Group B Ultra-Clean Test)
 3. [x] **ทำไมห้ามเคี้ยว หรือแกะแคปซูลยาก่อนกลืน?** (`SPLIT_TEST` · EP 3 `ep03-capsule-split-test` · Done!)
 4. [x] **ทำไมบางทีกินข้าวอยู่ดี ๆ อาหารเด้งขึ้นจมูก?** (`BODY_MYSTERY` · EP 6 `ep06-rice-up-nose-mystery` · Done!)
 5. [ ] **ทำไมหมอสั่ง "งดน้ำงดอาหาร" ก่อนผ่าตัด?** (`TIMELINE` · เคสอ้างอิง 32M · reuse `hospital_bed` + `stomach_cutaway`)

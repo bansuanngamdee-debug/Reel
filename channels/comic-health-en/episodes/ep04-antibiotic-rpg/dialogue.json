@@ -1,0 +1,177 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "default_pre_gap": 0.03,
+  "default_post_gap": 0.06,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "guy",
+      "voice": "Puck",
+      "speed": 1.12,
+      "style": "cheerful, relieved, casual, brisk, neutral American English",
+      "text": "Stop antibiotics after two days? My sore throat is gone—I'll save the rest for later!",
+      "captions": [
+        "Stop antibiotics",
+        "after 2 days?",
+        "I'll save the rest!"
+      ],
+      "pre_gap": 0.0,
+      "post_gap": 0.14,
+      "trim_start": 0.015
+    },
+    {
+      "id": "L02",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.14,
+      "style": "urgent, warning, playful, brisk, clear worldwide English",
+      "text": "Hold on! Stopping early? You're literally giving bacteria free XP to level up!",
+      "captions": [
+        "Hold on! Stopping early?",
+        "You're giving bacteria",
+        "free XP to level up!"
+      ],
+      "post_gap": 0.14
+    },
+    {
+      "id": "L03",
+      "speaker": "knight",
+      "voice": "Sadachbia",
+      "speed": 1.14,
+      "style": "heroic, energetic, loud, brisk, neutral American English",
+      "text": "Charge, squad! Wave one—let's wipe out the weak germs first!",
+      "captions": [
+        "Charge, squad! Wave 1!",
+        "Wipe out the weak",
+        "germs first!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L04",
+      "speaker": "minion",
+      "voice": "Zephyr",
+      "speed": 1.08,
+      "style": "panicked, terrified, clear articulation, neutral American English",
+      "text": "Whoa! Way too much damage! We're not gonna make it!",
+      "captions": [
+        "Whoa! Way too much damage!",
+        "We're not gonna make it!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L05",
+      "speaker": "boss",
+      "voice": "Fenrir",
+      "speed": 1.12,
+      "style": "gritty, tough, sly, confident, neutral American English",
+      "text": "Heh... the weaklings dropped. But I'm the toughest one left—still hanging on!",
+      "captions": [
+        "Heh... weaklings dropped.",
+        "I'm the toughest one left—",
+        "still hanging on!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L06",
+      "speaker": "knight",
+      "voice": "Sadachbia",
+      "speed": 1.10,
+      "style": "shocked, alarmed, urgent, clear articulation, neutral American English",
+      "text": "Wait! Just one left! Why did the human stop taking meds?!",
+      "captions": [
+        "Wait! Just one left!",
+        "Why stop taking meds?!"
+      ],
+      "post_gap": 0.22
+    },
+    {
+      "id": "L07",
+      "speaker": "boss",
+      "voice": "Fenrir",
+      "speed": 1.10,
+      "style": "triumphant, booming, mischievous, clear articulation, neutral American English",
+      "text": "Ha! The meds are gone! I memorized the formula—evolving to boss level ninety-nine!",
+      "captions": [
+        "Ha! Meds are gone!",
+        "Memorized the formula—",
+        "BOSS LV.99!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L08",
+      "speaker": "boss",
+      "voice": "Fenrir",
+      "speed": 1.14,
+      "style": "cocky, menacing, commanding, brisk, neutral American English",
+      "text": "Time to clone a whole squad of armored mini-bosses. Taking this body back!",
+      "captions": [
+        "Cloning armored",
+        "mini-bosses!",
+        "Taking this body back!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L09",
+      "speaker": "knight",
+      "voice": "Sadachbia",
+      "speed": 1.10,
+      "style": "frustrated, stunned, panicked, clear articulation, neutral American English",
+      "text": "Next time you take the old med—zero damage! They're totally immune!",
+      "captions": [
+        "Old med next time—",
+        "0 damage!",
+        "Totally IMMUNE!"
+      ],
+      "post_gap": 0.22
+    },
+    {
+      "id": "L10",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.14,
+      "style": "calm, serious, clear, brisk, clear worldwide English",
+      "text": "Game over! Drug-resistant germs laugh at old meds—you'll need stronger drugs, and treatment gets way harder.",
+      "captions": [
+        "GAME OVER!",
+        "Old meds stop working—",
+        "treatment gets way harder!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L11",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.14,
+      "style": "clear, helpful, structured, brisk, clear worldwide English",
+      "text": "Simple cheat code: finish the full dose, toss any leftovers, and never self-medicate.",
+      "captions": [
+        "Finish the full dose",
+        "Toss any leftovers",
+        "Never self-medicate!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L12",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.10,
+      "style": "warm, punchy, playful, brisk, leading seamlessly, clear worldwide English",
+      "text": "So if you don't want to level up a superbug inside you, never—",
+      "captions": [
+        "Don't level up a superbug",
+        "inside you—never..."
+      ],
+      "trim_end": 0.14
+    }
+  ]
+}

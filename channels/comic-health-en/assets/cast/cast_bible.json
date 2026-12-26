@@ -1,0 +1,72 @@
+{
+  "brand_style": "2B — TED-Ed / Indie Comedy Ink (Western Minimalist Edition)",
+  "channel": "comic-health-en",
+  "style_ref": "styles/comic-toon/assets/style_ref.png",
+  "ink": "#1F1C1A",
+  "paper_base": "#F6F2EA",
+  "paper_overlay_alpha": 0.20,
+  "eye_style": "sclera",
+  "blush": false,
+  "palette": {
+    "cream": "#FFFDF8",
+    "sage": "#C8DBC9",
+    "ochre": "#E9CF97",
+    "coral": "#E8A695",
+    "gold": "#FFD84D",
+    "alert": "#E64833",
+    "emerald": "#2F8F6B",
+    "cobalt": "#3D72A4",
+    "slate": "#2B303A"
+  },
+  "cast": {
+    "doctor": {
+      "name": "Dr. Sam",
+      "label": "Dr. Sam (Host)",
+      "role": "Friendly quirky Western doctor explaining the science (Act 3)",
+      "file": "doctor.png",
+      "voice": "Charon",
+      "voice_note": "Warm, clear, trustworthy, calm worldwide English"
+    },
+    "main_guy": {
+      "name": "Max",
+      "label": "Max (Everyday Guy)",
+      "role": "Relatable guy in his mid-20s with everyday health mysteries",
+      "file": "main_guy.png",
+      "voice": "Puck",
+      "voice_note": "Upbeat, curious, snappy comedic timing"
+    },
+    "main_woman": {
+      "name": "Chloe",
+      "label": "Chloe (Everyday Woman)",
+      "role": "Expressive woman in her mid-20s (work/lifestyle/women's health)",
+      "file": "main_woman.png",
+      "voice": "Aoede",
+      "voice_note": "Natural, witty, warm everyday English"
+    },
+    "elder": {
+      "name": "Arthur",
+      "label": "Arthur (Older Gent)",
+      "role": "Charming 60s gentleman (joints, blood pressure, chronic myths)",
+      "file": "elder.png",
+      "voice": "Orus",
+      "voice_note": "Warm, mellow, wry grandfatherly charm"
+    },
+    "teen": {
+      "name": "Zoe",
+      "label": "Zoe (Teen Girl)",
+      "role": "Lively ~15-year-old (sleep, soda, posture, teen habits)",
+      "file": "teen.png",
+      "voice": "Leda",
+      "voice_note": "Bright, energetic, relatable teen voice"
+    },
+    "child": {
+      "name": "Toby",
+      "label": "Toby (Kid)",
+      "role": "Curious ~6-year-old kid (candy, teeth, allergies, growing up)",
+      "file": "child.png",
+      "voice": "Zephyr",
+      "voice_note": "Playful, innocent, curious kid energy"
+    }
+  },
+  "wildcard_organ_voices": ["Sadachbia", "Fenrir", "Kore"]
+}

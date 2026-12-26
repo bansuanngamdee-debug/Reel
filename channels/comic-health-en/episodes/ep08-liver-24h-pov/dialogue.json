@@ -1,0 +1,120 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "lines": [
+    {
+      "id": "L01",
+      "pre_gap": 0.0,
+      "trim_start": 0.015,
+      "speed": 1.14,
+      "speaker": "main_guy",
+      "voice": "Puck",
+      "style": "cheerful, upbeat, neutral American English, crisp",
+      "text": "Start your morning with a giant extra-sweet iced latte! So refreshing!",
+      "captions": ["Start your morning with a giant", "extra-sweet iced latte! So refreshing!"]
+    },
+    {
+      "id": "L02",
+      "speed": 1.14,
+      "speaker": "liver",
+      "voice": "Sadachbia",
+      "style": "friendly, energetic, neutral American English, crisp",
+      "text": "I'm your liver! Just clocked in at eight—and boom, sugar storm already!",
+      "captions": ["I'm your liver! Clocked in at 8 AM—", "and boom, sugar storm already!"]
+    },
+    {
+      "id": "L03",
+      "speed": 1.14,
+      "speaker": "liver",
+      "voice": "Sadachbia",
+      "style": "busy, stressed, neutral American English, clear articulation",
+      "text": "One PM, no break—fried chicken and fries! Can't burn it all, so I stash it as fat!",
+      "captions": ["1 PM, no break—fried chicken & fries!", "Can't burn it all, so I stash it as fat!"]
+    },
+    {
+      "id": "L04",
+      "speed": 1.12,
+      "speaker": "fat_blob",
+      "voice": "Zephyr",
+      "style": "cheeky, playful, smug, neutral American English",
+      "text": "Dibs on this corner! Wait till my buddies move in!",
+      "captions": ["Dibs on this corner!", "Wait till my buddies move in!"]
+    },
+    {
+      "id": "L05",
+      "speed": 1.14,
+      "speaker": "liver",
+      "voice": "Sadachbia",
+      "style": "exasperated, shocked, neutral American English, clear",
+      "text": "Nine PM, shift over? Nope! Party time—alcohol flooding down!",
+      "captions": ["9 PM, shift over? Nope!", "Party time—alcohol flooding down!"]
+    },
+    {
+      "id": "L06",
+      "speed": 1.14,
+      "speaker": "alcohol_intruder",
+      "voice": "Fenrir",
+      "style": "cocky, booming, aggressive, neutral American English",
+      "text": "Move aside! VIP toxin here! Drop that fat—clear ME first!",
+      "captions": ["Move aside! VIP toxin here!", "Drop that fat—clear ME first!"]
+    },
+    {
+      "id": "L07",
+      "speed": 1.08,
+      "speaker": "liver",
+      "voice": "Sadachbia",
+      "style": "panicked, worried, clear articulation, moderate pace, neutral American English",
+      "text": "Whoa! Ditching fat to scrub toxins—now fat piles up even faster!",
+      "captions": ["Whoa! Ditching fat to scrub toxins—", "now fat piles up even faster!"]
+    },
+    {
+      "id": "L08",
+      "pre_gap": 0.22,
+      "speed": 1.10,
+      "speaker": "liver",
+      "voice": "Sadachbia",
+      "style": "exhausted, tired, defeated, resigned, neutral American English",
+      "text": "Ugh... two AM and still doomscrolling. No night shift to repair my cells.",
+      "captions": ["Ugh... 2 AM, still doomscrolling.", "No night shift to repair my cells."]
+    },
+    {
+      "id": "L09",
+      "speed": 1.12,
+      "speaker": "liver",
+      "voice": "Sadachbia",
+      "style": "serious, vulnerable, clear, neutral American English",
+      "text": "Worst part? Zero pain nerves! I can't warn you until real damage hits.",
+      "captions": ["Worst part? Zero pain nerves!", "I can't warn you till real damage hits."]
+    },
+    {
+      "id": "L10",
+      "speed": 1.14,
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, calm, authoritative, neutral American English",
+      "text": "Your liver works nonstop—twenty-four hours, zero days off.",
+      "captions": ["Your liver works nonstop—", "24 hours, zero days off."]
+    },
+    {
+      "id": "L11",
+      "speed": 1.12,
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, clear, steady, neutral American English",
+      "text": "Easy reset: less sugar, no alcohol, and sleep enough.",
+      "captions": ["Easy reset: less sugar,", "no alcohol, and sleep enough!"]
+    },
+    {
+      "id": "L12",
+      "trim_end": 0.12,
+      "speed": 1.10,
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, playful warning, crisp finish, neutral American English",
+      "text": "So if you don't want it burning out in silence, tomorrow morning don't",
+      "captions": ["Don't want it burning out in silence?", "Tomorrow morning don't..."]
+    }
+  ]
+}

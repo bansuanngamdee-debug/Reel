@@ -1,0 +1,28 @@
+{
+  "vet_standing_th": {
+    "file": "vet_standing_th.png",
+    "width": 864,
+    "height": 1152,
+    "alpha_min": 0,
+    "mode": "human",
+    "ink": "#1F1C1A",
+    "inkStyle": "hand_inked",
+    "eyeStyle": "dot",
+    "blush": true,
+    "hasGlasses": false,
+    "eyeMidU": 0.528,
+    "eyeMidV": 0.212,
+    "eyeGapU": 0.080,
+    "eyeRxU": 0.014,
+    "eyeRyU": 0.013,
+    "browYU": -0.030,
+    "browWU": 0.018,
+    "browThick": 1.30,
+    "mouthXU": 0.008,
+    "mouthYU": 0.048,
+    "mouthScale": 0.62,
+    "lwU": 0.0032,
+    "footV": 0.954,
+    "headWU": 0.226
+  }
+}

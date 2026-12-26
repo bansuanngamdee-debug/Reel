@@ -1,0 +1,15 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, sunny minimalist Western editorial palette (#F7F3EB paper, #FFFDF8 cream, #FFCE54 honey, #EE9B52 apricot, #E85D4A coral paw, #C1E2C9 meadow, #63B3E3 sky toy, #2E8583 teal vet), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO veins, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO English or Thai letters, ZERO numbers, ZERO labels, ZERO watermarks.",
+  "assets": [
+    {
+      "id": "vet_standing_en",
+      "filename": "vet_standing_en.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY standing friendly Western female veterinarian (Dr. Clara, early 30s) facing slightly toward the right (gentle 3/4 view), warm auburn-brown hair tied in a neat playful ponytail, light warm skin tone, wearing clean teal-slate veterinary scrub top/short coat (#2E8583) with a neat dark-ink stethoscope draped warmly around her neck, fitted slate-charcoal trousers (#2D313B), and clean casual cream-and-teal sneakers planted flat near the bottom edge (v≈0.96). One arm relaxed at her side and the other hand raised gently slightly open toward the right in a friendly explaining gesture. Generous pure transparent margin on top, left, and right sides. Crisp hand-inked #1F1C1A dip-pen outline, warm flat matte gouache shading. STRICT BLANK FACE: completely smooth blank warm-peach face with ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO glasses, ZERO blush, ZERO sweat drops, ZERO floor shadow, ZERO text, ZERO badges with letters, pure transparent background."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "owner_guy",
+      "voice": "Orus",
+      "speed": 1.12,
+      "style": "baffled, lighthearted, conversational American pet dad",
+      "text": "Why do my dog and cat completely ignore every bright red toy I buy them?",
+      "captions": [
+        "Every bright red toy",
+        "I buy them gets ignored!"
+      ],
+      "pre_gap": 0.0,
+      "post_gap": 0.10
+    },
+    {
+      "id": "L02",
+      "speaker": "golden_dog",
+      "voice": "Sadachbia",
+      "speed": 1.10,
+      "style": "overly enthusiastic, sweet, goofy golden retriever",
+      "text": "Dude! What did you even throw?! All I see is yellow grass out here!",
+      "captions": [
+        "Dude! What did you throw?!",
+        "It's all yellow grass!"
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L03",
+      "speaker": "orange_cat",
+      "voice": "Puck",
+      "speed": 1.12,
+      "style": "dry, smug, sarcastic ginger tabby judging his human",
+      "text": "Hate to break it to you, human. Your shiny red ball looks muddy brown—basically invisible in the lawn.",
+      "captions": [
+        "Your shiny red ball",
+        "looks muddy brown",
+        "invisible in the lawn."
+      ],
+      "post_gap": 0.12
+    },
+    {
+      "id": "L04",
+      "speaker": "owner_guy",
+      "voice": "Orus",
+      "speed": 1.12,
+      "style": "surprised, playful disbelief",
+      "text": "Wait a second. Do you guys only see in black and white?!",
+      "captions": [
+        "Wait a second...",
+        "Is it all black & white?!"
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L05",
+      "speaker": "orange_cat",
+      "voice": "Puck",
+      "speed": 1.14,
+      "style": "offended, aristocratic cat correcting his owner",
+      "text": "Rude. We are not living in a silent movie! We just see fewer colors than you.",
+      "captions": [
+        "Rude! Not black & white.",
+        "We just see fewer colors."
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L06",
+      "speaker": "vet",
+      "voice": "Aoede",
+      "speed": 1.12,
+      "style": "warm, crisp, upbeat veterinarian science explainer",
+      "text": "True! Inside the retina, human eyes have three color cones: red, green, and blue.",
+      "captions": [
+        "Humans have 3 color cones:",
+        "Red · Green · Blue!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L07",
+      "speaker": "vet",
+      "voice": "Aoede",
+      "speed": 1.12,
+      "style": "clear, friendly, energetic explainer tone",
+      "text": "Dogs and cats only have two—so their world pops mostly in blues and yellows.",
+      "captions": [
+        "Dogs & cats only have 2:",
+        "Mostly blue & yellow!"
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L08",
+      "speaker": "golden_dog",
+      "voice": "Sadachbia",
+      "speed": 1.14,
+      "style": "ecstatic mind-blown puppy realization",
+      "text": "Whoa! So a red ball on green grass is just a brownish blob on yellowish grass!",
+      "captions": [
+        "Red ball on green grass =",
+        "brown blob on yellow!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L09",
+      "speaker": "orange_cat",
+      "voice": "Puck",
+      "speed": 1.12,
+      "style": "deadpan smug humor",
+      "text": "And you had the audacity to call me lazy. I literally couldn't find it.",
+      "captions": [
+        "You called me lazy...",
+        "I couldn't even see it!"
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L10",
+      "speaker": "vet",
+      "voice": "Aoede",
+      "speed": 1.12,
+      "style": "practical, bright, quick takeaway",
+      "text": "Next toy run, grab bright blue or yellow so it actually stands out—and ditch the red on grass!",
+      "captions": [
+        "Buy bright blue or yellow!",
+        "Skip red toys on grass."
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L11",
+      "speaker": "owner_guy",
+      "voice": "Orus",
+      "speed": 1.12,
+      "style": "laughing sheepishly, curious realization bridging seamlessly into L01",
+      "text": "Oh! That explains my whole toy basket—no wonder I kept asking,",
+      "captions": [
+        "Oh! That explains it...",
+        "No wonder I kept asking:"
+      ],
+      "post_gap": 0.0,
+      "trim_end": 0.0
+    }
+  ]
+}

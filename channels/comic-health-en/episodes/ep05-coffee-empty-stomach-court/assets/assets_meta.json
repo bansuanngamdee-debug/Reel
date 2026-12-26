@@ -1,0 +1,41 @@
+{
+  "office_morning_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woman_sip_coffee": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1458,
+      0.1875,
+      0.9433,
+      1.0
+    ]
+  },
+  "coffee_defendant": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1836,
+      0.085,
+      0.7275,
+      0.9229
+    ]
+  }
+}

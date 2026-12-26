@@ -1,0 +1,93 @@
+{
+  "orange_cat_front": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2227,
+      0.0957,
+      0.8252,
+      0.9268
+    ]
+  },
+  "golden_dog_front": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2949,
+      0.1123,
+      0.8291,
+      0.9238
+    ]
+  },
+  "pet_retina_cutaway": {
+    "width": 1152,
+    "height": 864,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1536,
+      0.0903,
+      0.875,
+      0.9109
+    ]
+  },
+  "toy_ball_red": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.25,
+      0.2471,
+      0.751,
+      0.752
+    ]
+  },
+  "toy_ball_blue": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1982,
+      0.1982,
+      0.8018,
+      0.8027
+    ]
+  },
+  "toy_ball_yellow": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2832,
+      0.2822,
+      0.7168,
+      0.7178
+    ]
+  },
+  "sunny_backyard_lawn_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  }
+}

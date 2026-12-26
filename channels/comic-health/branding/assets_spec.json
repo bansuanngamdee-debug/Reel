@@ -1,0 +1,60 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 cream paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #FFE066 gold, #E85D4A alert red, #D98A46 terracotta), charming clean storybook feel. INCLUDE FULL, WARM, EXPRESSIVE CARTOON EYES, EYEBROWS, AND MOUTHS matching style_ref.png (NOT blank faces!). Whenever doctor.png is referenced, copy the doctor's hair, round glasses, white coat, muted teal tee, and stethoscope, AND draw warm friendly expressive dark eyes, eyebrows, and a cheerful smile matching style_ref.png. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO veins, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO watermarks.",
+  "assets": [
+    {
+      "id": "logo_a_duo",
+      "filename": "logo_a_duo.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": ["style:style_ref.png", "style:cast/doctor.png"],
+      "prompt": "Square 1:1 channel profile logo emblem, centered for circular avatar cropping with generous cream margin around all edges. Mascot duo inside a clean soft sage-green (#C4D7C5) watercolor circle with crisp hand-inked #1F1C1A comic border, set on a clean warm cream paper (#F5EFE4) background: on the left-center stands a friendly close-up head-and-shoulders young Thai cartoon doctor (neat dark hair, round dark glasses, white lab coat, muted teal tee, stethoscope, warm friendly dark eyes, expressive eyebrows, and cheerful smile matching style_ref.png — NOT a blank face!), and peeking playfully beside his right shoulder is a cute cheeky expressive coral-pink cartoon stomach organ character (#E8A695) with big funny cartoon eyes, tiny raised eyebrows, and a playful smirk/grin, tiny stubby arms waving. Bold thick #1F1C1A comic ink outlines, strong figure-ground contrast legible even at small mobile profile size. ZERO text, ZERO letters, ZERO numbers, ZERO watermarks."
+    },
+    {
+      "id": "logo_b_doctor",
+      "filename": "logo_b_doctor.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": ["style:style_ref.png", "style:cast/doctor.png"],
+      "prompt": "Square 1:1 iconic channel profile logo emblem, perfectly centered for circular avatar cropping with generous breathing room around the badge. A charming head-and-shoulders portrait of the friendly young Thai cartoon doctor (neat short dark hair, round dark glasses, muted teal tee under crisp white lab coat, stethoscope curving cleanly below, warm expressive dark eyes with bright catchlights, gentle arched eyebrows, and a welcoming confident smile matching style_ref.png — NOT a blank face!). Framed inside a bold vibrant warm golden-yellow (#FFE066) circular sun badge disc with a crisp slightly-uneven hand-inked #1F1C1A circular border on a clean warm cream paper (#F5EFE4) outer background. Iconic clean silhouette with thick ink outlines, instantly recognizable and super legible even at 40x40px mobile icon size. ZERO text, ZERO letters, ZERO numbers, ZERO watermarks."
+    },
+    {
+      "id": "logo_c_organs",
+      "filename": "logo_c_organs.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Square 1:1 channel profile logo emblem, perfectly centered for circular avatar cropping with generous margin. A joyful playful cartoon organ trio huddled tightly together inside a soft sage-green (#C4D7C5) and warm cream watercolor circular badge with a bold hand-inked #1F1C1A comic border on a warm cream paper (#F5EFE4) background: front-center is a cheeky smiling coral-pink stomach character (#E8A695), upper-left is a cute clever soft-pink brain character wearing tiny round dark glasses (#1F1C1A), upper-right is a cheerful smooth uniform reddish-terracotta liver character (#C45B4B, uniform liver color with NO pale patch on face) wearing a cute sunny-yellow (#F2C94C) mini hard hat. ALL three characters MUST have cute, lively, expressive cartoon eyes, eyebrows, and happy/playful smiles matching style_ref.png (NOT blank faces!). Thick #1F1C1A ink outlines, flat matte gouache, ZERO gore, ZERO text, ZERO letters, ZERO numbers, ZERO watermarks."
+    },
+    {
+      "id": "logo_d_capsule_heart",
+      "filename": "logo_d_capsule_heart.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Square 1:1 ultra-clean bold minimal mascot channel logo emblem, perfectly centered for circular avatar cropping with generous cream margin. Two adorable best-friend medical mascots side by side inside a high-contrast circular watercolor badge split softly between vibrant golden-yellow (#FFE066) and soft sage-green (#C4D7C5) with a thick crisp #1F1C1A hand-inked border on a warm cream paper (#F5EFE4) outer background: a cheerful plump coral-red cartoon heart character (#E85D4A / #E8A695 highlight) wearing a tiny neat stethoscope around its neck, standing playfully next to a winking alert-red-and-cream two-tone talking pill capsule giving a cute tiny thumbs-up. Both characters have super expressive charming cartoon eyes, eyebrows, and happy smiles matching style_ref.png (NOT blank faces!). Extra-bold #1F1C1A outlines so it pops crisply on both light and dark mode mobile feeds. ZERO text, ZERO letters, ZERO numbers, ZERO watermarks."
+    },
+    {
+      "id": "banner_1_showcase",
+      "filename": "banner_1_showcase.png",
+      "aspect_ratio": "16:9",
+      "image_size": "2K",
+      "transparent": false,
+      "ref": ["style:style_ref.png", "style:cast/doctor.png"],
+      "prompt": "Wide 16:9 YouTube channel banner illustration on warm cream watercolor paper (#F5EFE4) with gentle soft sage-green (#C4D7C5) and warm ochre (#E9CF97) watercolor washes softly framing only the far left and far right edges. CRITICAL LAYOUT RULE: keep the ENTIRE central horizontal area (from x=26% to x=74% and y=28% to y=72%) 100% EMPTY, CLEAN, CALM, OPEN warm cream paper with ZERO characters, ZERO shapes, ZERO sparkles, and ZERO clutter (strictly reserved for Thai channel title typography overlaid later). On the far-left edge (x=4% to x=25%, vertically centered around y=30% to y=70% so it stays inside the horizontal desktop strip) place the friendly young Thai cartoon doctor (neat dark hair, round glasses, white lab coat, muted teal tee, stethoscope, warm expressive eyes and smiling face matching style_ref.png — NOT blank face!) gesturing warmly inward toward the empty center. On the far-right edge (x=75% to x=96%, vertically centered around y=30% to y=70%) place a joyful clustered group of cute expressive cartoon organs peeking playfully inward: a smiling coral stomach, a clever pink brain with tiny round glasses, a cheerful uniform terracotta liver wearing a tiny yellow hard hat, and a winking red-and-cream pill capsule — ALL with lively cartoon eyes and smiles matching style_ref.png. Crisp #1F1C1A dip-pen outlines, warm matte gouache. STRICT: ZERO text, ZERO letters, ZERO numbers, ZERO logos, ZERO watermarks."
+    },
+    {
+      "id": "banner_2_formats",
+      "filename": "banner_2_formats.png",
+      "aspect_ratio": "16:9",
+      "image_size": "2K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Wide 16:9 playful medical comedy channel banner illustration on warm cream watercolor paper (#F5EFE4) with soft muted sage (#C4D7C5) and ochre (#E9CF97) watercolor edge washes. CRITICAL LAYOUT RULE: keep the ENTIRE central horizontal area (from x=26% to x=74% and y=28% to y=72%) 100% EMPTY, CLEAN, CALM, OPEN warm cream paper with ZERO objects, ZERO icons, and ZERO clutter (strictly reserved for Thai channel title typography overlaid later). On the far-left edge (x=4% to x=25%, vertically centered strictly within y=29% to y=71%) draw a charming storytelling cluster representing funny body-mystery formats: a cute pink cartoon brain wearing a fluffy white judge wig holding a tiny wooden gavel, a brass magnifying glass, and a cheeky expressive coral stomach character peeking up. On the far-right edge (x=75% to x=96%, vertically centered strictly within y=29% to y=71%) draw a charming cluster: a cheerful uniform terracotta liver wearing a sunny-yellow hard hat, a winking red-and-cream pill capsule, a cute iced coffee cup with eyes, and a tiny cheerful pixel-style red heart icon floating nearby. ALL characters have lively expressive cartoon eyes, eyebrows, and playful faces matching style_ref.png (NOT blank faces!). Crisp #1F1C1A dip-pen ink outlines, flat matte gouache. STRICT: ZERO text, ZERO letters, ZERO numbers, ZERO labels, ZERO watermarks."
+    }
+  ]
+}

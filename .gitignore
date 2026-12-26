@@ -36,3 +36,4 @@ channels/*/episodes/*/final/
 channels/*/episodes/*/qa/
 channels/*/episodes/*/vo.wav
 channels/*/episodes/*/vo/*.wav
+channels/*/episodes/*/vo/**/*.wav

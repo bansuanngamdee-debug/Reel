@@ -1,0 +1,179 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "default_pre_gap": 0.03,
+  "default_post_gap": 0.06,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "elder",
+      "voice": "Orus",
+      "speed": 1.18,
+      "style": "annoyed, struggling, determined, brisk, neutral American English",
+      "text": "Ugh, this pill is huge! I'll just pull it open and swallow the powder!",
+      "captions": [
+        "Ugh, this pill is huge!",
+        "I'll just pull it open",
+        "& swallow the powder!"
+      ],
+      "pre_gap": 0.0,
+      "post_gap": 0.20,
+      "trim_start": 0.015
+    },
+    {
+      "id": "L02",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.18,
+      "style": "urgent, friendly, energetic, brisk, clear worldwide English",
+      "text": "Whoa, stop! Let's run a split test: whole pill versus open powder!",
+      "captions": [
+        "Whoa, stop!",
+        "Let's run a split test:",
+        "whole pill VS open powder!"
+      ],
+      "post_gap": 0.16
+    },
+    {
+      "id": "L03",
+      "speaker": "cap_a",
+      "voice": "Sadachbia",
+      "speed": 1.22,
+      "style": "confident, cheerful, breezy, brisk, neutral American English",
+      "text": "Top side: swallow whole with water! Smooth gelatin shell glides right down—zero bitter taste!",
+      "captions": [
+        "Swallow whole w/ water!",
+        "Smooth shell glides down—",
+        "zero bitter taste!"
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L04",
+      "speaker": "powder_b",
+      "voice": "Puck",
+      "speed": 1.22,
+      "style": "disgusted, coughing, panicked, clear articulation, neutral American English",
+      "text": "Bottom side: open powder... yuck, so bitter! It sticks in my throat and burns!",
+      "captions": [
+        "Open powder... yuck!",
+        "It sticks in my throat",
+        "and burns!"
+      ],
+      "post_gap": 0.14
+    },
+    {
+      "id": "L05",
+      "speaker": "acid",
+      "voice": "Kore",
+      "speed": 1.38,
+      "style": "mischievous, wicked, excited, brisk, neutral American English",
+      "text": "Haha! Welcome to the stomach acid bath! Naked powder like you? Dinner time!",
+      "captions": [
+        "Stomach acid bath!",
+        "Naked powder like you?",
+        "Dinner time!"
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L06",
+      "speaker": "powder_b",
+      "voice": "Puck",
+      "speed": 1.20,
+      "style": "shocked, panicked, loud, clear articulation, neutral American English",
+      "text": "Ow! No acid shield—my medicine is ruined, and I'm irritating the stomach wall!",
+      "captions": [
+        "No acid shield!",
+        "Medicine is ruined &",
+        "burning the stomach!"
+      ],
+      "post_gap": 0.12
+    },
+    {
+      "id": "L07",
+      "speaker": "cap_a",
+      "voice": "Sadachbia",
+      "speed": 1.22,
+      "style": "proud, amused, confident, brisk, neutral American English",
+      "text": "Ha! My acid-proof shield laughs at acid! Cruising straight to the small intestine!",
+      "captions": [
+        "Acid-proof shield!",
+        "Cruising straight to",
+        "the small intestine!"
+      ],
+      "post_gap": 0.14
+    },
+    {
+      "id": "L08",
+      "speaker": "cap_a",
+      "voice": "Sadachbia",
+      "speed": 1.22,
+      "style": "triumphant, happy, steady, brisk, neutral American English",
+      "text": "Touchdown! Releasing medicine slowly and steadily—one hundred percent safe!",
+      "captions": [
+        "Touchdown! Releasing",
+        "slowly & steadily—",
+        "100% safe!"
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L09",
+      "speaker": "powder_b",
+      "voice": "Puck",
+      "speed": 1.18,
+      "style": "alarmed, urgent warning, clear articulation, neutral American English",
+      "text": "Open an extended-release pill, and the whole dose dumps at once—major overdose risk!",
+      "captions": [
+        "Extended-release opened:",
+        "whole dose dumps at once!",
+        "Major overdose risk!"
+      ],
+      "post_gap": 0.18
+    },
+    {
+      "id": "L10",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.22,
+      "style": "clear, decisive, warm, brisk, clear worldwide English",
+      "text": "Clear winner: whole pill! That shell is your acid shield and your time-release timer.",
+      "captions": [
+        "Winner: whole pill!",
+        "Acid shield &",
+        "time-release timer."
+      ],
+      "post_gap": 0.12
+    },
+    {
+      "id": "L11",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.22,
+      "style": "caring, firm, reassuring, brisk, clear worldwide English",
+      "text": "If swallowing's tough, ask your pharmacist for a liquid or chewable option—never open it yourself.",
+      "captions": [
+        "Ask for a liquid",
+        "or chewable option—",
+        "never open it yourself!"
+      ],
+      "post_gap": 0.10
+    },
+    {
+      "id": "L12",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.22,
+      "style": "warm, friendly, playful, brisk, leading seamlessly, clear worldwide English",
+      "text": "Remember that, so next time you pick up a capsule, you won't groan and say—",
+      "captions": [
+        "Next time you pick up",
+        "a capsule, you won't say—"
+      ],
+      "trim_end": 0.34
+    }
+  ]
+}

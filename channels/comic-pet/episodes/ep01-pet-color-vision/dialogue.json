@@ -1,0 +1,160 @@
+{
+  "model": "gemini-2.5-pro-preview-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "owner_woman",
+      "voice": "Aoede",
+      "speed": 1.18,
+      "style": "confused, amused, conversational, energetic Thai pet mom",
+      "text": "ทำไมซื้อลูกบอลสีแดงสดให้ทีไร ทั้งหมาทั้งแมวไม่เคยสนใจเลย?",
+      "captions": [
+        "ซื้อลูกบอลสีแดงสดให้ทีไร",
+        "หมาแมวไม่เคยสนใจเลย?"
+      ],
+      "pre_gap": 0.0,
+      "post_gap": 0.06
+    },
+    {
+      "id": "L02",
+      "speaker": "golden_dog",
+      "voice": "Sadachbia",
+      "speed": 1.18,
+      "style": "cheerful, eager, lovable golden retriever, slightly goofy and confused",
+      "text": "ทาส! โยนอะไรไปอะ?! ผมเห็นแต่หญ้าสีเหลืองหม่น ๆ เต็มสนามเลย!",
+      "captions": [
+        "ทาส! โยนอะไรไปอะ?!",
+        "เห็นแต่หญ้าสีเหลืองหม่น!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L03",
+      "speaker": "orange_cat",
+      "voice": "Puck",
+      "speed": 1.22,
+      "style": "smug, sassy, deadpan sarcastic ginger cat judging the human",
+      "text": "เฮ้อ... บอลสีแดงสดของนุด ในตาพวกข้ามันคือลูกกลม ๆ สีน้ำตาลขี้เป็ด กลืนหายไปกับหญ้าเป๊ะ!",
+      "captions": [
+        "บอลสีแดงสดของนุด",
+        "ในตาข้าคือสีน้ำตาลหม่น",
+        "กลืนหายไปกับหญ้าเป๊ะ!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L04",
+      "speaker": "owner_woman",
+      "voice": "Aoede",
+      "speed": 1.18,
+      "style": "shocked, incredulous, playful comic reaction",
+      "text": "เดี๋ยวนะ! พวกแกตาบอดสีขาวดำกันเหรอ?!",
+      "captions": [
+        "เดี๋ยวนะ! พวกแก",
+        "ตาบอดสีขาวดำเหรอ?!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L05",
+      "speaker": "orange_cat",
+      "voice": "Puck",
+      "speed": 1.2,
+      "style": "annoyed, correcting proudly like a royal cat professor",
+      "text": "มั่วแล้วทาส! ข้าไม่ได้มองเป็นหนังขาวดำนะ แค่มองสีได้น้อยกว่านุด!",
+      "captions": [
+        "มั่วแล้วทาส!",
+        "ไม่ใช่หนังขาวดำนะ",
+        "แค่มองสีได้น้อยกว่านุด!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L06",
+      "speaker": "vet",
+      "voice": "Charon",
+      "speed": 1.2,
+      "style": "warm, clear, upbeat Thai veterinarian explaining cool science briskly",
+      "text": "ใช่ครับ! มาดูในจอประสาทตา! ตาคนมีเซลล์รับสีสามชนิด ทั้งแดง เขียว และน้ำเงิน",
+      "captions": [
+        "ดูที่จอประสาทตาครับ!",
+        "คนมีเซลล์รับสี 3 ชนิด",
+        "แดง · เขียว · น้ำเงิน!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L07",
+      "speaker": "vet",
+      "voice": "Charon",
+      "speed": 1.2,
+      "style": "friendly, clear, engaging science explainer with crisp pacing",
+      "text": "แต่หมาและแมวมีแค่สองชนิด คือรับได้หลัก ๆ แค่สีฟ้ากับสีเหลือง!",
+      "captions": [
+        "แต่หมาแมวมีแค่ 2 ชนิด",
+        "เห็นเด่นแค่สีฟ้า",
+        "กับสีเหลืองเท่านั้น!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L08",
+      "speaker": "golden_dog",
+      "voice": "Sadachbia",
+      "speed": 1.2,
+      "style": "mind-blown, excited, happy realization like a goofy puppy",
+      "text": "อ๋อ! มิน่าล่ะ! ลูกบอลสีแดงบนหญ้าเขียว มันเลยกลายเป็นก้อนเหลืองทับหญ้าเหลือง!",
+      "captions": [
+        "อ๋อ! มิน่าล่ะ!",
+        "บอลแดงบนหญ้าเขียว",
+        "เลยกลายเป็นเหลืองทับเหลือง!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L09",
+      "speaker": "orange_cat",
+      "voice": "Puck",
+      "speed": 1.18,
+      "style": "smug, teasing, amused while knocking a toy aside",
+      "text": "แล้วนุดยังบ่นอีกว่าข้าไม่เล่นของแพง... ก็ข้ามองไม่เห็นไงเล่า!",
+      "captions": [
+        "แล้วบ่นว่าข้าไม่เล่น",
+        "ก็ข้ามองไม่เห็นไงเล่า!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L10",
+      "speaker": "vet",
+      "voice": "Charon",
+      "speed": 1.2,
+      "style": "helpful, brisk, crisp tip delivery",
+      "text": "ครั้งหน้าจำสามข้อง่าย ๆ เลือกของเล่นสีน้ำเงิน หรือสีเหลืองสด และหลีกเลี่ยงสีแดงกับส้มบนหญ้าครับ!",
+      "captions": [
+        "เลือกสีน้ำเงินหรือเหลือง",
+        "เห็นชัดทะลุสนามหญ้า!",
+        "เลี่ยงสีแดงกับส้ม!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L11",
+      "speaker": "owner_woman",
+      "voice": "Aoede",
+      "speed": 1.18,
+      "style": "sheepish, laughing slightly, realizing mistake — bridges seamlessly back to L01",
+      "text": "โอ๊ย อย่างนี้นี่เอง! รอบหน้าจัดสีฟ้าให้เลย มิน่าล่ะเมื่อวาน... ดันสงสัยอยู่ตั้งนานว่า",
+      "captions": [
+        "โอ๊ย อย่างนี้นี่เอง!",
+        "รอบหน้าจัดสีฟ้าให้เลย",
+        "ดันสงสัยอยู่ตั้งนานว่า..."
+      ],
+      "post_gap": 0.0,
+      "trim_end": 0.0
+    }
+  ]
+}

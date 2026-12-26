@@ -1,0 +1,145 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "default_pre_gap": 0.03,
+  "default_post_gap": 0.05,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "main_woman",
+      "voice": "Aoede",
+      "speed": 1.15,
+      "style": "pained, curious, brisk, neutral American English",
+      "text": "Why does lying down right after eating burn my chest this bad?!",
+      "captions": ["Why does lying down", "right after eating", "burn my chest", "this bad?!"],
+      "pre_gap": 0.0,
+      "post_gap": 0.28,
+      "trim_start": 0.015
+    },
+    {
+      "id": "L02",
+      "speaker": "stomach",
+      "voice": "Fenrir",
+      "speed": 1.16,
+      "style": "stressed, overwhelmed, brisk, neutral American English",
+      "text": "Ugh, I'm stuffed! A massive pizza and burger feast—I can't churn this fast!",
+      "captions": ["Ugh, I'm stuffed!", "A massive pizza &", "burger feast—can't", "churn this fast!"]
+    },
+    {
+      "id": "L03",
+      "speaker": "acid",
+      "voice": "Kore",
+      "speed": 1.24,
+      "style": "mischievous, excited, playful, brisk, neutral American English",
+      "text": "Yay! A full buffet in here! Time for an acid pool party!",
+      "captions": ["Yay! Full buffet!", "Time for an", "acid pool party!"]
+    },
+    {
+      "id": "L04",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "speed": 1.16,
+      "style": "confident, proud, energetic, brisk, neutral American English",
+      "text": "Keep it downstairs! Guard valve's locked tight—nothing gets past me!",
+      "captions": ["Keep it downstairs!", "Valve's locked tight—", "nothing gets past!"],
+      "post_gap": 0.16
+    },
+    {
+      "id": "L05",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "speed": 1.10,
+      "style": "shocked, panicked, loud, urgent, clear articulation, neutral American English",
+      "text": "Whoa! She just lay flat on the sofa! Acid's surging straight at the door!",
+      "captions": ["Whoa! She lay flat!", "Acid's surging", "straight at the door!"]
+    },
+    {
+      "id": "L06",
+      "speaker": "acid",
+      "voice": "Kore",
+      "speed": 1.18,
+      "style": "giggling, cheeky, energetic, brisk, neutral American English",
+      "text": "Haha! Zero gravity pulling us down! Charge upstairs, everyone!",
+      "captions": ["Haha! Zero gravity!", "Charge upstairs,", "everyone!"],
+      "post_gap": 0.14
+    },
+    {
+      "id": "L07",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "speed": 1.10,
+      "style": "straining, desperate, panicked, clear articulation, neutral American English",
+      "text": "I can't hold it! Food's pushing hard—the valve is giving way!",
+      "captions": ["Can't hold it!", "Food's pushing hard—", "valve giving way!"],
+      "post_gap": 0.44
+    },
+    {
+      "id": "L08",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "speed": 1.14,
+      "style": "tired light exhale, resigned, defeated, clear, neutral American English",
+      "text": "Ugh... I give up. Go right ahead, I'm done fighting.",
+      "captions": ["Ugh... I give up.", "Go right ahead,", "I'm done fighting."],
+      "post_gap": 0.18
+    },
+    {
+      "id": "L09",
+      "speaker": "valve",
+      "voice": "Sadachbia",
+      "speed": 1.10,
+      "style": "in pain, frantic, urgent, clear articulation, neutral American English",
+      "text": "Ow, my chest! The esophagus has no mucus shield like the stomach!",
+      "captions": ["Ow, my chest!", "No mucus shield", "like the stomach!"]
+    },
+    {
+      "id": "L10",
+      "speaker": "acid",
+      "voice": "Kore",
+      "speed": 1.18,
+      "style": "cheeky, teasing, playful, brisk, neutral American English",
+      "text": "Hey, she ate big and lay right down! Not my fault!",
+      "captions": ["She ate big &", "lay right down!", "Not my fault!"],
+      "post_gap": 0.16
+    },
+    {
+      "id": "L11",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.18,
+      "style": "warm, friendly, confident, clear worldwide English, brisk",
+      "text": "Spot on! Lying flat lets acid push past the valve and burn your unprotected esophagus.",
+      "captions": ["Lying flat lets acid", "push past the valve", "& burn the esophagus"]
+    },
+    {
+      "id": "L12",
+      "speaker": "main_woman",
+      "voice": "Aoede",
+      "speed": 1.16,
+      "style": "realizing, curious, brisk, neutral American English",
+      "text": "Oh—so how long should I wait before lying down?",
+      "captions": ["Oh—how long", "should I wait", "before lying down?"]
+    },
+    {
+      "id": "L13",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.18,
+      "style": "caring, clear, reassuring, brisk, clear worldwide English",
+      "text": "Three easy rules: wait two to three hours, skip spicy late meals, and sleep on your left side propped up.",
+      "captions": ["Wait 2–3 hours", "Skip spicy late meals", "Sleep on left side", "propped up!"]
+    },
+    {
+      "id": "L14",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.14,
+      "style": "friendly, playful, brisk, leading seamlessly, neutral American English",
+      "text": "Just tweak these three habits so you won't wake up at midnight wondering",
+      "captions": ["Tweak these 3 habits", "so you won't wake up", "wondering..."],
+      "trim_end": 0.04
+    }
+  ]
+}

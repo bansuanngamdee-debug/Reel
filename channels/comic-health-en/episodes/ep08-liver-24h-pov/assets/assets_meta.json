@@ -1,0 +1,41 @@
+{
+  "morning_kitchen_bg": {
+    "width": 756,
+    "height": 1344,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "guy_boba_morning": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1701,
+      0.1545,
+      0.9005,
+      1.0
+    ]
+  },
+  "guy_party_night": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1709,
+      0.1357,
+      0.8037,
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "doctor": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1076,
+      0.2005,
+      0.7535,
+      1.0
+    ]
+  },
+  "main_guy": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1701,
+      0.1545,
+      0.75,
+      1.0
+    ]
+  },
+  "main_woman": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1562,
+      0.1875,
+      0.7882,
+      1.0
+    ]
+  },
+  "elder": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0926,
+      0.1493,
+      0.8449,
+      1.0
+    ]
+  },
+  "teen": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1215,
+      0.1328,
+      0.8148,
+      1.0
+    ]
+  },
+  "child": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1956,
+      0.1467,
+      0.7639,
+      1.0
+    ]
+  }
+}

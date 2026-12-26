@@ -23,6 +23,12 @@ export const HEALTH_FORMATS = {
   MYTH_BUSTER: 'myth_buster',
   BODY_MYSTERY: 'body_mystery',
   POV_24H: 'pov_24h',
+  SURVIVAL_COUNTDOWN: 'survival_countdown',
+};
+
+export const SURVIVAL_TONES = {
+  EMERGENCY: 'tone_a_emergency',
+  EVERYDAY: 'tone_b_everyday',
 };
 
 export const HEALTH_HOOK_STYLE = {

@@ -1,0 +1,33 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie editorial 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F6F2EA paper, #C8DBC9 sage, #E9CF97 ochre, #E8A695 coral, #3D72A4 cobalt), clean minimalist Western cartoon feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO text, ZERO English or Thai letters, ZERO numbers, ZERO logos, ZERO labels, ZERO watermarks, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "morning_kitchen_bg",
+      "filename": "morning_kitchen_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 bright sunlit minimalist Western morning kitchen and breakfast bar counter interior at straight-on eye level in clean 1-point perspective. Soft morning window with light sheer curtain framing the far-left wall, warm cream plaster back wall (keep the upper 38% calm and open for a hook banner). In the lower foreground sits a clean horizontal light oak wood and pale quartz breakfast bar counter spanning completely across the bottom edge from x=0.00 to x=1.00, with the counter top back edge cleanly around y=0.725..0.745 and simple paneled oak cabinet base below (y=0.80..1.00). Tucked subtly far to the left and right on the background kitchen counter behind it are soft minimalist silhouettes of a matte drip coffee maker, a simple rounded toaster, and a ceramic fruit bowl with a couple oranges/apples, leaving the entire center wide open and uncluttered. Crisp hand-inked #1F1C1A dip-pen outlines, warm flat matte gouache shading, golden morning sunlight rays. STRICT: ZERO people, ZERO characters, ZERO drinks on the foreground counter, ZERO Thai decor, ZERO text, ZERO letters, ZERO numbers, ZERO logos."
+    },
+    {
+      "id": "guy_boba_morning",
+      "filename": "guy_boba_morning.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/main_guy.png"],
+      "prompt": "Single isolated 3/4 view 2D cartoon character matching the EXACT same friendly young Western man Max from main_guy.png (messy honey-blonde graphic hair mass, fair warm skin, casual dusty cobalt-blue crewneck t-shirt, dark charcoal casual pants visible at hips). Extended framing from top of head down to waist/upper thighs extending cleanly to the bottom edge (v=1.00). CRITICAL POSE: facing slightly RIGHT, happily lifting his right hand HIGH UP to hold a tall clear plastic cup of extra-sweet iced caramel latte (iced coffee with creamy milk swirls, rich golden-brown caramel drizzle streaks along inside of cup, ice cubes, generous whipped cream dome lid, and a plain striped green-or-coral straw) prominently up at CHIN / SHOULDER HEIGHT beside the right side of his face/shoulder (cup centered around y=0.42..0.56 — NOT low near stomach or bottom edge!). Generous pure transparent margin on top, left, and right sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth blank fair warm-skin face with ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO glasses, ZERO baked counter/furniture, ZERO logos, ZERO text, pure transparent background."
+    },
+    {
+      "id": "guy_party_night",
+      "filename": "guy_party_night.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/main_guy.png"],
+      "prompt": "Single isolated waist-up 2D cartoon portrait matching the EXACT same young Western man Max from main_guy.png (messy honey-blonde graphic hair mass, fair warm skin, casual dusty cobalt-blue crewneck t-shirt), relaxed joyful party pose with subtle warm evening amber rim highlight on his shoulders/hair. Happily raising a clear frothy amber drink glass (beer/cocktail glass with soft foam top, ZERO text or logos) in his right hand near his chest/shoulder height, left arm relaxed beside his torso. Generous pure transparent margin on top, left, and right sides; torso finishes cleanly near bottom edge. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth blank fair warm-skin face with ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO glasses, ZERO baked background, ZERO logos, ZERO text, pure transparent background."
+    }
+  ]
+}

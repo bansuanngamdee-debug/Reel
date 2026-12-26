@@ -1,0 +1,24 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie New Yorker editorial 2D comedy cartoon illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F6F2EA cream paper, #C8DBC9 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), minimalist clean Western aesthetic with generous breathing room. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO realistic skin pores, ZERO creepy texture, ZERO text, ZERO letters, ZERO numbers, ZERO labels, ZERO signs, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "dining_table_bg",
+      "filename": "dining_table_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 minimalist Western home dining room interior in clean straight-on 1-point perspective. Upper warm cream plaster wall (y=0.0..0.44) completely clean, calm, and uncluttered (#F6F2EA) for overlaid headline banner, with only subtle airy decor tucked toward the far edges (a soft sunlit white-framed window corner on the far left casting gentle pale diagonal light, a single minimalist framed abstract botanical art print edge on the far right). A warm light-oak wood dining table runs straight edge-to-edge horizontally across the lower foreground (y=0.74..1.00), flat matte tabletop seen from slightly above eye level so a waist-up person can sit naturally behind the table edge. Resting on the far RIGHT side of the light-oak table top is one clear minimalist glass of drinking water (filled about two-thirds with clear water, gently rising slightly above the table back edge), and resting on the far LEFT corner of the table top is one plain brushed-metal teaspoon. Leave the entire middle of the table top and center wall completely clean and unobstructed. Crisp hand-inked #1F1C1A dip-pen outlines and warm matte gouache flat shading. STRICT: ZERO people, ZERO chairs blocking the front, ZERO rice cooker, ZERO soy sauce bottles, ZERO Thai decor, ZERO calendars, ZERO text, ZERO letters, ZERO numbers, ZERO logos."
+    },
+    {
+      "id": "elder_pull_capsule",
+      "filename": "elder_pull_capsule.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "channel:cast/elder.png"],
+      "prompt": "Single isolated waist-up / 3/4-body minimalist Western indie-editorial 2D cartoon character matching the EXACT same older gentleman Arthur from elder.png: fluffy snow-white side hair tufts, thin round dark wire-frame reading glasses, warm olive-sage knit sweater vest worn over a cream collared shirt, fair warm skin, strictly NO mustache and NO facial hair whatsoever. Facing slightly 3/4 front, comedic determined pose raising BOTH hands HIGH in front of his chest/chin level (well above any table edge) gripping and pulling/twisting apart a single coral-red and ivory-cream two-tone capsule pill right over a plain brushed-metal teaspoon held HIGH just below the capsule (around upper-chest height, y=0.52..0.64 of the image so the pill and spoon are well above any lower table edge!). Torso extends cleanly down to the bottom edge (v=1.00) with generous pure transparent margin on left, right, and top sides. STRICT BLANK FACE: completely smooth blank fair-warm-skin face wearing ONLY the empty thin round dark wire-frame eyeglasses and one tiny stylized minimal nose — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO mustache, ZERO beard, ZERO stubble, ZERO blush, ZERO sweat drops, ZERO strain marks, ZERO spark lines, ZERO table, ZERO chair, ZERO furniture, ZERO background, pure transparent background."
+    }
+  ]
+}

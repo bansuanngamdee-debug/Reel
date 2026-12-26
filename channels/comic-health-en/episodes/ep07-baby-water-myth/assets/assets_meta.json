@@ -1,0 +1,41 @@
+{
+  "elder_water_cup": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0926,
+      0.1493,
+      0.9606,
+      1.0
+    ]
+  },
+  "baby_lying": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1084,
+      0.1055,
+      0.8594,
+      0.8887
+    ]
+  },
+  "baby_mascot": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2627,
+      0.0879,
+      0.7363,
+      0.9131
+    ]
+  }
+}

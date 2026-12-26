@@ -1,0 +1,135 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "main_guy",
+      "voice": "Puck",
+      "style": "curious, pained, brisk, neutral American English",
+      "text": "Wait—how does a painkiller know it's my knee that hurts?!",
+      "captions": ["Wait—how does", "a painkiller know", "it's my knee?!"],
+      "pre_gap": 0.0,
+      "post_gap": 0.38,
+      "trim_start": 0.015
+    },
+    {
+      "id": "L02",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "upbeat, energetic, playful, brisk, neutral American English",
+      "text": "Coming through! GPS painkiller, reporting for duty!",
+      "captions": ["Coming through!", "GPS painkiller,", "reporting for duty!"]
+    },
+    {
+      "id": "L03",
+      "speaker": "stomach",
+      "voice": "Fenrir",
+      "style": "annoyed, sarcastic, brisk, neutral American English",
+      "text": "GPS? Please! I'm dissolving you right here!",
+      "captions": ["GPS? Please!", "I'm dissolving you", "right here!"],
+      "speed": 1.06
+    },
+    {
+      "id": "L04",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "surprised, panicked, urgent, clear articulation, moderate pace, neutral American English",
+      "text": "Hey, stop! I'll never make it to the knee!",
+      "captions": ["Hey, stop!", "I'll never make it", "to the knee!"],
+      "post_gap": 0.48
+    },
+    {
+      "id": "L05",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "surprised, urgent, loud, clear articulation, moderate pace, neutral American English",
+      "text": "Whoa, too fast! Turn toward the knee, turn!",
+      "captions": ["Whoa, too fast!", "Turn toward", "the knee, turn!"]
+    },
+    {
+      "id": "L06",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "flustered, surprised, clear articulation, brisk, neutral American English",
+      "text": "Wait—everyone took different exits! I'm all alone!",
+      "captions": ["Wait—everyone took", "different exits!", "I'm all alone!"],
+      "post_gap": 0.58
+    },
+    {
+      "id": "L07",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "tired light exhale, resigned, deadpan, relaxed, clear, neutral American English",
+      "text": "Ugh... whatever. I'll just scatter pain blockers everywhere and hope for the best.",
+      "captions": ["Ugh... whatever.", "Scatter pain blockers", "everywhere..."],
+      "post_gap": 0.20,
+      "speed": 1.08
+    },
+    {
+      "id": "L08",
+      "speaker": "knee",
+      "voice": "Leda",
+      "style": "pained, crying out, urgent, brisk, neutral American English",
+      "text": "Ow, my knee! Send a pain alert to the brain, now!",
+      "captions": ["Ow, my knee!", "Send a pain alert", "to the brain, now!"]
+    },
+    {
+      "id": "L09",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "cheerful, relieved, energetic, brisk, neutral American English",
+      "text": "Found you! Pain alarm—switched off!",
+      "captions": ["Found you!", "Pain alarm—", "switched off!"],
+      "post_gap": 0.30
+    },
+    {
+      "id": "L10",
+      "speaker": "knee",
+      "voice": "Leda",
+      "style": "amazed, relieved, happy, brisk, neutral American English",
+      "text": "Whoa, the pain's gone! You really DO have GPS?!",
+      "captions": ["Whoa, it's gone!", "You really DO", "have GPS?!"],
+      "speed": 1.12
+    },
+    {
+      "id": "L11",
+      "speaker": "capsule",
+      "voice": "Sadachbia",
+      "style": "playful, teasing, upbeat, brisk, neutral American English",
+      "text": "Nope! I just floated everywhere and got lucky!",
+      "captions": ["Nope!", "Just floated everywhere", "and got lucky!"],
+      "post_gap": 0.24
+    },
+    {
+      "id": "L12",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "warm, friendly, confident, clear worldwide English, brisk",
+      "text": "Exactly! Painkillers have no GPS. They travel through your entire bloodstream and mute signals only where it hurts.",
+      "captions": ["No GPS at all!", "Travels your whole", "bloodstream", "to mute pain"],
+      "speed": 1.10
+    },
+    {
+      "id": "L13",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "caring, firm, reassuring, clear worldwide English, brisk",
+      "text": "Since they go everywhere, never exceed the dose, and take them with food to protect your stomach, liver, and kidneys.",
+      "captions": ["Never exceed the dose", "Take with food", "Protect stomach,", "liver & kidneys"],
+      "speed": 1.10
+    },
+    {
+      "id": "L14",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "style": "friendly, playful, brisk, leading seamlessly, neutral American English",
+      "text": "Keep that in mind—so next time you won't stop and ask",
+      "captions": ["Keep that in mind—", "so next time", "you won't ask..."],
+      "speed": 1.08,
+      "trim_end": 0.04
+    }
+  ]
+}

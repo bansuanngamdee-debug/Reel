@@ -1,0 +1,78 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #FFD56B honey, #F2A663 apricot, #B8DEC2 meadow, #7CC2E8 sky toy, #EE6C5B coral paw, #3A8E8C teal vet), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO veins, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO watermarks.",
+  "assets": [
+    {
+      "id": "orange_cat_front",
+      "filename": "orange_cat_front.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY cute plump orange tabby cat mascot character sitting upright facing straight forward, pointed upright ears, warm striped apricot-orange fur (#F2A663 with soft darker orange #D97E3A tabby stripes on forehead and sides), soft white chest bib and cute front paws together, tail curling slightly at the side, crisp minimal dark-ink whiskers radiating gently from left and right cheeks. CRITICAL BAKED-IN NOSE & BLANK FACE RULE: KEEP ONLY a tiny cute pink-brown triangular cat nose and very subtle soft rounded cat muzzle silhouette built naturally into the uniform orange fur (#F2A663) — ABSOLUTELY NO pale peach oval patch, NO skin-colored circle, NO inner outline ring pasted on the face! Leave the ENTIRE upper face/forehead/eye area above the nose AND the ENTIRE lower chin/mouth area below the nose COMPLETELY SMOOTH AND BLANK uniform orange fur: ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyelids, ZERO eyebrows, ZERO mouth, ZERO smile line, ZERO blush, ZERO floor shadow. Generous pure transparent margin on all four sides, crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading, pure transparent background."
+    },
+    {
+      "id": "golden_dog_front",
+      "filename": "golden_dog_front.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY cheerful fluffy golden retriever dog mascot character sitting upright facing straight forward, warm honey-golden fur (#E8B96A with gentle warm ochre #D19A45 shading on ears and side folds), soft floppy rounded ears resting at sides of head, fluffy chest ruff, cute sturdy front paws planted cleanly, happy fluffy tail tip peeking gently out from behind one side. CRITICAL BAKED-IN NOSE & BLANK FACE RULE: KEEP ONLY a cute rounded dark-brown dog nose and soft golden muzzle bridge built naturally into the uniform honey-golden fur (#E8B96A) — ABSOLUTELY NO pale peach/white oval mask, NO separate skin-colored circle, NO inner outline ring pasted on the face! Leave the ENTIRE upper face/eye area above the nose AND the ENTIRE lower jaw/mouth area below the nose COMPLETELY SMOOTH AND BLANK uniform golden fur: ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyelids, ZERO eyebrows, ZERO mouth, ZERO tongue, ZERO smile line, ZERO blush, ZERO floor shadow. Generous pure transparent margin on all four sides, crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading, pure transparent background."
+    },
+    {
+      "id": "pet_retina_cutaway",
+      "filename": "pet_retina_cutaway.png",
+      "aspect_ratio": "4:3",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated cute, 100% NON-GORE TED-Ed storybook 2D cross-section side-profile cutaway diagram of a stylized cartoon animal eyeball, facing left. Clean rounded cream-white sclera outer shell (#FFFDF7) with soft warm beige shading, a gentle curved translucent sky-blue lens (#7CC2E8) near the front left opening, soft clean pale-cream open interior chamber, and a smooth warm peach-apricot inner retina arc (#F2A663) lining the back right curved wall with a neat short cream optic-nerve tail stub on the far right. Clean uncluttered flat matte gouache illustration with bold #1F1C1A dip-pen outline. STRICT: ZERO gore, ZERO blood vessels, ZERO veins, ZERO wet raw tissue, ZERO cones or icons inside, ZERO text, ZERO labels, ZERO arrows, ZERO numbers, ZERO floor shadow, generous transparent margin, pure transparent background."
+    },
+    {
+      "id": "toy_ball_red",
+      "filename": "toy_ball_red.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated cute round rubber pet fetch ball toy in bright vivid red (#E8453C with soft darker crimson cel shading #C9302B on the lower right curve), featuring one clean curved matte cream stripe wrapping playfully across the middle and a single tiny crisp off-white matte specular dot highlight on top-left. Bold slightly uneven hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides, ZERO floor shadow, ZERO text, ZERO paws, pure transparent background."
+    },
+    {
+      "id": "toy_ball_blue",
+      "filename": "toy_ball_blue.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated cute round rubber pet fetch ball toy in bright vivid cobalt/sky-blue (#2E8CE6 with soft deeper blue cel shading #1E6BB5 on the lower right curve), featuring one clean curved matte cream stripe wrapping playfully across the middle and a single tiny crisp off-white matte specular dot highlight on top-left. Bold slightly uneven hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides, ZERO floor shadow, ZERO text, ZERO paws, pure transparent background."
+    },
+    {
+      "id": "toy_ball_yellow",
+      "filename": "toy_ball_yellow.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated cute round rubber pet fetch ball toy in bright sunny golden yellow (#FFCE38 with soft warm amber cel shading #E0A81E on the lower right curve), featuring one clean curved matte cream stripe wrapping playfully across the middle and a single tiny crisp off-white matte specular dot highlight on top-left. Bold slightly uneven hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. Generous pure transparent margin on all four sides, ZERO floor shadow, ZERO text, ZERO paws, pure transparent background."
+    },
+    {
+      "id": "sunny_backyard_lawn_bg",
+      "filename": "sunny_backyard_lawn_bg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Vertical 9:16 warm sunny 1-point perspective suburban backyard lawn illustration in TED-Ed Ink 2D storybook style. Calm soft warm pale-blue sky (#DCEEF5) with two fluffy simple matte cream clouds and gentle airy green leafy tree canopy framing ONLY the outer top corners (keep the entire upper 25% bright, calm, and uncluttered for a hook banner!). Across the middle horizon (roughly y=0.38..0.48) runs a cozy cream-white wooden picket fence (#F5EFE4) backed by soft rounded sage-and-meadow green garden bushes (#79B374 / #96C98C) and a couple of tiny distant pastel flowers. Across the entire lower half (roughly y=0.48..1.00) spreads a wide, clean, lush vibrant medium-green grass lawn (#6DB857 with soft sunny yellow-green light patches #88CC62 and delicate minimal hand-inked grass tufts). Crisp hand-inked #1F1C1A dip-pen outlines, warm flat matte gouache shading. STRICT: ZERO animals, ZERO dogs, ZERO cats, ZERO humans, ZERO toys, ZERO balls, ZERO bowls, ZERO houses blocking the middle, ZERO text, ZERO watermarks."
+    },
+    {
+      "id": "vet_standing_th",
+      "filename": "vet_standing_th.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY standing friendly young Thai male veterinarian facing slightly toward the right (gentle 3/4 view), neat short dark-brown hair, warm peach skin tone, wearing a clean soft teal-green veterinary scrub top/short coat (#3A8E8C) with a neat dark-ink stethoscope draped warmly around his neck, tailored dark khaki-olive trousers (#6D6A5E), and clean casual cream-and-teal sneakers planted flat near the bottom edge (v≈0.96). One arm relaxed at his side and the other hand raised gently slightly open toward the right in a friendly explaining gesture. Generous pure transparent margin on top, left, and right sides. Crisp hand-inked #1F1C1A dip-pen outline, warm flat matte gouache shading. STRICT BLANK FACE: completely smooth blank warm-peach face with ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO glasses, ZERO blush, ZERO sweat drops, ZERO floor shadow, ZERO text, ZERO badges with letters, pure transparent background."
+    }
+  ]
+}

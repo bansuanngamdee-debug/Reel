@@ -1,0 +1,163 @@
+{
+  "model": "gemini-2.5-pro-preview-tts",
+  "pacing": "tight",
+  "ending": "loop",
+  "tail_pad": 0.0,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "main_guy",
+      "voice": "Puck",
+      "speed": 1.32,
+      "style": "excited, delighted, refreshed, brisk",
+      "text": "ซัดหมูกระทะเผ็ดร้อน แล้วกระดกน้ำเย็นเจี๊ยบตามทันที โอ๊ย ชื่นใจ!",
+      "captions": [
+        "ซัดหมูกระทะเผ็ดร้อน",
+        "กระดกน้ำเย็นเจี๊ยบตามทันที",
+        "โอ๊ย ชื่นใจ!"
+      ],
+      "pre_gap": 0.0,
+      "post_gap": 0.08
+    },
+    {
+      "id": "L02",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.38,
+      "style": "urgent, friendly, energetic, brisk",
+      "text": "หยุดก่อนครับ! กินร้อนเผ็ดแล้วซัดน้ำเย็นจัด กับจิบนมหรือน้ำธรรมดา มาแบ่งจอเทียบให้ดูเลย!",
+      "captions": [
+        "หยุดก่อนครับ!",
+        "ซัดน้ำเย็นจัด VS จิบนม",
+        "มาแบ่งจอเทียบกัน!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L03",
+      "speaker": "chili",
+      "voice": "Fenrir",
+      "speed": 1.40,
+      "style": "mischievous, cocky, laughing, energetic",
+      "text": "ฮ่าๆ ฝั่งล่างซัดน้ำเย็นมาเหรอ? สารเผ็ดอย่างฉันไม่ละลายน้ำ! กลับยิ่งไหลกระจายแสบทั้งปาก!",
+      "captions": [
+        "ฮ่าๆ ซัดน้ำเย็นมาเหรอ?",
+        "สารเผ็ดไม่ละลายน้ำ!",
+        "ยิ่งไหลกระจายแสบทั้งปาก!"
+      ],
+      "post_gap": 0.06
+    },
+    {
+      "id": "L04",
+      "speaker": "tooth",
+      "voice": "Sadachbia",
+      "speed": 1.30,
+      "style": "shocked, sharp pain, clear articulation, moderate pace",
+      "text": "อ๊าก! ร้อนจัดแล้วเจอน้ำแข็งทันที เคลือบฟันฉันหดตัวกะทันหัน เสียวฟันจี๊ดเลยโว้ย!",
+      "captions": [
+        "อ๊าก! ร้อนเจอน้ำแข็งทันที",
+        "เคลือบฟันหดตัวกะทันหัน",
+        "เสียวฟันจี๊ดเลยโว้ย!"
+      ],
+      "post_gap": 0.07
+    },
+    {
+      "id": "L05",
+      "speaker": "tooth",
+      "voice": "Sadachbia",
+      "speed": 1.38,
+      "style": "relieved, cheerful, proud, brisk",
+      "text": "ดูฝั่งบนสิ! จิบนมหรือน้ำธรรมดา โปรตีนเคซีนในนมลากเจ้าพริกออกไปเกลี้ยง ฟันก็สบาย!",
+      "captions": [
+        "ดูฝั่งบนสิ! จิบนมแทน",
+        "เคซีนลากพริกออกเกลี้ยง",
+        "ฟันก็สบาย!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L06",
+      "speaker": "stomach",
+      "voice": "Kore",
+      "speed": 1.34,
+      "style": "surprised, uncomfortable, clear articulation, moderate pace",
+      "text": "โอ๊ย ฝั่งล่าง! น้ำเย็นจัดเทพรวดลงมาตอนท้องกำลังร้อน เส้นเลือดผนังกระเพาะฉันหดตัวเกร็งไปหมดแล้ว!",
+      "captions": [
+        "โอ๊ย ฝั่งล่าง!",
+        "น้ำเย็นเจอกระเพาะร้อน",
+        "เส้นเลือดหดตัวเกร็ง!"
+      ],
+      "post_gap": 0.07
+    },
+    {
+      "id": "L07",
+      "speaker": "stomach",
+      "voice": "Kore",
+      "speed": 1.40,
+      "style": "bright, relaxed, happy, brisk",
+      "text": "ส่วนฝั่งบนค่อยๆ จิบน้ำอุณหภูมิห้อง เลือดไหลเวียนปกติ ฉันย่อยอาหารต่อได้ชิลๆ ไม่จุกเลย!",
+      "captions": [
+        "ฝั่งบนจิบน้ำธรรมดา",
+        "เลือดไหลเวียนปกติ",
+        "ย่อยชิลๆ ไม่จุกเลย!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L08",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.38,
+      "style": "clear, warm, informative, brisk",
+      "text": "เห็นไหมครับ! ซัดน้ำเย็นจัดไม่ได้ทำให้ไขมันแข็งเป็นก้อน แต่ทำเอาแสบปาก เสียวฟัน แถมจุกท้อง!",
+      "captions": [
+        "ไม่ได้ทำให้ไขมันแข็ง!",
+        "แต่แสบปาก เสียวฟัน",
+        "แถมจุกท้อง!"
+      ],
+      "post_gap": 0.08
+    },
+    {
+      "id": "L09",
+      "speaker": "main_guy",
+      "voice": "Puck",
+      "speed": 1.32,
+      "style": "surprised, curious, polite, brisk",
+      "text": "โห จริงด้วยครับหมอ! แล้วเวลากินเผ็ดร้อนๆ ผมควรดื่มยังไงดีครับ?",
+      "captions": [
+        "โห จริงด้วยครับหมอ!",
+        "กินเผ็ดร้อนๆ",
+        "ควรดื่มยังไงดีครับ?"
+      ],
+      "post_gap": 0.07
+    },
+    {
+      "id": "L10",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.38,
+      "style": "friendly, confident, clear articulation, brisk",
+      "text": "ง่ายมากครับ หนึ่ง เป่าของร้อนให้คลายไอก่อน สอง ถ้าเผ็ดจัดให้จิบนมแทนน้ำเย็น และสาม ค่อยๆ จิบน้ำธรรมดาครับ!",
+      "captions": [
+        "เป่าของร้อนให้คลายไอ",
+        "เผ็ดจัดจิบนมแทนน้ำเย็น",
+        "ค่อยๆ จิบน้ำธรรมดา!"
+      ],
+      "post_gap": 0.07
+    },
+    {
+      "id": "L11",
+      "speaker": "doctor",
+      "voice": "Charon",
+      "speed": 1.30,
+      "style": "upbeat, playful, smiling, leading into next sentence",
+      "text": "อยากกินเผ็ดแบบสบายท้อง ไม่เสียวฟัน ก็อย่าเพิ่งรีบ",
+      "captions": [
+        "อยากกินเผ็ดสบายท้อง",
+        "ไม่เสียวฟัน",
+        "ก็อย่าเพิ่งรีบ..."
+      ],
+      "post_gap": 0.0
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "Quirky, arty, minimalist Western indie-editorial 2D cartoon character illustration inspired by The Simpsons, Bob's Burgers, New Yorker, and TED-Ed animated shorts. Reference image is provided ONLY for the exact hand-inked dip-pen outline weight (#1F1C1A), slightly uneven expressive line quality, and flat matte gouache coloring feel — DO NOT copy the Asian face proportions, anime features, or hairstyle of the person in the reference image. Design a distinctly Western/global stylized cartoon character: simplified bold geometric head shape, playful prominent cartoon nose, simple bold graphic hair mass with minimal strand clutter, clean flat-colored clothing with minimal creases, charming quirky non-realistic silhouette. NO text, NO letters, NO numbers, NO labels, NO logos, NO speech bubbles, NO watermarks, NO floor shadow.",
+  "assets": [
+    {
+      "id": "doctor",
+      "filename": "doctor.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper backdrop, NO green circle, NO floating organ, NO shadow). Waist-up front-facing slightly three-quarter portrait of a friendly quirky Western male doctor in his late 30s (stylized simplified editorial cartoon proportions, slightly elongated charming head shape). Warm sandy-auburn/ginger-brown wavy tuft hair sculpted as a clean simple graphic shape, fair warm peach-ivory skin, bold rounded-square dark tortoiseshell eyeglasses frames, playful rounded prominent cartoon nose below the glasses bridge. Crisp matte white lab coat over a muted navy-teal crew-neck shirt (#2F5D6B) with a clean simplified minimal stethoscope around his neck. Arms resting relaxed and low near the waist (hands NOT raised near face), torso extending cleanly straight down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: Face MUST be 100% BLANK smooth skin — ABSOLUTELY NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips, NO mustache, NO beard, NO stubble. Both eyeglass lenses must be COMPLETELY EMPTY blank skin with ZERO eye details inside. Keep ONLY hair, ears, head outline, EMPTY clear wireframe rounded-square tortoiseshell glasses frames, and ONE simple curved cartoon nose."
+    },
+    {
+      "id": "main_guy",
+      "filename": "main_guy.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper backdrop, NO circle, NO shadow). Waist-up front-facing slightly three-quarter portrait of a relatable quirky Western young man in his mid-20s (distinct new character, NOT the doctor — NO glasses, NO lab coat, NO stethoscope). Simplified arty Western indie-cartoon head silhouette with messy honey-blonde wavy-spiky hair formed as bold clean graphic tufts (minimal loose lines), fair warm peach skin, playful curved cartoon nose. Wearing a clean minimalist dusty cobalt-blue crew-neck t-shirt (#4A7BA7) with minimal folds. Relaxed arms resting naturally down at sides (hands NOT near face), torso extending cleanly straight down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: Face MUST be 100% BLANK smooth skin — ABSOLUTELY NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips, NO mustache, NO beard, NO freckles, NO blush. Keep ONLY hair, ears, head outline, and ONE simple stylized curved cartoon nose."
+    },
+    {
+      "id": "main_woman",
+      "filename": "main_woman.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper backdrop, NO circle, NO shadow). Waist-up front-facing slightly three-quarter portrait of an expressive quirky Western young woman in her mid-20s (NO glasses, NO lab coat, NO stethoscope). Simplified arty Western indie-cartoon head silhouette with a vibrant copper-ginger wavy chin-length bob haircut sculpted as clean bold graphic waves with a playful side swoop, light warm ivory-peach skin, cute upturned stylized cartoon nose, tiny simple round gold stud earrings. Wearing a clean minimalist mustard-ochre crew-neck sweater (#E0A944) over a crisp white collared shirt peeking neatly at the neckline. Relaxed arms resting naturally down (hands NOT near face), torso extending cleanly straight down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: Face MUST be 100% BLANK smooth skin — ABSOLUTELY NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips, NO blush, NO freckles. Keep ONLY hair, ears, head outline, tiny stud earrings, and ONE cute simple upturned cartoon nose."
+    },
+    {
+      "id": "elder",
+      "filename": "elder.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper backdrop, NO circle, NO shadow). Waist-up front-facing slightly three-quarter portrait of a charming quirky Western older gentleman in his early 60s (NO lab coat, NO stethoscope). Simplified arty editorial-cartoon head shape with high rounded cartoon forehead and fluffy snow-white hair tufts on the sides and slight crest, fair warm skin, thin classic round dark-wire reading glasses frames, expressive rounded prominent cartoon nose below the bridge. Wearing a cozy minimalist olive-sage knit sweater vest (#6E8562) over a clean cream button-down collared shirt. Relaxed gentle posture with arms resting low (hands NOT near face), torso extending cleanly straight down to the bottom edge of the frame. Clean smooth forehead and cheeks with zero heavy wrinkle clutter. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: Face MUST be 100% BLANK smooth skin — ABSOLUTELY NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips, NO mustache, NO beard, NO stubble, NO blush. Both round eyeglass lenses must be COMPLETELY EMPTY blank skin with ZERO eye details inside. Keep ONLY hair, ears, head outline, EMPTY clear thin round wire glasses rims, and ONE playful rounded cartoon nose."
+    },
+    {
+      "id": "teen",
+      "filename": "teen.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper backdrop, NO circle, NO shadow). Waist-up front-facing slightly three-quarter portrait of a cool lively global/Western teenage girl (~15 years old, NO glasses, NO lab coat, NO stethoscope). Simplified arty indie-cartoon proportions with voluminous dark espresso-brown curly graphic hair shaped into two bouncy cloud-like puffs/buns (clean bold scalloped silhouette, minimal inner clutter), rich warm caramel-brown skin tone, cute simple rounded cartoon nose, tiny simple hoop earrings. Wearing a relaxed minimalist indigo-violet pullover hoodie (#6B6CA8) with simple cream drawstrings. Arms resting naturally down (hands NOT near face), torso extending cleanly straight down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: Face MUST be 100% BLANK smooth caramel-brown skin — ABSOLUTELY NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips, NO blush. Keep ONLY hair, ears, head outline, tiny hoop earrings, and ONE cute simple rounded cartoon nose."
+    },
+    {
+      "id": "child",
+      "filename": "child.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Isolated 2D cartoon character sprite cutout on a 100% transparent alpha background (NO paper backdrop, NO circle, NO shadow). Waist-up front-facing slightly three-quarter portrait of an adorable quirky Western young child (~6 years old — noticeably smaller narrow child shoulders and iconic large round cartoon head-to-body ratio, NO glasses, NO lab coat, NO stethoscope). Fluffy sandy-blonde mop-top hair sculpted as a simple graphic rounded cap with one playful sticking-up cowlick tuft on top, light warm peach skin, tiny cute button cartoon nose. Wearing a bold cheerful coral-red and ivory-cream horizontal striped t-shirt (#E05A47 and #FFFDF8) with simple soft denim blue overall straps and brass buttons. Innocent relaxed standing posture with arms resting low (hands NOT near face), torso extending cleanly down to the bottom edge of the frame. CRITICAL BLANK-FACE REQUIREMENT FOR ANIMATION RIGGING: Face MUST be 100% BLANK smooth skin — ABSOLUTELY NO eyes, NO pupils, NO dots, NO eyelashes, NO eyelids, NO eyebrows, NO mouth, NO smile, NO lips, NO blush, NO freckles. Keep ONLY hair, ears, large cute round cartoon head outline, and ONE tiny minimal button cartoon nose."
+    }
+  ]
+}

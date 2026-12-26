@@ -1,0 +1,87 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "TED-Ed and indie storybook 2D comedy illustration matching the exact hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, warm matte gouache flat shading, subtle paper-friendly warm palette (#F5EFE4 paper, #C4D7C5 sage, #E9CF97 ochre, #E8A695 coral, #D98A46 terracotta), charming clean storybook feel. STRICT RULES: flat matte gouache, ZERO gore, ZERO blood, ZERO veins, ZERO realistic skin pores, ZERO wet raw tissue, ZERO creepy texture, ZERO horror vibe, ZERO text, ZERO Thai or English letters, ZERO numbers, ZERO labels, ZERO watermarks, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO facial features anywhere.",
+  "assets": [
+    {
+      "id": "guy_spicy_ice",
+      "filename": "guy_spicy_ice.png",
+      "aspect_ratio": "3:4",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "style:cast/main_guy.png"],
+      "prompt": "Single isolated 3/4 view 2D cartoon character matching the EXACT same friendly young Thai man from main_guy.png (neat short dark brown hair, warm peach skin, warm muted ochre/burnt-orange crewneck t-shirt with a small left chest pocket — exact same shirt as main_guy.png). Extended framing from head down to hips/upper thighs touching the bottom edge cleanly (v=1.00). CRITICAL POSE: facing slightly RIGHT, enthusiastically lifting his right hand HIGH UP to hold a tall frosted clear glass of ice water filled with sparkling ice cubes and tiny condensation droplets prominently up at CHIN / SHOULDER HEIGHT beside the right side of his face/shoulder (glass centered around y=0.40..0.56 — NOT low near stomach or bottom edge!). Generous pure transparent margin on top, left, and right sides. STRICT BLANK FACE: completely smooth blank warm-peach face with ONE tiny minimal curved nose line ONLY — ABSOLUTELY ZERO eyes, ZERO pupils, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO sweat drops, ZERO glasses, ZERO background, pure transparent background."
+    },
+    {
+      "id": "tooth_hero",
+      "filename": "tooth_hero.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY cute stylized 2D storybook cartoon mascot character: a plump friendly rounded cream-ivory molar tooth (#FBF6EC with soft warm-cream shading near bottom edges and one subtle curved white glossy highlight on upper-left crown) with two rounded molar root feet standing upright on flat cute stubby cartoon shoes/feet and two tiny stubby cream-ivory cartoon arms relaxing slightly out at sides. CRITICAL: the ENTIRE front enamel surface of the tooth crown MUST be ONE uniform natural cream-ivory color (#FBF6EC) — ABSOLUTELY NO pale peach oval patch, NO pink circle, NO separate face mask, NO inner outline ring pasted on the front! Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uniform cream-ivory front crown — ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO cracks, ZERO text, ZERO letters, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "chili_imp",
+      "filename": "chili_imp.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated FULL-BODY mischievous 2D storybook cartoon mascot character: a plump curved bright-red Thai bird's-eye chili pepper (#D93B2B with subtle warm-crimson shading near bottom/edges and one tiny curved glossy highlight on upper-left) wearing a playful bright-green curved stem/calyx cap on top like a cheeky hat. Tiny stubby red cartoon arms (one on hip, one raised playfully) and tiny stubby dark-ink cartoon legs/shoes standing upright. CRITICAL: the ENTIRE front surface of the chili body MUST be ONE SINGLE UNIFORM bright chili-red color (#D93B2B) — ABSOLUTELY NO pale peach oval patch, NO skin-colored circle, NO belly patch, NO separate lighter face mask, NO inner outline ring pasted on the front! Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT BLANK FACE: completely smooth uniform bright chili-red front — ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO flames, ZERO text, ZERO letters, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "spicy_soup_bowl",
+      "filename": "spicy_soup_bowl.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated 3/4 front-top view 2D storybook cartoon food prop: a charming warm cream-and-terracotta ceramic bowl brimming with steaming Thai spicy soup / hotpot broth (rich vibrant red-orange broth, a couple of red chili slices, green herb leaves, sliced mushrooms, and light golden bubbles) with a pair of wooden chopsticks resting diagonally across the rim. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT: ZERO steam clouds drawn in the image (steam will be animated in code), ZERO text, ZERO letters, ZERO table surface, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "milk_glass",
+      "filename": "milk_glass.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated clean front 3/4 view 2D storybook cartoon drink prop: a classic tall rounded clear glass filled almost to the top with smooth creamy off-white milk (#FFFDF5 with subtle warm cream-blue shadow tint near bottom and crisp vertical glass shine highlight on the left edge). Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT: ZERO face, ZERO eyes, ZERO mouth, ZERO straw, ZERO splashes, ZERO text, ZERO letters, ZERO labels, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "mookata_grill",
+      "filename": "mookata_grill.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": "style:style_ref.png",
+      "prompt": "Single isolated 3/4 front-top view 2D storybook cartoon food prop: an authentic classic Thai tabletop Mookata domed aluminum grill pan (เตาหมูกระทะ) sitting squarely on top of a compact round silver-and-terracotta charcoal stove base with small side vent holes. The iconic raised slotted center dome is lightly browned from grilling. PARTIALLY EATEN / NEARLY FINISHED look: only 3-4 golden-brown grilled pork slices, a couple tiny crispy pork-belly pieces, and small bits of garlic/chili remain scattered on the slotted dome, while the circular outer moat around the dome holds warm golden-amber soup broth with just a few leftover soft cabbage leaves, glass noodle strands, and tiny pork bits. A pair of wooden chopsticks rests diagonally across the rim. Generous pure transparent margin on all four sides. Crisp hand-inked #1F1C1A dip-pen outline, flat matte gouache shading. STRICT: must look unmistakably like a Thai domed Mookata grill pan on a round stove (NOT a ceramic soup bowl!), ZERO steam clouds drawn in image, ZERO flames, ZERO text, ZERO letters, ZERO table surface, ZERO floor shadow, pure transparent background."
+    },
+    {
+      "id": "mouth_interior_bg",
+      "filename": "mouth_interior_bg.png",
+      "aspect_ratio": "16:9",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "prompt": "Horizontal 16:9 full-bleed edge-to-edge charming TED-Ed and indie storybook 2D cartoon INSIDE-THE-MOUTH environment, anatomically natural 3/4 ANGLED perspective (camera positioned inside the LEFT inner cheek looking diagonally across the lower jaw and tongue toward the back-right throat, 100% NON-GORE!). LEFT & UPPER-LEFT foreground: smooth curved warm coral-peach inner cheek wall framing the left side. BACK-RIGHT distance: soft arched pastel-coral palate ceiling with a cute smooth dangling uvula recessed naturally deep in the back-right throat (NOT centered directly behind teeth!). LOWER-LEFT curving diagonally back toward mid-right: a cohesive row of IDENTICAL plump, smooth, rounded cream-ivory (#FBF6EC) cartoon molar tooth crowns (flat rounded tops with tiny gentle dimple lines, identical family style!) seated deeply INTO a smooth pastel-pink (#F0AFA5) gumline (ONLY rounded crowns emerge from the pink gum — ZERO exposed roots!). Leave ONE clean open empty rounded pink gum pocket/gap on the foreground lower-left row (around x=0.28..0.42) where our hero molar crown will sit embedded identically alongside its neighbors! Smooth clean pastel-pink (#EAA395) tongue curving smoothly along the lower-right foreground floor. Crisp #1F1C1A dip-pen outlines, flat matte gouache shading. STRICT: FULL-BLEED edge-to-edge (ZERO cream outer frame border!), ZERO gore, ZERO realistic wet tissue, ZERO veins, ZERO blood, ZERO saliva strings, ZERO horror vibe, ZERO dark hole, ZERO eyes, ZERO faces, ZERO chili, ZERO water, ZERO milk, ZERO text."
+    },
+    {
+      "id": "tooth_crown_hero",
+      "filename": "tooth_crown_hero.png",
+      "aspect_ratio": "1:1",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "mouth_interior_bg"],
+      "prompt": "Single isolated 2D storybook cartoon hero character: ONE plump, smooth, rounded molar tooth CROWN ONLY matching the EXACT same rounded cream-ivory (#FBF6EC) shape, soft warm-cream edge shading, tiny top dimple, flat matte gouache shading, and #1F1C1A dip-pen outline as the neighboring molar teeth visible in mouth_interior_bg.png! CRITICAL: ZERO exposed roots, ZERO pronged bottom tips, ZERO legs, ZERO feet, ZERO shoes! Just the stout plump rounded molar crown body with a smooth gently curved flat-bottom base designed to sit embedded inside pink gums, plus two tiny cute stubby cream-ivory cartoon arms relaxing gently at its sides. Generous pure transparent margin on all four sides. STRICT BLANK FACE: completely smooth uniform cream-ivory (#FBF6EC) front surface — ABSOLUTELY ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO blush, ZERO pale oval face patch, ZERO cracks, ZERO floor shadow, ZERO gumline drawn, ZERO text, pure transparent background."
+    },
+    {
+      "id": "mouth_interior_filled",
+      "filename": "mouth_interior_filled.png",
+      "aspect_ratio": "16:9",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "mouth_interior_bg",
+      "prompt": "EXACT pixel-consistent edit of the reference image mouth_interior_bg.png! Keep EVERY single element in mouth_interior_bg.png IDENTICAL in exact position, framing, colors, lighting, and linework: the exact same 3/4 inside-the-cheek camera angle, coral-peach inner cheek wall on the left, upper tooth row, arched palate ceiling, cute dangling uvula deep in the back-right throat, smooth pink tongue on the lower right, lower pink gumline, and ALL existing neighboring molar teeth. ONLY ONE CHANGE: completely fill the single empty pink gum socket/hole on the lower-left molar row (around x=0.33..0.44, y=0.60..0.78) with ONE seamlessly embedded, plump, matching cream-ivory (#FBF6EC) cartoon molar tooth seated naturally into the pink gumline! The newly inserted molar MUST match the EXACT same 3/4 perspective angle, rounded crown height, top gentle dimple, #1F1C1A hand-inked dip-pen outline, soft warm-cream matte gouache shading, and gumline contact curve as the adjacent lower-left molars on both sides of it — looking 100% like a natural permanent tooth in the row! Make its smooth front-right enamel wall facing toward the tongue/camera clean, broad, bright cream-ivory (#FBF6EC), and completely uncluttered (ready to host an animated cartoon face drawn in code). STRICT NEGATIVES: ZERO empty socket or dark hole remaining, ZERO gap in the lower tooth row, ZERO floating tooth, ZERO exposed roots, ZERO cartoon arms, ZERO legs, ZERO hands, ZERO eyes, ZERO eyebrows, ZERO mouth, ZERO face features anywhere, ZERO blush, ZERO cracks, ZERO text, ZERO letters, ZERO border or frame (FULL-BLEED edge-to-edge)."
+    }
+  ]
+}

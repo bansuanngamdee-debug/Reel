@@ -1,0 +1,119 @@
+{
+  "guy_spicy_ice": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1262,
+      0.1224,
+      0.9271,
+      1.0
+    ]
+  },
+  "tooth_hero": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1338,
+      0.1006,
+      0.8662,
+      0.9121
+    ]
+  },
+  "chili_imp": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2725,
+      0.0635,
+      0.7939,
+      0.9355
+    ]
+  },
+  "spicy_soup_bowl": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0713,
+      0.1455,
+      0.8623,
+      0.8604
+    ]
+  },
+  "milk_glass": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2773,
+      0.1318,
+      0.7227,
+      0.8955
+    ]
+  },
+  "mookata_grill": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1152,
+      0.2207,
+      0.9023,
+      0.8379
+    ]
+  },
+  "mouth_interior_bg": {
+    "width": 1344,
+    "height": 756,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "tooth_crown_hero": {
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.1816,
+      0.1982,
+      0.8184,
+      0.8145
+    ]
+  },
+  "mouth_interior_filled": {
+    "width": 1344,
+    "height": 756,
+    "mode": "RGB",
+    "alpha_min": 255,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  }
+}

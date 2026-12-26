@@ -1,0 +1,15 @@
+{
+  "guy_knee_pain": {
+    "width": 864,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "transparent_ok": true,
+    "bbox_norm": [
+      0.2616,
+      0.1146,
+      0.7986,
+      0.9314
+    ]
+  }
+}

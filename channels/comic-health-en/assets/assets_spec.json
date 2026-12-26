@@ -1,0 +1,36 @@
+{
+  "model": "gemini-nano-banana-3",
+  "style_prefix": "Minimalist Western indie-editorial 2D cartoon background illustration matching the EXACT hand-inked dip-pen outline (#1F1C1A), slightly uneven expressive line weight, and warm flat matte gouache coloring feel of the reference image. Cleaner, airier, more minimalist modern Scandinavian-meets-New-Yorker visual aesthetic than crowded anime backgrounds: crisp simple shapes, generous negative space, uncluttered calm surfaces. STRICT: ZERO text, ZERO letters, ZERO numbers, ZERO labels, ZERO signs, ZERO logos, ZERO people, ZERO faces, ZERO characters.",
+  "assets": [
+    {
+      "id": "pharmacy_interior_standing",
+      "filename": "pharmacy_interior_standing.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": "style:style_ref.png",
+      "thinking_level": "medium",
+      "prompt": "Clean vertical 9:16 eye-level full-room interior view inside a minimalist modern Western neighborhood pharmacy (Europe/North America apothecary vibe). Accurate 1-point perspective showing a spacious pale-oak plank floor occupying the bottom 32% with NO foreground counter blocking the viewer. Tall sleek muted sage-green and pale-oak wooden shelves neatly line ONLY the far left and right walls down to the baseboard, stocked with sparse, clean, minimalist flat-shaded pastel medicine boxes and amber glass bottles (pure simple geometric blocks with zero writing). A sunlit modern arched window sits high on the left wall casting soft daylight. Keep the entire center warm cream plaster back wall (#F6F2EA) spacious, calm, and 100% uncluttered (especially y=0.06..0.38 — NO emblem, NO poster, NO clutter so overlaid banners read cleanly). Generous open floor space in the center-foreground for a full-body standing cartoon character. STRICT: flat matte gouache TED-Ed 2B hand-inked style, ZERO foreground counter, ZERO text, ZERO letters, ZERO numbers, ZERO people, ZERO faces."
+    },
+    {
+      "id": "pharmacy_counter",
+      "filename": "pharmacy_counter.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": false,
+      "ref": ["style:style_ref.png", "pharmacy_interior_standing.png"],
+      "thinking_level": "medium",
+      "prompt": "Clean vertical 9:16 straight-on interior view behind a consultation counter inside the EXACT same minimalist modern Western neighborhood pharmacy as pharmacy_interior_standing.png. Warm cream plaster back wall (#F6F2EA), minimalist muted sage-green wooden shelves neatly framing only the far left and right edges stocked with sparse simple flat-shaded pastel boxes and amber bottles (ZERO writing). A single subtle minimalist muted sage-green rounded medical cross emblem sits high on the upper-center wall (keep the upper-center zone y=0.06..0.38 spacious, calm, and airy for overlaid graphic cards). Soft warm daylight glow from the side, and a clean minimalist light-oak wood counter base running edge-to-edge across the bottom 30% of the frame. STRICT: ZERO text, ZERO letters, ZERO numbers, ZERO labels, ZERO signs, ZERO people, ZERO faces."
+    },
+    {
+      "id": "pharmacy_counter_fg",
+      "filename": "pharmacy_counter_fg.png",
+      "aspect_ratio": "9:16",
+      "image_size": "1K",
+      "transparent": true,
+      "ref": ["style:style_ref.png", "pharmacy_counter.png"],
+      "thinking_level": "medium",
+      "prompt": "Foreground-only cutout of the exact minimalist light-oak wood pharmacy counter ledge from pharmacy_counter.png occupying ONLY the bottom 28% of the vertical 9:16 frame (from y=72% down to y=100%), stretching cleanly edge-to-edge from left (x=0) to right (x=1) with solid clean light-oak matte gouache front panel below. The entire TOP 72% of the image is 100% EMPTY pure transparent alpha background. Resting on the very far left edge of the counter top is one tiny plain blank cream paper pharmacy bag; resting on the very far right edge is one tiny simple glass of clear water. Keep the ENTIRE middle counter top completely empty and unobstructed. Crisp #1F1C1A hand-inked dip-pen outline along the top ledge edge. STRICT: ZERO wall, ZERO shelves, ZERO background behind the counter, ZERO text, ZERO letters, ZERO people, pure transparent background above."
+    }
+  ]
+}
